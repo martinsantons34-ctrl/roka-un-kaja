@@ -2561,12 +2561,12 @@
     {
       "md": 6,
       "provisional": true,
-      "intro": "Provizoriskā 6. kārtas prognoze (8. un 9. decembris). Koeficienti ir no Betsafe.lv un tiek atjaunoti kopā ar pārējo lapu. Koeficienti, vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti pirmdienas naktī pirms kārtas (6./7. decembrī). Tikai interesei.",
+      "intro": "Provizoriskā 6. kārtas prognoze (8. un 9. decembris). Betsafe koeficienti jau ir publicēti, un tie salīdzināti ar statistikas modeļa (Prediball) varbūtībām. Vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti pirmdienas naktī pirms kārtas (6./7. decembrī). Tikai interesei.",
       "insights": [
-        "Lielākie favorīti: Villarreal pret Sabah un Bayern pret Slavia (modelis abiem 78 %), kā arī Liverpool pret Porto (62 %).",
-        "Kārtas lielās spēles: Barcelona – Man City (49 % / 22 % / 29 %), Arsenal – Real Madrid (51 % / 25 % / 24 %) un Aston Villa – PSG, kur modelis nedaudz vairāk tic viesiem (42 % pret 34 %).",
-        "Līdzsvarotākās spēles: LASK – Fenerbahçe un Lens – Bodø/Glimt (abās 38 % / 24 % / 38 %), kā arī PSV – Atleti (37 % pret 39 %).",
-        "Tabulā pēc 5. kārtas: Real Madrid ir vienīgā komanda ar piecām uzvarām (15 p.), PSG ir 13 p., bet Como, Barcelona, Liverpool un Real Betis ir pa 12 p. Slovan Bratislava vēl nav ieguvusi nevienu punktu."
+        "Pēc Betsafe koeficientiem lielākie favorīti: Bayern pret Slavia (1,14), Villarreal pret Sabah (1,20) un Liverpool pret Porto (1,48).",
+        "Kārtas lielās spēles: Barcelona – Man City (1,78 / 4,60 / 3,90), Arsenal – Real Madrid (2,15 / 3,90 / 3,15) un Aston Villa – PSG, kur PSG ir favorīte (1,88).",
+        "Kur modelis un tirgus visvairāk atšķiras: Roma – Sporting CP: modelis Sporting CP vērtē par 9 procentpunktiem augstāk (koeficients 5,30); Aston Villa – Paris: modelis Aston Villa vērtē par 13 procentpunktiem augstāk (koeficients 3,85); PSV – Atleti: modelis PSV vērtē par 9 procentpunktiem augstāk (koeficients 3,55). Šīs būs pirmās kandidātes vērtības spēlēm.",
+        "Līdzsvarotākās spēles: Dortmund – Inter (2,55 / 3,70 / 2,65), AEK – Galatasaray (2,55 / 3,70 / 2,68) un Real Betis – Como (2,72 / 3,70 / 2,50)."
       ],
       "matches": [
         {
@@ -2580,16 +2580,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 41,
+            "1": 40,
             "X": 24,
-            "2": 35,
+            "2": 36,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: Viking 41 %, neizšķirts 24 %, Feyenoord 35 %. Pēc 5. kārtas Viking ir 27. vietā (4 p.), Feyenoord – 32. vietā (3 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Viking 2,80, neizšķirts 3,85, Feyenoord 2,38 (bez uzcenojuma ≈ 34 % / 25 % / 41 %). Modelis (Prediball): 40 % / 24 % / 36 %. Pēc 5. kārtas Viking ir 27. vietā (4 p.), Feyenoord – 32. vietā (3 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2621,9 +2621,9 @@
           },
           "score": "",
           "pick": "Villarreal uzvara",
-          "pickOdds": null,
+          "pickOdds": 1.2,
           "alt": "",
-          "note": "Modeļa varbūtības: Villarreal 78 %, neizšķirts 13 %, Sabah 9 %. Pēc 5. kārtas Villarreal ir 24. vietā (6 p.), Sabah – 33. vietā (3 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Villarreal 1,20, neizšķirts 8,00, Sabah 13,00 (bez uzcenojuma ≈ 80 % / 12 % / 7 %). Modelis (Prediball): 78 % / 13 % / 9 %. Pēc 5. kārtas Villarreal ir 24. vietā (6 p.), Sabah – 33. vietā (3 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2648,16 +2648,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 42,
+            "1": 41,
             "X": 26,
-            "2": 32,
+            "2": 33,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: AEK Athens 42 %, neizšķirts 26 %, Galatasaray 32 %. Pēc 5. kārtas AEK Athens ir 31. vietā (3 p.), Galatasaray – 14. vietā (9 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: AEK Athens 2,55, neizšķirts 3,70, Galatasaray 2,68 (bez uzcenojuma ≈ 38 % / 26 % / 36 %). Modelis (Prediball): 41 % / 26 % / 33 %. Pēc 5. kārtas AEK Athens ir 31. vietā (3 p.), Galatasaray – 14. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2682,16 +2682,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 48,
-            "X": 24,
-            "2": 28,
+            "1": 50,
+            "X": 23,
+            "2": 27,
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
+          "pick": "Roma uzvara",
+          "pickOdds": 1.6,
           "alt": "",
-          "note": "Modeļa varbūtības: Roma 48 %, neizšķirts 24 %, Sporting CP 28 %. Pēc 5. kārtas Roma ir 25. vietā (5 p.), Sporting CP – 9. vietā (10 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Roma 1,60, neizšķirts 4,50, Sporting CP 5,30 (bez uzcenojuma ≈ 60 % / 21 % / 18 %). Modelis (Prediball): 50 % / 23 % / 27 %. Modelis Sporting CP vērtē par 9 procentpunktiem augstāk nekā Betsafe koeficients (5,30), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas Roma ir 25. vietā (5 p.), Sporting CP – 9. vietā (10 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2716,16 +2716,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 34,
+            "1": 38,
             "X": 24,
-            "2": 42,
+            "2": 38,
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
+          "pick": "Paris uzvara",
+          "pickOdds": 1.88,
           "alt": "",
-          "note": "Modeļa varbūtības: Aston Villa 34 %, neizšķirts 24 %, Paris 42 %. Pēc 5. kārtas Aston Villa ir 11. vietā (9 p.), Paris – 2. vietā (13 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Aston Villa 3,85, neizšķirts 4,05, Paris 1,88 (bez uzcenojuma ≈ 25 % / 24 % / 51 %). Modelis (Prediball): 38 % / 24 % / 38 %. Modelis Aston Villa vērtē par 13 procentpunktiem augstāk nekā Betsafe koeficients (3,85), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas Aston Villa ir 11. vietā (9 p.), Paris – 2. vietā (13 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2756,10 +2756,10 @@
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
+          "pick": "Barcelona uzvara",
+          "pickOdds": 1.78,
           "alt": "",
-          "note": "Modeļa varbūtības: Barcelona 49 %, neizšķirts 22 %, Man City 29 %. Pēc 5. kārtas Barcelona ir 4. vietā (12 p.), Man City – 8. vietā (10 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Barcelona 1,78, neizšķirts 4,60, Man City 3,90 (bez uzcenojuma ≈ 54 % / 21 % / 25 %). Modelis (Prediball): 49 % / 22 % / 29 %. Pēc 5. kārtas Barcelona ir 4. vietā (12 p.), Man City – 8. vietā (10 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2784,16 +2784,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 78,
-            "X": 13,
-            "2": 9,
+            "1": 71,
+            "X": 17,
+            "2": 12,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Bayern München uzvara",
-          "pickOdds": null,
+          "pickOdds": 1.14,
           "alt": "",
-          "note": "Modeļa varbūtības: Bayern München 78 %, neizšķirts 13 %, Slavia Praha 9 %. Pēc 5. kārtas Bayern München ir 15. vietā (8 p.), Slavia Praha – 35. vietā (1 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Bayern München 1,14, neizšķirts 9,50, Slavia Praha 19,00 (bez uzcenojuma ≈ 85 % / 10 % / 5 %). Modelis (Prediball): 71 % / 17 % / 12 %. Pēc 5. kārtas Bayern München ir 15. vietā (8 p.), Slavia Praha – 35. vietā (1 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2824,10 +2824,10 @@
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
+          "pick": "Man Utd uzvara",
+          "pickOdds": 1.9,
           "alt": "",
-          "note": "Modeļa varbūtības: Man Utd 47 %, neizšķirts 20 %, Leipzig 33 %. Pēc 5. kārtas Man Utd ir 19. vietā (7 p.), Leipzig – 23. vietā (6 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Man Utd 1,90, neizšķirts 4,25, Leipzig 3,65 (bez uzcenojuma ≈ 51 % / 23 % / 26 %). Modelis (Prediball): 47 % / 20 % / 33 %. Pēc 5. kārtas Man Utd ir 19. vietā (7 p.), Leipzig – 23. vietā (6 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2852,16 +2852,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 47,
+            "1": 49,
             "X": 23,
-            "2": 30,
+            "2": 28,
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
+          "pick": "Napoli uzvara",
+          "pickOdds": 1.78,
           "alt": "",
-          "note": "Modeļa varbūtības: Napoli 47 %, neizšķirts 23 %, Club Brugge 30 %. Pēc 5. kārtas Napoli ir 28. vietā (4 p.), Club Brugge – 13. vietā (9 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Napoli 1,78, neizšķirts 4,25, Club Brugge 4,20 (bez uzcenojuma ≈ 54 % / 23 % / 23 %). Modelis (Prediball): 49 % / 23 % / 28 %. Pēc 5. kārtas Napoli ir 28. vietā (4 p.), Club Brugge – 13. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2886,8 +2886,8 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 31,
-            "X": 26,
+            "1": 30,
+            "X": 27,
             "2": 43,
             "src": "Prediball"
           },
@@ -2895,7 +2895,7 @@
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: Real Betis 31 %, neizšķirts 26 %, Como 43 %. Pēc 5. kārtas Real Betis ir 6. vietā (12 p.), Como – 3. vietā (12 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Real Betis 2,72, neizšķirts 3,70, Como 2,50 (bez uzcenojuma ≈ 35 % / 26 % / 39 %). Modelis (Prediball): 30 % / 27 % / 43 %. Pēc 5. kārtas Real Betis ir 6. vietā (12 p.), Como – 3. vietā (12 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2920,16 +2920,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 21,
-            "X": 27,
-            "2": 52,
+            "1": 24,
+            "X": 29,
+            "2": 47,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Shakhtar uzvara",
-          "pickOdds": null,
+          "pickOdds": 1.68,
           "alt": "",
-          "note": "Modeļa varbūtības: S. Bratislava 21 %, neizšķirts 27 %, Shakhtar 52 %. Pēc 5. kārtas S. Bratislava ir 36. vietā (0 p.), Shakhtar – 26. vietā (4 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: S. Bratislava 4,95, neizšķirts 4,15, Shakhtar 1,68 (bez uzcenojuma ≈ 19 % / 23 % / 57 %). Modelis (Prediball): 24 % / 29 % / 47 %. Pēc 5. kārtas S. Bratislava ir 36. vietā (0 p.), Shakhtar – 26. vietā (4 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2954,16 +2954,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 51,
-            "X": 25,
+            "1": 52,
+            "X": 24,
             "2": 24,
             "src": "Prediball"
           },
           "score": "",
-          "pick": "Arsenal uzvara",
+          "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: Arsenal 51 %, neizšķirts 25 %, Real Madrid 24 %. Pēc 5. kārtas Arsenal ir 7. vietā (11 p.), Real Madrid – 1. vietā (15 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Arsenal 2,15, neizšķirts 3,90, Real Madrid 3,15 (bez uzcenojuma ≈ 45 % / 25 % / 31 %). Modelis (Prediball): 52 % / 24 % / 24 %. Pēc 5. kārtas Arsenal ir 7. vietā (11 p.), Real Madrid – 1. vietā (15 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -2988,16 +2988,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 40,
+            "1": 38,
             "X": 25,
-            "2": 35,
+            "2": 37,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: B. Dortmund 40 %, neizšķirts 25 %, Inter 35 %. Pēc 5. kārtas B. Dortmund ir 10. vietā (10 p.), Inter – 12. vietā (9 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: B. Dortmund 2,55, neizšķirts 3,70, Inter 2,65 (bez uzcenojuma ≈ 38 % / 26 % / 36 %). Modelis (Prediball): 38 % / 25 % / 37 %. Pēc 5. kārtas B. Dortmund ir 10. vietā (10 p.), Inter – 12. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3022,16 +3022,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 38,
+            "1": 36,
             "X": 24,
-            "2": 38,
+            "2": 40,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: LASK 38 %, neizšķirts 24 %, Fenerbahçe 38 %. Pēc 5. kārtas LASK ir 21. vietā (6 p.), Fenerbahçe – 16. vietā (8 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: LASK 2,80, neizšķirts 3,70, Fenerbahçe 2,45 (bez uzcenojuma ≈ 34 % / 26 % / 39 %). Modelis (Prediball): 36 % / 24 % / 40 %. Pēc 5. kārtas LASK ir 21. vietā (6 p.), Fenerbahçe – 16. vietā (8 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3056,16 +3056,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 38,
+            "1": 40,
             "X": 24,
-            "2": 38,
+            "2": 36,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: Lens 38 %, neizšķirts 24 %, Bodø/Glimt 38 %. Pēc 5. kārtas Lens ir 34. vietā (3 p.), Bodø/Glimt – 20. vietā (7 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Lens 2,28, neizšķirts 3,80, Bodø/Glimt 3,00 (bez uzcenojuma ≈ 42 % / 25 % / 32 %). Modelis (Prediball): 40 % / 24 % / 36 %. Pēc 5. kārtas Lens ir 34. vietā (3 p.), Bodø/Glimt – 20. vietā (7 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3097,9 +3097,9 @@
           },
           "score": "",
           "pick": "Liverpool uzvara",
-          "pickOdds": null,
+          "pickOdds": 1.48,
           "alt": "",
-          "note": "Modeļa varbūtības: Liverpool 62 %, neizšķirts 21 %, Porto 17 %. Pēc 5. kārtas Liverpool ir 5. vietā (12 p.), Porto – 22. vietā (6 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Liverpool 1,48, neizšķirts 4,90, Porto 6,40 (bez uzcenojuma ≈ 65 % / 20 % / 15 %). Modelis (Prediball): 62 % / 21 % / 17 %. Pēc 5. kārtas Liverpool ir 5. vietā (12 p.), Porto – 22. vietā (6 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3124,16 +3124,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 37,
+            "1": 36,
             "X": 24,
-            "2": 39,
+            "2": 40,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Atklāta spēle",
           "pickOdds": null,
           "alt": "",
-          "note": "Modeļa varbūtības: PSV 37 %, neizšķirts 24 %, Atleti 39 %. Pēc 5. kārtas PSV ir 30. vietā (4 p.), Atleti – 18. vietā (7 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: PSV 3,55, neizšķirts 4,10, Atleti 1,95 (bez uzcenojuma ≈ 27 % / 23 % / 49 %). Modelis (Prediball): 36 % / 24 % / 40 %. Modelis PSV vērtē par 9 procentpunktiem augstāk nekā Betsafe koeficients (3,55), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas PSV ir 30. vietā (4 p.), Atleti – 18. vietā (7 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3158,16 +3158,16 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 50,
-            "X": 25,
-            "2": 25,
+            "1": 47,
+            "X": 26,
+            "2": 27,
             "src": "Prediball"
           },
           "score": "",
           "pick": "Stuttgart uzvara",
-          "pickOdds": null,
+          "pickOdds": 1.75,
           "alt": "",
-          "note": "Modeļa varbūtības: Stuttgart 50 %, neizšķirts 25 %, Lille 25 %. Pēc 5. kārtas Stuttgart ir 17. vietā (7 p.), Lille – 29. vietā (4 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "note": "Betsafe: Stuttgart 1,75, neizšķirts 4,20, Lille 4,45 (bez uzcenojuma ≈ 55 % / 23 % / 22 %). Modelis (Prediball): 47 % / 26 % / 27 %. Pēc 5. kārtas Stuttgart ir 17. vietā (7 p.), Lille – 29. vietā (4 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
           "players": [],
           "sources": [
             {
@@ -3184,9 +3184,9 @@
       ],
       "scorers": [],
       "cleanSheets": [],
-      "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Procenti ir statistikas modeļa (Prediball) varbūtības; koeficienti tiks pievienoti, kad bukmeikeri tos publicēs. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
+      "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Koeficienti ņemti no Betsafe.lv un var mainīties. Procenti no koeficientiem ietver bukmeikera uzcenojumu, ja nav norādīts citādi. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
       "oddsNote": "Koeficienti no Betsafe.lv; tie tiek atjaunoti kopā ar pārējo lapu.",
-      "updatedAt": "2026-11-25T22:45:58Z",
+      "updatedAt": "2026-11-29T22:44:13Z",
       "oddsUpdatedAt": "2026-11-27T10:44:57Z"
     }
   ]
