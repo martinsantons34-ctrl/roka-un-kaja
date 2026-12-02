@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-01T22:44:08Z",
+  "updatedAt": "2026-12-02T22:44:45Z",
   "items": [
+    {
+      "id": "zemgale-mogo-revanss",
+      "date": "2026-12-02",
+      "tag": "Hokejs",
+      "title": "Roķim divi vārti, bet “Zemgale/LBTU” pēcspēles metienos zaudē “Mogo/RSU”",
+      "teaser": "Revanšā Jelgavā pamatlaiks beidzās 2:2, uzvaru “bullīšos” izcīnīja līdere “Mogo/RSU”. Nākamā spēle sestdien pret Liepāju.",
+      "body": [
+        "Trešdien, 2. decembrī, “Optibet” Baltijas hokeja līgas spēlē “Zemgale/LBTU” savā laukumā ar 2:3 pēcspēles metienos zaudēja līderei “Mogo/RSU”. Piecu dienu laikā šī bija otrā abu komandu spēle; Rīgā jelgavnieki zaudēja ar 1:4.",
+        "Abus Jelgavas vārtus vairākumā guva Kristaps Roķis: 21. minūtē viņš atklāja rezultātu, bet 56. minūtē pēc Gata Gricinska piespēles izlīdzināja 2:2. Starp tiem “Mogo/RSU” trešajā trešdaļā divu minūšu laikā guva divus vārtus (Kaspars Daugaviņš, Viktors Kurbaka). Papildlaikā vārtu nebija, un pēcspēles metienos precīzāki bija viesi.",
+        "Otrajā trešdaļā jelgavnieki izdarīja 15 metienus pret 5. Mārtiņš Antons rezultatīvajās darbībās netika minēts.",
+        "Pēc 14 spēlēm “Zemgale/LBTU” ar 19 punktiem ir 5. vietā deviņu komandu konkurencē. Nākamā spēle sestdien, 5. decembrī, mājās pret Liepāju."
+      ],
+      "sources": [
+        {
+          "label": "ZZ.lv",
+          "url": "https://zz.lv/sports/rokim-divi-varti-zemgale-lbtu-pecspeles-metienos-piekapjas-mogo-rsu/"
+        },
+        {
+          "label": "TVNET",
+          "url": "https://sports.tvnet.lv/8594463/meija-un-kenins-realize-bullisus-kaldinot-mogo-rsu-uzvaru-cina-pret-zemgale-lbtu"
+        },
+        {
+          "label": "LHF (spēles lapa)",
+          "url": "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/2026-2027/1245/speles/zmg-hkm/20261202/35891"
+        }
+      ]
+    },
     {
       "id": "udris-rekord",
       "date": "2026-11-29",
@@ -149,28 +176,6 @@
         {
           "label": "KS Futsal Leszno",
           "url": "https://www.futsal.leszno.pl/2026/11/15/gi-malepszy-leszno-melduje-sie-w-1-16-finalu-pucharu-polski/"
-        }
-      ]
-    },
-    {
-      "id": "zemgale-panter",
-      "date": "2026-11-17",
-      "tag": "Hokejs",
-      "title": "“Zemgale/LBTU” otro reizi nedēļas laikā zaudē Panter pēcspēles metienos",
-      "teaser": "Jelgavā vadīja ar 3:0, bet zaudēja ar 3:4 pēc pēcspēles metieniem. Antons abās spēlēs pret Panter bez rezultatīvām darbībām.",
-      "body": [
-        "17. novembrī Jelgavā “Zemgale/LBTU” jau pēc 29 minūtēm vadīja ar 3:0 (Streikišs, Kapura, Bajaruns), taču Tallinas “Panter” atspēlējās. M. Potsinoks guva divus vārtus, Novikovs vienus, un spēle aizgāja pēcspēles metienos. Tur deviņās sērijās uzvaru izšķīra Nikita Puzakovs.",
-        "Tas ir jau otrais zaudējums pēcspēles metienos pret “Panter” sešu dienu laikā, jo 11. novembrī spēle beidzās 2:3. Mārtiņš Antons abās spēlēs palika bez vārtiem un piespēlēm.",
-        "Pēc 11 spēlēm “Zemgale/LBTU” ir piektajā vietā ar 16 punktiem. Nākamā spēle būs 21. novembrī izbraukumā pret “Energija”."
-      ],
-      "sources": [
-        {
-          "label": "Sportacentrs.com (17. nov.)",
-          "url": "https://sportacentrs.com/hokejs/latvijas_cempionats/17112026-zemgale_jau_atkal_pecspeles_metienu_serij"
-        },
-        {
-          "label": "Sportacentrs.com (11. nov.)",
-          "url": "https://sportacentrs.com/hokejs/latvijas_cempionats/11112026-zemgale_lbtu_izglabj_punktu_tomer_sava_la"
         }
       ]
     },
