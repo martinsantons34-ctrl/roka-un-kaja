@@ -2394,7 +2394,7 @@
             "a": 2
           },
           "hit": true,
-          "resultNote": "Neizšķirts 2:2. Luis Suárez iesita divreiz (viens 11 m), Bruno Fernandes arī divreiz (viens 11 m); Sporting spēlētājs Youri Tielemans tika noraidīts."
+          "resultNote": "Neizšķirts 2:2. Luis Suárez iesita divreiz (viens 11 m), Bruno Fernandes arī divreiz (viens 11 m); Man Utd spēlētājs Youri Tielemans 90.+3. minūtē tika noraidīts."
         }
       ],
       "scorers": [
@@ -2560,13 +2560,13 @@
     },
     {
       "md": 6,
-      "provisional": true,
-      "intro": "Provizoriskā 6. kārtas prognoze (8. un 9. decembris). Betsafe koeficienti jau ir publicēti, un tie salīdzināti ar statistikas modeļa (Prediball) varbūtībām. Vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti pirmdienas naktī pirms kārtas (6./7. decembrī). Tikai interesei.",
+      "provisional": false,
+      "intro": "6. kārta (8. un 9. decembris). Visām spēlēm ir Betsafe koeficienti, statistikas modeļa (Prediball) varbūtības, prognozētais rezultāts un ieteikums. Septiņas izceltās spēles ir izvērsti analizētas. Lielākās traumu ziņas: Barcelona bez Lamine Yamal un Pedri, Real Madrid bez Ibrahima Konaté un ar apšaubāmu Kylian Mbappé, PSG bez Désiré Doué un Khvicha Kvaratskhelia. Tikai interesei.",
       "insights": [
-        "Pēc Betsafe koeficientiem lielākie favorīti: Bayern pret Slavia (1,14), Villarreal pret Sabah (1,20) un Liverpool pret Porto (1,48).",
-        "Kārtas lielās spēles: Barcelona – Man City (1,78 / 4,60 / 3,90), Arsenal – Real Madrid (2,15 / 3,90 / 3,15) un Aston Villa – PSG, kur PSG ir favorīte (1,88).",
-        "Kur modelis un tirgus visvairāk atšķiras: Roma – Sporting CP: modelis Sporting CP vērtē par 9 procentpunktiem augstāk (koeficients 5,30); Aston Villa – Paris: modelis Aston Villa vērtē par 13 procentpunktiem augstāk (koeficients 3,85); PSV – Atleti: modelis PSV vērtē par 9 procentpunktiem augstāk (koeficients 3,55). Šīs būs pirmās kandidātes vērtības spēlēm.",
-        "Līdzsvarotākās spēles: Dortmund – Inter (2,55 / 3,70 / 2,65), AEK – Galatasaray (2,55 / 3,70 / 2,68) un Real Betis – Como (2,72 / 3,70 / 2,50)."
+        "Lielākie favorīti: Bayern pret Slavia (1,14), Villarreal pret Sabah (1,20) un Liverpool pret Porto (1,48).",
+        "Formas kontrasts: Barcelona uzvarējusi sešās spēlēs pēc kārtas, Arsenal pēdējās sešās spēlēs piecas reizes nospēlēja neizšķirti, Shakhtar sešās spēlēs guvusi vienus vārtus, bet Man Utd ielaida 17.",
+        "Vērtības likmes: “Man City vai neizšķirts” (2,02; Barcelona bez Yamal un Pedri), Leipzig vai neizšķirts Mančestrā (2,14) un mazāk par 2,5 vārtiem Bratislavā (2,35).",
+        "Betsafe koeficienti ir no 27. novembra. Kopš tā laika ir notikušas būtiskas traumas (Pedri, Mbappé), tāpēc pirms likmes pārbaudi aktuālos koeficientus."
       ],
       "matches": [
         {
@@ -2580,21 +2580,50 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 40,
+            "1": 37,
             "X": 24,
-            "2": 36,
+            "2": 39,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: Viking 2,80, neizšķirts 3,85, Feyenoord 2,38 (bez uzcenojuma ≈ 34 % / 25 % / 41 %). Modelis (Prediball): 40 % / 24 % / 36 %. Pēc 5. kārtas Viking ir 27. vietā (4 p.), Feyenoord – 32. vietā (3 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "2:2",
+          "pick": "Abas gūst vārtus: Jā",
+          "pickOdds": 1.32,
+          "alt": "Vairāk par 2,5 vārtiem – 1,37",
+          "note": "Viking četrās no piecām Čempionu līgas spēlēm ielaida vismaz divus vārtus, bet Feyenoord pēdējās sešās spēlēs piedzīvoja piecus zaudējumus. Abām komandām aizsardzība ir vāja, tāpēc tiek gaidīta vārtiem bagāta spēle. Betsafe: 2,80 / 3,85 / 2,38 (bez uzcenojuma ≈ 34 % / 25 % / 41 %; modelis 37 % / 24 % / 39 %).",
+          "players": [
+            {
+              "name": "Nacho Ferri",
+              "club": "Viking",
+              "odds": 2.5,
+              "pct": 40,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Peter Christiansen",
+              "club": "Viking",
+              "odds": 2.55,
+              "pct": 39,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2614,21 +2643,58 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 78,
-            "X": 13,
-            "2": 9,
+            "1": 83,
+            "X": 11,
+            "2": 6,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "3:0",
           "pick": "Villarreal uzvara",
           "pickOdds": 1.2,
-          "alt": "",
-          "note": "Betsafe: Villarreal 1,20, neizšķirts 8,00, Sabah 13,00 (bez uzcenojuma ≈ 80 % / 12 % / 7 %). Modelis (Prediball): 78 % / 13 % / 9 %. Pēc 5. kārtas Villarreal ir 24. vietā (6 p.), Sabah – 33. vietā (3 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Vairāk par 2,5 vārtiem – 1,23",
+          "note": "Villarreal pēdējās sešās spēlēs uzvarēja piecās, tostarp 1:0 Prāgā. Sabah Čempionu līgā ir ielaidusi 4 vārtus gan pret Barcelona, gan Viking. Betsafe: 1,20 / 8,00 / 13,00 (bez uzcenojuma ≈ 80 % / 12 % / 7 %; modelis 83 % / 11 % / 6 %).",
+          "players": [
+            {
+              "name": "Georges Mikautadze",
+              "club": "Villarreal",
+              "odds": 1.53,
+              "pct": 65,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Gerard Moreno",
+              "club": "Villarreal",
+              "odds": 1.62,
+              "pct": 62,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Ayoze Pérez",
+              "club": "Villarreal",
+              "odds": 1.75,
+              "pct": 57,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2648,21 +2714,50 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 41,
+            "1": 37,
             "X": 26,
-            "2": 33,
+            "2": 37,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: AEK Athens 2,55, neizšķirts 3,70, Galatasaray 2,68 (bez uzcenojuma ≈ 38 % / 26 % / 36 %). Modelis (Prediball): 41 % / 26 % / 33 %. Pēc 5. kārtas AEK Athens ir 31. vietā (3 p.), Galatasaray – 14. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:1",
+          "pick": "Galatasaray vai neizšķirts",
+          "pickOdds": 1.53,
+          "alt": "Abas gūst vārtus – 1,45",
+          "note": "Galatasaray ir lieliskā formā: piecas uzvaras un neizšķirts pēdējās sešās spēlēs, tostarp 1:0 pret Aston Villa. AEK Čempionu līgā ir uzvarējusi tikai vienreiz, bet mājās pārspēja PAOK. Betsafe: 2,55 / 3,70 / 2,68 (bez uzcenojuma ≈ 38 % / 26 % / 36 %; modelis 37 % / 26 % / 37 %).",
+          "players": [
+            {
+              "name": "Victor Osimhen",
+              "club": "Galatasaray",
+              "odds": 1.85,
+              "pct": 54,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Deniz Gül",
+              "club": "Galatasaray",
+              "odds": 2.95,
+              "pct": 34,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2682,21 +2777,58 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 50,
-            "X": 23,
-            "2": 27,
+            "1": 64,
+            "X": 20,
+            "2": 16,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "2:1",
           "pick": "Roma uzvara",
           "pickOdds": 1.6,
-          "alt": "",
-          "note": "Betsafe: Roma 1,60, neizšķirts 4,50, Sporting CP 5,30 (bez uzcenojuma ≈ 60 % / 21 % / 18 %). Modelis (Prediball): 50 % / 23 % / 27 %. Modelis Sporting CP vērtē par 9 procentpunktiem augstāk nekā Betsafe koeficients (5,30), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas Roma ir 25. vietā (5 p.), Sporting CP – 9. vietā (10 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Abas gūst vārtus – 1,50",
+          "note": "Roma mājās pārspēja Monza ar 4:0 un Parīzē nospēlēja 2:2 ar PSG. Sporting līgā ir 9. vietā (10 p.) un nesen Portugālē zaudēja Porto (0:2), bet Lisabonā ar 2:2 nospēlēja pret Man Utd. Betsafe: 1,60 / 4,50 / 5,30 (bez uzcenojuma ≈ 60 % / 21 % / 18 %; modelis 64 % / 20 % / 16 %).",
+          "players": [
+            {
+              "name": "Donyell Malen",
+              "club": "Roma",
+              "odds": 1.58,
+              "pct": 63,
+              "note": "Iesita arī Parīzē.",
+              "ours": ""
+            },
+            {
+              "name": "Paulo Dybala",
+              "club": "Roma",
+              "odds": 2.62,
+              "pct": 38,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Luis Suárez",
+              "club": "Sporting",
+              "odds": 3.0,
+              "pct": 33,
+              "note": "Pret Man Utd divi vārti.",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2716,28 +2848,78 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 38,
+            "1": 25,
             "X": 24,
-            "2": 38,
+            "2": 51,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Paris uzvara",
+          "score": "1:2",
+          "pick": "PSG uzvara",
           "pickOdds": 1.88,
-          "alt": "",
-          "note": "Betsafe: Aston Villa 3,85, neizšķirts 4,05, Paris 1,88 (bez uzcenojuma ≈ 25 % / 24 % / 51 %). Modelis (Prediball): 38 % / 24 % / 38 %. Modelis Aston Villa vērtē par 13 procentpunktiem augstāk nekā Betsafe koeficients (3,85), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas Aston Villa ir 11. vietā (9 p.), Paris – 2. vietā (13 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Abas gūst vārtus – 1,43",
+          "note": "Betsafe: 3,85 / 4,05 / 1,88 (bez uzcenojuma ≈ 25 % / 24 % / 51 %; modelis 25 % / 24 % / 51 %).",
+          "players": [
+            {
+              "name": "Ousmane Dembélé",
+              "club": "PSG",
+              "odds": 2.2,
+              "pct": 45,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Ferran Torres",
+              "club": "PSG",
+              "odds": 2.38,
+              "pct": 42,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Senny Mayulu",
+              "club": "PSG",
+              "odds": 2.9,
+              "pct": 34,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
+            },
+            {
+              "label": "WhoScored: spēles priekšskats",
+              "url": "https://www.whoscored.com/matches/2029161/preview/europe-champions-league-2026-2027-aston-villa-paris-saint-germain"
             }
           ],
           "espn": {
             "event": "401915286",
             "home": "362",
             "away": "160"
-          }
+          },
+          "featured": {
+            "type": "svariga",
+            "why": "PSG (2. vieta, 13 p.) brauc uz Birmingemu, kur 2025. gadā zaudēja ar 2:3."
+          },
+          "analysis": [
+            "PSG šosezon Čempionu līgā vēl nav zaudējusi (4 uzvaras, neizšķirts, vārtu starpība +15), un pēdējās sešās spēlēs piecas reizes uzvarēja. Taču komandas sastāvā nav Désiré Doué un Khvicha Kvaratskhelia (krusteniskās saites), un Fabián Ruiz ir apšaubāms. Uzbrukumā spēlēs Dembélé, Mayulu un Ferran Torres.",
+            "Aston Villa pēdējās sešās spēlēs piedzīvoja četrus neizšķirtus (3:3 ar Palace, 4:4 ar Man Utd, 2:2, 0:0) un tikai vienu uzvaru. Komandai joprojām trūkst Amadou Onana, un savainots ir Matteo Ruggeri. Villa Park gan ir grūts laukums: 2025. gada ceturtdaļfinālā Villa šeit pārspēja PSG ar 3:2, bet augustā Superkausā zaudēja ar 1:2.",
+            "PSG koeficients 1,88 atbilst modelim (51 %), tāpēc šajā spēlē īpašas vērtības nav. Villa pēdējās sešās spēlēs vārtus guva četrās, tāpēc “abas gūst vārtus” (1,43) ir loģiska alternatīva."
+          ]
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2750,28 +2932,91 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 49,
-            "X": 22,
-            "2": 29,
+            "1": 51,
+            "X": 21,
+            "2": 28,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Barcelona uzvara",
-          "pickOdds": 1.78,
-          "alt": "",
-          "note": "Betsafe: Barcelona 1,78, neizšķirts 4,60, Man City 3,90 (bez uzcenojuma ≈ 54 % / 21 % / 25 %). Modelis (Prediball): 49 % / 22 % / 29 %. Pēc 5. kārtas Barcelona ir 4. vietā (12 p.), Man City – 8. vietā (10 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "2:2",
+          "pick": "Man City vai neizšķirts",
+          "pickOdds": 2.02,
+          "alt": "Abas gūst vārtus – 1,26 · Vairāk par 2,5 – 1,23",
+          "note": "Betsafe: 1,78 / 4,60 / 3,90 (bez uzcenojuma ≈ 54 % / 21 % / 25 %; modelis 51 % / 21 % / 28 %).",
+          "players": [
+            {
+              "name": "Raphinha",
+              "club": "Barcelona",
+              "odds": 1.95,
+              "pct": 51,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Gabriel Jesus",
+              "club": "Barcelona",
+              "odds": 2.3,
+              "pct": 43,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Rayan Cherki",
+              "club": "Man City",
+              "odds": 3.6,
+              "pct": 28,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Phil Foden",
+              "club": "Man City",
+              "odds": 4.0,
+              "pct": 25,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
+            },
+            {
+              "label": "ESPN: Pedri nespēlēs pret City",
+              "url": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game"
+            },
+            {
+              "label": "beIN SPORTS: City traumas",
+              "url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/manchester-city-could-arrive-at-camp-nou-weakened-2026-12-06"
             }
           ],
           "espn": {
             "event": "401915285",
             "home": "83",
             "away": "382"
-          }
+          },
+          "featured": {
+            "type": "vertiba",
+            "why": "Barcelona bez Lamine Yamal un Pedri, City koeficients 3,90 noteikts vēl pirms Pedri traumas."
+          },
+          "analysis": [
+            "Barcelona ir lieliskā formā: sešas uzvaras pēc kārtas un 20 gūti vārti, tostarp divas uzvaras pār Atletico. Taču pret City tā spēlēs bez divām savām radošākajām figūrām. Lamine Yamal šogad vairs nespēlēs, bet Pedri sestdien pret Celta savainoja cirksni. Apšaubāms ir arī João Cancelo. Gavi un Rodri spēlēs pussardzē, bet uzbrukumā vadošā loma būs Raphinha (koeficients gūt vārtus 1,95).",
+            "Man City pēdējās sešās spēlēs uzvarēja tikai vienreiz, bet zaudēja arī tikai vienreiz (četri neizšķirti, tostarp 2:2 ar Arsenal un Napoli). Pret Brentford ar 1:1 iesita Erling Haaland (no 11 m), taču tika traumēts Mateo Kovačić, un sāpes jutis arī Matheus Nunes.",
+            "Betsafe koeficienti (1,78 / 4,60 / 3,90) noteikti 27. novembrī, vēl pirms Pedri traumas. Tagad modelis City dod 28 % iespēju uzvarēt, un tas ir vairāk, nekā rāda koeficients 3,90. Tāpēc šeit iesakām “City vai neizšķirts” (2,02), nevis tīru Barcelona uzvaru. Abas komandas ielaiž vārtus regulāri, tāpēc “abas gūst vārtus” (1,26) ir ļoti ticams, taču ar zemu koeficientu."
+          ],
+          "valueSide": "2"
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2784,21 +3029,58 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 71,
-            "X": 17,
-            "2": 12,
+            "1": 84,
+            "X": 11,
+            "2": 5,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "4:0",
           "pick": "Bayern München uzvara",
           "pickOdds": 1.14,
-          "alt": "",
-          "note": "Betsafe: Bayern München 1,14, neizšķirts 9,50, Slavia Praha 19,00 (bez uzcenojuma ≈ 85 % / 10 % / 5 %). Modelis (Prediball): 71 % / 17 % / 12 %. Pēc 5. kārtas Bayern München ir 15. vietā (8 p.), Slavia Praha – 35. vietā (1 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Vairāk par 2,5 vārtiem – 1,22",
+          "note": "Bayern Čempionu līgā ir tikai 15. vietā (8 p.) un pēdējā spēlē zaudēja Lillē, tāpēc mājās šī ir obligāta uzvara. Harry Kane ir traumēts. Slavia ir 35. vietā, un tai ir tikai viens punkts. Betsafe: 1,14 / 9,50 / 19,00 (bez uzcenojuma ≈ 85 % / 10 % / 5 %; modelis 84 % / 11 % / 5 %).",
+          "players": [
+            {
+              "name": "Michael Olise",
+              "club": "Bayern",
+              "odds": 1.85,
+              "pct": 54,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Luis Díaz",
+              "club": "Bayern",
+              "odds": 2.1,
+              "pct": 48,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Lennart Karl",
+              "club": "Bayern",
+              "odds": 2.2,
+              "pct": 45,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2818,28 +3100,75 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 47,
-            "X": 20,
-            "2": 33,
+            "1": 48,
+            "X": 23,
+            "2": 29,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Man Utd uzvara",
-          "pickOdds": 1.9,
-          "alt": "",
-          "note": "Betsafe: Man Utd 1,90, neizšķirts 4,25, Leipzig 3,65 (bez uzcenojuma ≈ 51 % / 23 % / 26 %). Modelis (Prediball): 47 % / 20 % / 33 %. Pēc 5. kārtas Man Utd ir 19. vietā (7 p.), Leipzig – 23. vietā (6 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "2:2",
+          "pick": "Abas gūst vārtus: Jā",
+          "pickOdds": 1.33,
+          "alt": "Leipzig vai neizšķirts – 2,14",
+          "note": "Betsafe: 1,90 / 4,25 / 3,65 (bez uzcenojuma ≈ 51 % / 23 % / 26 %; modelis 48 % / 23 % / 29 %).",
+          "players": [
+            {
+              "name": "Bryan Mbeumo",
+              "club": "Man Utd",
+              "odds": 2.5,
+              "pct": 40,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Bruno Fernandes",
+              "club": "Man Utd",
+              "odds": 2.8,
+              "pct": 36,
+              "note": "Pret Sporting divi vārti.",
+              "ours": ""
+            },
+            {
+              "name": "Matheus Cunha",
+              "club": "Man Utd",
+              "odds": 2.88,
+              "pct": 35,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
             "event": "401915371",
             "home": "360",
             "away": "11420"
-          }
+          },
+          "featured": {
+            "type": "vertiba",
+            "why": "Man Utd pēdējās sešās spēlēs ielaida 17 vārtus; Leipzig ar 3,65 ir pārāk zemu novērtēta."
+          },
+          "analysis": [
+            "Man Utd aizsardzība ir sabrukusi: pēdējās sešās spēlēs ielaisti 17 vārti, tostarp 0:4 mājās pret Brentford, 0:4 pret Liverpool un 4:4 pret Villa. Čempionu līgā komandai ir 7 punkti un 19. vieta, tāpēc šī ir svarīga spēle. Turklāt Youri Tielemans 5. kārtā Lisabonā tika noraidīts un, visticamāk, šajā spēlē nespēlēs.",
+            "Leipzig formā ir krietni stabilāka: uzvaras pār Lens (3:1) un Union (5:1), kā arī 5:4 kausa spēlē Leverkūzenē. Pēdējā spēlē komanda gan mājās zaudēja Mainz ar 1:3.",
+            "Modelis Leipzig dod 29 % iespēju uzvarēt, bet koeficients 3,65 atbilst tikai 26 %. Pamata ieteikums ir “abas gūst vārtus” (1,33), jo abas komandas ielaiž gandrīz katrā spēlē. Vērtības likme ir “Leipzig vai neizšķirts” (2,14)."
+          ],
+          "valueSide": "2"
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2852,21 +3181,50 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 49,
+            "1": 54,
             "X": 23,
-            "2": 28,
+            "2": 23,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "1:0",
           "pick": "Napoli uzvara",
           "pickOdds": 1.78,
-          "alt": "",
-          "note": "Betsafe: Napoli 1,78, neizšķirts 4,25, Club Brugge 4,20 (bez uzcenojuma ≈ 54 % / 23 % / 23 %). Modelis (Prediball): 49 % / 23 % / 28 %. Pēc 5. kārtas Napoli ir 28. vietā (4 p.), Club Brugge – 13. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Mazāk par 2,5 vārtiem – 2,90",
+          "note": "Napoli pēdējās četrās Serie A spēlēs guva tikai divus vārtus (0:1, 0:0, 1:0, 1:1), tāpēc likme uz mazāk par 2,5 vārtiem ir ar interesantu koeficientu. Club Brugge pēdējās divās spēlēs zaudēja Liverpool (0:3) un Standard (1:3). Betsafe: 1,78 / 4,25 / 4,20 (bez uzcenojuma ≈ 54 % / 23 % / 23 %; modelis 54 % / 23 % / 23 %).",
+          "players": [
+            {
+              "name": "Rasmus Højlund",
+              "club": "Napoli",
+              "odds": 2.2,
+              "pct": 45,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Scott McTominay",
+              "club": "Napoli",
+              "odds": 2.8,
+              "pct": 36,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2886,21 +3244,42 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 30,
-            "X": 27,
-            "2": 43,
+            "1": 36,
+            "X": 25,
+            "2": 39,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: Real Betis 2,72, neizšķirts 3,70, Como 2,50 (bez uzcenojuma ≈ 35 % / 26 % / 39 %). Modelis (Prediball): 30 % / 27 % / 43 %. Pēc 5. kārtas Real Betis ir 6. vietā (12 p.), Como – 3. vietā (12 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:1",
+          "pick": "Como vai neizšķirts",
+          "pickOdds": 1.49,
+          "alt": "Abas gūst vārtus – 1,45",
+          "note": "Como ir trešā līgas fāzes tabulā, un Serie A tā uzvarēja Juventus ar 3:0. Betis pēdējā spēlē Madridē pārspēja Atletico ar 6:5, bet pirms tam mājās zaudēja Rayo (0:1). Betsafe: 2,72 / 3,70 / 2,50 (bez uzcenojuma ≈ 35 % / 26 % / 39 %; modelis 36 % / 25 % / 39 %).",
+          "players": [
+            {
+              "name": "Cucho Hernández",
+              "club": "Real Betis",
+              "odds": 2.95,
+              "pct": 34,
+              "note": "Pret Slovan divi vārti.",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -2920,28 +3299,45 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 24,
-            "X": 29,
-            "2": 47,
+            "1": 19,
+            "X": 22,
+            "2": 59,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Shakhtar uzvara",
-          "pickOdds": 1.68,
-          "alt": "",
-          "note": "Betsafe: S. Bratislava 4,95, neizšķirts 4,15, Shakhtar 1,68 (bez uzcenojuma ≈ 19 % / 23 % / 57 %). Modelis (Prediball): 24 % / 29 % / 47 %. Pēc 5. kārtas S. Bratislava ir 36. vietā (0 p.), Shakhtar – 26. vietā (4 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
+          "score": "0:1",
+          "pick": "Mazāk par 2,5 vārtiem",
+          "pickOdds": 2.35,
+          "alt": "Shakhtar uzvara – 1,68",
+          "note": "Betsafe: 4,95 / 4,15 / 1,68 (bez uzcenojuma ≈ 19 % / 23 % / 57 %; modelis 19 % / 22 % / 59 %).",
           "players": [],
           "sources": [
             {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
+            {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
             }
           ],
           "espn": {
             "event": "401915282",
             "home": "521",
             "away": "493"
-          }
+          },
+          "featured": {
+            "type": "vertiba",
+            "why": "Shakhtar pēdējās sešās spēlēs guva tikai vienus vārtus; mazāk par 2,5 vārtiem ar 2,35."
+          },
+          "analysis": [
+            "Shakhtar ir 1,68 favorīts pret vienīgo komandu bez punktiem, bet tai ir nopietnas problēmas uzbrukumā. Pēdējās sešās spēlēs Shakhtar guva vienus vārtus: trīs reizes 0:0, 1:1 un divi 0:1 zaudējumi Čempionu līgā (Fenerbahçe, Sporting).",
+            "Slovan Čempionu līgā ielaida daudz (vārtu starpība −18), taču vietējās spēlēs pēdējās piecās spēlēs ielaida tikai četrus vārtus.",
+            "Tāpēc vērtīgākā likme nav Shakhtar uzvara, bet “mazāk par 2,5 vārtiem” (2,35, aptuveni 43 %). Ja tomēr gribas likt uz rezultātu, Shakhtar uzvara (1,68) joprojām ir loģiska, taču uzvara ar 1:0 vai 2:0 ir krietni ticamāka nekā lieli skaitļi."
+          ]
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -2954,28 +3350,86 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 52,
+            "1": 43,
             "X": 24,
-            "2": 24,
+            "2": 33,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: Arsenal 2,15, neizšķirts 3,90, Real Madrid 3,15 (bez uzcenojuma ≈ 45 % / 25 % / 31 %). Modelis (Prediball): 52 % / 24 % / 24 %. Pēc 5. kārtas Arsenal ir 7. vietā (11 p.), Real Madrid – 1. vietā (15 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:1",
+          "pick": "Arsenal vai neizšķirts",
+          "pickOdds": 1.32,
+          "alt": "Neizšķirts – 3,90 · Abas gūst vārtus – 1,48",
+          "note": "Betsafe: 2,15 / 3,90 / 3,15 (bez uzcenojuma ≈ 45 % / 25 % / 31 %; modelis 43 % / 24 % / 33 %).",
+          "players": [
+            {
+              "name": "Kylian Mbappé",
+              "club": "Real Madrid",
+              "odds": 2.1,
+              "pct": 48,
+              "note": "Apšaubāms (augšstilba problēmas).",
+              "ours": ""
+            },
+            {
+              "name": "Viktor Gyökeres",
+              "club": "Arsenal",
+              "odds": 2.5,
+              "pct": 40,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Kai Havertz",
+              "club": "Arsenal",
+              "odds": 2.9,
+              "pct": 34,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Vinícius Júnior",
+              "club": "Real Madrid",
+              "odds": 3.5,
+              "pct": 29,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
+            },
+            {
+              "label": "WiseVoter: Real Madrid traumas",
+              "url": "https://wisevoter.com/world/2026/12/06/real-madrid-arsenal-champions-league-injury-news"
             }
           ],
           "espn": {
             "event": "401915367",
             "home": "359",
             "away": "86"
-          }
+          },
+          "featured": {
+            "type": "svariga",
+            "why": "Kārtas galvenā spēle: 7. vieta (11 p.) pret 1. vietu (15 p.)."
+          },
+          "analysis": [
+            "Real Madrid ir vienīgā komanda bez punktu zaudējumiem (5 uzvaras no 5, vārtu starpība +10). Arsenal vēl nav zaudējusi (3 uzvaras, 2 neizšķirti) un ielaidusi vismazāk vārtu turnīrā. Pēdējās divās savstarpējās spēlēs (2025. gada ceturtdaļfinālā) Arsenal uzvarēja ar 3:0 un 2:1.",
+            "Svarīgākā tendence: Arsenal pēdējās sešās spēlēs piecas reizes nospēlēja neizšķirti (1:1 ar Tottenham, Brentford un Dortmund, 2:2 ar City un Newcastle). Real nedēļas nogalē Bilbao nospēlēja 1:1, un 28. novembrī mājās zaudēja Alavés (1:2).",
+            "Real sastāvā trūks Ibrahima Konaté (ikru trauma), un Kylian Mbappé ir apšaubāms augšstilba problēmu dēļ. Ja Mbappé nespēlēs, Real uzbrukuma potenciāls būtiski samazināsies. Galvenais ieteikums ir drošais “Arsenal vai neizšķirts” (1,32). Kam patīk risks, tam ņemot vērā Arsenal neizšķirtu sēriju, tīrs neizšķirts ar 3,90 ir interesants."
+          ]
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -2993,23 +3447,69 @@
             "2": 37,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: B. Dortmund 2,55, neizšķirts 3,70, Inter 2,65 (bez uzcenojuma ≈ 38 % / 26 % / 36 %). Modelis (Prediball): 38 % / 25 % / 37 %. Pēc 5. kārtas B. Dortmund ir 10. vietā (10 p.), Inter – 12. vietā (9 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:2",
+          "pick": "Inter vai neizšķirts",
+          "pickOdds": 1.53,
+          "alt": "Abas gūst vārtus – 1,39",
+          "note": "Betsafe: 2,55 / 3,70 / 2,65 (bez uzcenojuma ≈ 38 % / 26 % / 36 %; modelis 38 % / 25 % / 37 %).",
+          "players": [
+            {
+              "name": "Serhou Guirassy",
+              "club": "Dortmund",
+              "odds": 2.2,
+              "pct": 45,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Lautaro Martínez",
+              "club": "Inter",
+              "odds": 2.4,
+              "pct": 42,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Marcus Thuram",
+              "club": "Inter",
+              "odds": 2.5,
+              "pct": 40,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
             "event": "401915368",
             "home": "124",
             "away": "110"
-          }
+          },
+          "featured": {
+            "type": "svariga",
+            "why": "Divas 9–10 punktu komandas; Inter janvārī Dortmundē uzvarēja ar 2:0."
+          },
+          "analysis": [
+            "Inter ir sešās spēlēs pēc kārtas bez zaudējumiem (4 uzvaras, 2 neizšķirti), tostarp 2:0 pret Stuttgart Čempionu līgā un 2:0 pret Como. Interesanti, ka divās spēlēs tā nospēlēja 4:4 (Frosinone, Atalanta).",
+            "Dortmund formā ir nestabila: zaudējumi Leverkusen (1:2) un kausā Frankfurtē (2:5), bet arī uzvaras Gelzenkirhenē un Mēnhengladbahā ar 1:0. Londonā pret Arsenal nospēlēja 1:1. Serhou Guirassy atgriezās pēc traumas, un viņa koeficients gūt vārtus ir 2,20.",
+            "Koeficienti ir gandrīz vienādi (2,55 / 3,70 / 2,65). Inter formas un pēdējās savstarpējās spēles (2:0 Dortmundē 2026. gada janvārī) dēļ izvēlamies “Inter vai neizšķirts” (1,53)."
+          ]
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3022,21 +3522,42 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 36,
-            "X": 24,
-            "2": 40,
+            "1": 34,
+            "X": 25,
+            "2": 41,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: LASK 2,80, neizšķirts 3,70, Fenerbahçe 2,45 (bez uzcenojuma ≈ 34 % / 26 % / 39 %). Modelis (Prediball): 36 % / 24 % / 40 %. Pēc 5. kārtas LASK ir 21. vietā (6 p.), Fenerbahçe – 16. vietā (8 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:1",
+          "pick": "Abas gūst vārtus: Jā",
+          "pickOdds": 1.43,
+          "alt": "Fenerbahçe vai neizšķirts – 1,43",
+          "note": "Abas komandas Čempionu līgā ir ar 6–8 punktiem un cīnās par vietu labāko 24 komandu vidū. Vasarā Fenerbahçe Lincā uzvarēja ar 2:1. Fenerbahçe mājās ir uzvarējusi Liverpool, bet Turcijā izbraukumā sagrāva Çorum ar 5:0. Betsafe: 2,80 / 3,70 / 2,45 (bez uzcenojuma ≈ 34 % / 26 % / 39 %; modelis 34 % / 25 % / 41 %).",
+          "players": [
+            {
+              "name": "Vedat Muriqi",
+              "club": "Fenerbahçe",
+              "odds": 2.75,
+              "pct": 36,
+              "note": "Uzvaras vārti Doneckas komandai.",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -3056,21 +3577,42 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 40,
+            "1": 43,
             "X": 24,
-            "2": 36,
+            "2": 33,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
+          "score": "1:1",
+          "pick": "Bodø/Glimt vai neizšķirts",
           "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: Lens 2,28, neizšķirts 3,80, Bodø/Glimt 3,00 (bez uzcenojuma ≈ 42 % / 25 % / 32 %). Modelis (Prediball): 40 % / 24 % / 36 %. Pēc 5. kārtas Lens ir 34. vietā (3 p.), Bodø/Glimt – 20. vietā (7 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Bodø/Glimt uzvara – 3,00",
+          "note": "Lens pēdējās sešās spēlēs zaudēja četrreiz, tostarp mājās Como ar 1:9. Bodø/Glimt pēdējā Čempionu līgas spēlē nosargāja sauso spēli un uzvarēja LASK. Betsafe: 2,28 / 3,80 / 3,00 (bez uzcenojuma ≈ 42 % / 25 % / 32 %; modelis 43 % / 24 % / 33 %).",
+          "players": [
+            {
+              "name": "Florian Thauvin",
+              "club": "Lens",
+              "odds": 2.5,
+              "pct": 40,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -3090,28 +3632,70 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 62,
-            "X": 21,
-            "2": 17,
+            "1": 65,
+            "X": 20,
+            "2": 15,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "2:0",
           "pick": "Liverpool uzvara",
           "pickOdds": 1.48,
-          "alt": "",
-          "note": "Betsafe: Liverpool 1,48, neizšķirts 4,90, Porto 6,40 (bez uzcenojuma ≈ 65 % / 20 % / 15 %). Modelis (Prediball): 62 % / 21 % / 17 %. Pēc 5. kārtas Liverpool ir 5. vietā (12 p.), Porto – 22. vietā (6 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Alexander Isak gūs vārtus – 2,05",
+          "note": "Betsafe: 1,48 / 4,90 / 6,40 (bez uzcenojuma ≈ 65 % / 20 % / 15 %; modelis 65 % / 20 % / 15 %).",
+          "players": [
+            {
+              "name": "Alexander Isak",
+              "club": "Liverpool",
+              "odds": 2.05,
+              "pct": 49,
+              "note": "Brugē divi vārti.",
+              "ours": ""
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "club": "Liverpool",
+              "odds": 3.5,
+              "pct": 29,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
+            },
+            {
+              "label": "DaveOCKOP: Porto traumas",
+              "url": "https://www.daveockop.com/latest-news/porto-suffer-injury-scare-ahead-of-liverpool-champions-league-clash/"
             }
           ],
           "espn": {
             "event": "401915369",
             "home": "364",
             "away": "437"
-          }
+          },
+          "featured": {
+            "type": "svariga",
+            "why": "Liverpool (5. vieta) pēc 0:3 Londonā pret Porto, kas sešās spēlēs nav zaudējusi."
+          },
+          "analysis": [
+            "Liverpool ar 12 punktiem ir labāko astotniekā (5. vieta). Sestdien gan komanda Londonā zaudēja Chelsea ar 0:3. Alexander Isak Brugē guva divus vārtus, un viņa koeficients gūt vārtus ir 2,05.",
+            "Porto ir neērtāks pretinieks, nekā liek domāt 22. vieta: sešās pēdējās spēlēs tā nav zaudējusi (4 uzvaras, 2 neizšķirti), tostarp 2:0 pret Sporting un 4:1 pret Napoli. Porto gan ir traumu problēmas: Santiago Giménez un William Gomes spēlēja ar traumām.",
+            "Vēsture ir Liverpool pusē: 10 savstarpējās spēlēs nav zaudējusi (7 uzvaras, 3 neizšķirti), un pēdējās četrās spēlēs vārti ir 13:2. Ieteikums ir Liverpool uzvara (1,48)."
+          ]
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3124,21 +3708,42 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 36,
-            "X": 24,
-            "2": 40,
+            "1": 28,
+            "X": 23,
+            "2": 49,
             "src": "Prediball"
           },
-          "score": "",
-          "pick": "Atklāta spēle",
-          "pickOdds": null,
-          "alt": "",
-          "note": "Betsafe: PSV 3,55, neizšķirts 4,10, Atleti 1,95 (bez uzcenojuma ≈ 27 % / 23 % / 49 %). Modelis (Prediball): 36 % / 24 % / 40 %. Modelis PSV vērtē par 9 procentpunktiem augstāk nekā Betsafe koeficients (3,55), tāpēc šī ir iespējama vērtības spēle. Pēc 5. kārtas PSV ir 30. vietā (4 p.), Atleti – 18. vietā (7 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "score": "1:2",
+          "pick": "Atleti uzvara",
+          "pickOdds": 1.95,
+          "alt": "Vairāk par 2,5 vārtiem",
+          "note": "Atleti aizsardzība svārstās: mājās zaudējums Betis ar 5:6, bet Čempionu līgā 2:0 pret Viking. PSV Eredivisie uzvarēja visās četrās pēdējās spēlēs, bet Madridē zaudēja ar 1:5. Betsafe: 3,55 / 4,10 / 1,95 (bez uzcenojuma ≈ 27 % / 23 % / 49 %; modelis 28 % / 23 % / 49 %).",
+          "players": [
+            {
+              "name": "Julián Álvarez",
+              "club": "Atleti",
+              "odds": 2.45,
+              "pct": 41,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -3158,21 +3763,50 @@
             "src": "Betsafe.lv, 27. nov."
           },
           "model": {
-            "1": 47,
-            "X": 26,
-            "2": 27,
+            "1": 56,
+            "X": 22,
+            "2": 22,
             "src": "Prediball"
           },
-          "score": "",
+          "score": "2:1",
           "pick": "Stuttgart uzvara",
           "pickOdds": 1.75,
-          "alt": "",
-          "note": "Betsafe: Stuttgart 1,75, neizšķirts 4,20, Lille 4,45 (bez uzcenojuma ≈ 55 % / 23 % / 22 %). Modelis (Prediball): 47 % / 26 % / 27 %. Pēc 5. kārtas Stuttgart ir 17. vietā (7 p.), Lille – 29. vietā (4 p.). Vārtu guvēji, izceltās spēles un analīze tiks pievienoti pirms kārtas.",
-          "players": [],
+          "alt": "Abas gūst vārtus",
+          "note": "Stuttgart pēdējās sešās spēlēs ir svārstīga: 2:5 zaudējums pret Elversberg, bet arī 1:0 pret Werder. Lille Čempionu līgā pārspēja Bayern, taču pēdējās četrās spēlēs Francijā uzvarēja tikai vienreiz. Betsafe: 1,75 / 4,20 / 4,45 (bez uzcenojuma ≈ 55 % / 23 % / 22 %; modelis 56 % / 22 % / 22 %).",
+          "players": [
+            {
+              "name": "Deniz Undav",
+              "club": "Stuttgart",
+              "odds": 2.3,
+              "pct": 43,
+              "note": "",
+              "ours": ""
+            },
+            {
+              "name": "Ermedin Demirović",
+              "club": "Stuttgart",
+              "odds": 2.38,
+              "pct": 42,
+              "note": "",
+              "ours": ""
+            }
+          ],
           "sources": [
+            {
+              "label": "Betsafe.lv (koeficienti)",
+              "url": "https://www.betsafe.lv/"
+            },
             {
               "label": "Prediball (modeļa varbūtības)",
               "url": "https://www.prediball.com/champions-league/matchday-6/"
+            },
+            {
+              "label": "ESPN (forma un rezultāti)",
+              "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions"
+            },
+            {
+              "label": "SharpBetting (vārtu guvēju koeficienti)",
+              "url": "https://sharpbetting.co.uk/football/champions-league/props"
             }
           ],
           "espn": {
@@ -3182,12 +3816,160 @@
           }
         }
       ],
-      "scorers": [],
+      "scorers": [
+        {
+          "name": "Georges Mikautadze",
+          "club": "Villarreal",
+          "vs": "Sabah",
+          "odds": 1.53,
+          "pct": 65,
+          "note": "Labākā cena 7 bukmeikeru vidū.",
+          "ours": ""
+        },
+        {
+          "name": "Donyell Malen",
+          "club": "Roma",
+          "vs": "Sporting",
+          "odds": 1.58,
+          "pct": 63,
+          "note": "Iesita PSG Parīzē.",
+          "ours": ""
+        },
+        {
+          "name": "Michael Olise",
+          "club": "Bayern",
+          "vs": "Slavia",
+          "odds": 1.85,
+          "pct": 54,
+          "note": "Kane ir traumēts, tāpēc Olise kļūst par Bayern galveno uzbrucēju.",
+          "ours": ""
+        },
+        {
+          "name": "Raphinha",
+          "club": "Barcelona",
+          "vs": "Man City",
+          "odds": 1.95,
+          "pct": 51,
+          "note": "Bez Yamal un Pedri viņš būs galvenais Barcelona uzbrucējs.",
+          "ours": ""
+        },
+        {
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "vs": "Porto",
+          "odds": 2.05,
+          "pct": 49,
+          "note": "Brugē divi vārti.",
+          "ours": ""
+        },
+        {
+          "name": "Kylian Mbappé",
+          "club": "Real Madrid",
+          "vs": "Arsenal",
+          "odds": 2.1,
+          "pct": 48,
+          "note": "Apšaubāms (augšstilbs). Ja nespēlēs, likme parasti tiek atgriezta.",
+          "ours": ""
+        },
+        {
+          "name": "Ousmane Dembélé",
+          "club": "PSG",
+          "vs": "Aston Villa",
+          "odds": 2.2,
+          "pct": 45,
+          "note": "",
+          "ours": ""
+        },
+        {
+          "name": "Serhou Guirassy",
+          "club": "Dortmund",
+          "vs": "Inter",
+          "odds": 2.2,
+          "pct": 45,
+          "note": "Atgriezies pēc traumas.",
+          "ours": ""
+        },
+        {
+          "name": "Lautaro Martínez",
+          "club": "Inter",
+          "vs": "Dortmund",
+          "odds": 2.4,
+          "pct": 42,
+          "note": "Iesita Stuttgart.",
+          "ours": ""
+        },
+        {
+          "name": "Viktor Gyökeres",
+          "club": "Arsenal",
+          "vs": "Real Madrid",
+          "odds": 2.5,
+          "pct": 40,
+          "note": "",
+          "ours": ""
+        }
+      ],
       "cleanSheets": [],
-      "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Koeficienti ņemti no Betsafe.lv un var mainīties. Procenti no koeficientiem ietver bukmeikera uzcenojumu, ja nav norādīts citādi. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
-      "oddsNote": "Koeficienti no Betsafe.lv; tie tiek atjaunoti kopā ar pārējo lapu.",
-      "updatedAt": "2026-11-29T22:44:13Z",
-      "oddsUpdatedAt": "2026-11-27T10:44:57Z"
+      "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Koeficienti var būt mainījušies. Procenti no koeficientiem ietver bukmeikera uzcenojumu, ja nav norādīts citādi. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
+      "oddsNote": "1/X/2, abu komandu vārtu, dubultās iespējas un 2,5 vārtu koeficienti ņemti no Betsafe.lv (27. novembris). Vārtu guvēju koeficienti ir labākā cena starp Lielbritānijas bukmeikeriem (SharpBetting), un Betsafe cena var būt nedaudz zemāka. Procenti pie vārtu guvējiem = 1 / koeficients.",
+      "updatedAt": "2026-12-06T22:49:50Z",
+      "oddsUpdatedAt": "2026-11-27T10:44:57Z",
+      "combo": {
+        "title": "Draugu ekspresis (tikai prieka pēc)",
+        "legs": [
+          {
+            "match": "Bayern – Slavia",
+            "pick": "Bayern uzvara",
+            "odds": 1.14
+          },
+          {
+            "match": "Villarreal – Sabah",
+            "pick": "Villarreal uzvara",
+            "odds": 1.2
+          },
+          {
+            "match": "Liverpool – Porto",
+            "pick": "Liverpool uzvara",
+            "odds": 1.48
+          },
+          {
+            "match": "Roma – Sporting",
+            "pick": "Roma uzvara",
+            "odds": 1.6
+          }
+        ],
+        "note": "Četri lielākie mājinieku favorīti, Betsafe koeficienti, kopā ≈3,24. Arī tik “droša” kombinācija nav garantēta: 5. kārtā Bayern (1,62) Lillē zaudēja."
+      },
+      "valueNote": "Vērtība nozīmē, ka mūsu novērtētā varbūtība ir augstāka, nekā liecina koeficients. Tas nenozīmē, ka likme noteikti izdosies, bet tikai to, ka cena šķiet izdevīga.",
+      "review": {
+        "title": "6. kārtas apskats",
+        "sections": [
+          {
+            "h": "Kopaina",
+            "p": [
+              "Līdz līgas fāzes beigām atlikušas trīs kārtas. Real Madrid (15 p.) un PSG (13 p.) ir tuvu tiešajai vietai astotdaļfinālā, bet četras komandas ar 12 punktiem (Como, Barcelona, Liverpool, Betis) un Arsenal (11 p.) cīnās par vietu labāko astotniekā. Šajā kārtā trīs no tām savā starpā tiekas lielajās spēlēs: Barcelona – City, Arsenal – Real un Villa – PSG.",
+              "Apakšā Slovan (0 p.) un Slavia (1 p.) cerības jau ir minimālas, bet 24. vietas robeža pašlaik ir ap 6 punktiem. Tāpēc spēles Lens – Bodø/Glimt, LASK – Fenerbahçe un Viking – Feyenoord ir svarīgas abām pusēm."
+            ]
+          },
+          {
+            "h": "Traumas maina koeficientus",
+            "p": [
+              "Betsafe koeficienti noteikti 27. novembrī. Kopš tā laika Pedri savainojās (Barcelona jau bez Yamal), Mbappé kļuvis apšaubāms, un City pēc Brentford spēles uzrauga Kovačić un Nunes veselību. Tāpēc ir vērts salīdzināt šos koeficientus ar aktuālajiem Betsafe pirms spēles: ja Barcelona uzvaras koeficients ir pieaudzis virs 1,78, tirgus jau ir reaģējis."
+            ]
+          },
+          {
+            "h": "Vārti",
+            "p": [
+              "Betsafe sagaida daudz vārtu. Vairāk par 2,5 vārtiem Barcelona – City (1,23), Man Utd – Leipzig (1,31) un Viking – Feyenoord (1,37) ir starp zemākajiem koeficientiem. Pretējā virzienā der pievērst uzmanību Napoli (pēdējās četrās spēlēs divi gūti vārti) un Shakhtar (sešās spēlēs viens gūts vārts): šajās spēlēs “mazāk par 2,5” ir ar koeficientu virs 2,30."
+            ]
+          },
+          {
+            "h": "Pirms spēles",
+            "p": [
+              "Pārbaudi sastāvus stundu pirms sākuma, īpaši Mbappé (Real), Cancelo (Barcelona), Kovačić un Nunes (City), Giménez (Porto) un Fabián Ruiz (PSG). 5. kārtā izdevās 10 no 18 ieteikumiem, un trīs lielie favorīti neuzvarēja. Tas atgādina, ka pat koeficients 1,40 nozīmē aptuveni vienu zaudējumu uz trim spēlēm."
+            ]
+          }
+        ]
+      }
     }
   ]
 }
