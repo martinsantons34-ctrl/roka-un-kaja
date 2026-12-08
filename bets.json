@@ -2597,7 +2597,8 @@
               "odds": 2.5,
               "pct": 40,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Peter Christiansen",
@@ -2605,7 +2606,8 @@
               "odds": 2.55,
               "pct": 39,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             }
           ],
           "sources": [
@@ -2630,7 +2632,13 @@
             "event": "401915290",
             "home": "510",
             "away": "142"
-          }
+          },
+          "result": {
+            "h": 3,
+            "a": 2
+          },
+          "hit": true,
+          "resultNote": "Viking uzvarēja ar 3:2: vārtus guva Kristoffer Askildsen, Peter Christiansen un Gianni Stensness, Feyenoord labā – Givairo Read un Luciano Valente."
         },
         {
           "kickoff": "2026-12-08T18:45:00+01:00",
@@ -2660,7 +2668,8 @@
               "odds": 1.53,
               "pct": 65,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Gerard Moreno",
@@ -2668,7 +2677,8 @@
               "odds": 1.62,
               "pct": 62,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Ayoze Pérez",
@@ -2676,7 +2686,8 @@
               "odds": 1.75,
               "pct": 57,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             }
           ],
           "sources": [
@@ -2701,7 +2712,13 @@
             "event": "401915372",
             "home": "102",
             "away": "21922"
-          }
+          },
+          "result": {
+            "h": 4,
+            "a": 2
+          },
+          "hit": true,
+          "resultNote": "Ayoze Pérez guva divus vārtus, vēl iesita Pape Gueye un Georges Mikautadze (90.+5.), Sabah labā – Veljko Simić un Steve Solvet; abas komandas spēli beidza desmitos."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2731,7 +2748,8 @@
               "odds": 1.85,
               "pct": 54,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Deniz Gül",
@@ -2739,7 +2757,8 @@
               "odds": 2.95,
               "pct": 34,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -2764,7 +2783,13 @@
             "event": "401915289",
             "home": "887",
             "away": "432"
-          }
+          },
+          "result": {
+            "h": 3,
+            "a": 3
+          },
+          "hit": true,
+          "resultNote": "Trakās beigas Atēnās: AEK labā Luka Jović iesita no 11 m un Zini guva divus vārtus (pēdējos 90.+2. minūtē), Galatasaray labā – Lucas Torreira un divreiz Barış Alper Yılmaz; izskaņā sarkanās kartītes saņēma Lazaros Rota un Barış Alper Yılmaz."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2794,7 +2819,8 @@
               "odds": 1.58,
               "pct": 63,
               "note": "Iesita arī Parīzē.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Paulo Dybala",
@@ -2802,7 +2828,8 @@
               "odds": 2.62,
               "pct": 38,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Luis Suárez",
@@ -2810,7 +2837,8 @@
               "odds": 3.0,
               "pct": 33,
               "note": "Pret Man Utd divi vārti.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -2835,7 +2863,13 @@
             "event": "401915288",
             "home": "104",
             "away": "2250"
-          }
+          },
+          "result": {
+            "h": 0,
+            "a": 0
+          },
+          "hit": false,
+          "resultNote": "Bezvārtu neizšķirts – Roma pret Sporting neguva nevienus vārtus."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2865,7 +2899,8 @@
               "odds": 2.2,
               "pct": 45,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Ferran Torres",
@@ -2873,7 +2908,8 @@
               "odds": 2.38,
               "pct": 42,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Senny Mayulu",
@@ -2881,7 +2917,8 @@
               "odds": 2.9,
               "pct": 34,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -2919,7 +2956,13 @@
             "PSG šosezon Čempionu līgā vēl nav zaudējusi (4 uzvaras, neizšķirts, vārtu starpība +15), un pēdējās sešās spēlēs piecas reizes uzvarēja. Taču komandas sastāvā nav Désiré Doué un Khvicha Kvaratskhelia (krusteniskās saites), un Fabián Ruiz ir apšaubāms. Uzbrukumā spēlēs Dembélé, Mayulu un Ferran Torres.",
             "Aston Villa pēdējās sešās spēlēs piedzīvoja četrus neizšķirtus (3:3 ar Palace, 4:4 ar Man Utd, 2:2, 0:0) un tikai vienu uzvaru. Komandai joprojām trūkst Amadou Onana, un savainots ir Matteo Ruggeri. Villa Park gan ir grūts laukums: 2025. gada ceturtdaļfinālā Villa šeit pārspēja PSG ar 3:2, bet augustā Superkausā zaudēja ar 1:2.",
             "PSG koeficients 1,88 atbilst modelim (51 %), tāpēc šajā spēlē īpašas vērtības nav. Villa pēdējās sešās spēlēs vārtus guva četrās, tāpēc “abas gūst vārtus” (1,43) ir loģiska alternatīva."
-          ]
+          ],
+          "result": {
+            "h": 1,
+            "a": 1
+          },
+          "hit": false,
+          "resultNote": "Leon Goretzka 35. minūtē izvirzīja Villa vadībā, bet Willian Pacho 88. minūtē izglāba PSG neizšķirtu."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -2949,7 +2992,8 @@
               "odds": 1.95,
               "pct": 51,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Gabriel Jesus",
@@ -2957,7 +3001,8 @@
               "odds": 2.3,
               "pct": 43,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Rayan Cherki",
@@ -2965,7 +3010,8 @@
               "odds": 3.6,
               "pct": 28,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Phil Foden",
@@ -2973,7 +3019,8 @@
               "odds": 4.0,
               "pct": 25,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3016,7 +3063,13 @@
             "Man City pēdējās sešās spēlēs uzvarēja tikai vienreiz, bet zaudēja arī tikai vienreiz (četri neizšķirti, tostarp 2:2 ar Arsenal un Napoli). Pret Brentford ar 1:1 iesita Erling Haaland (no 11 m), taču tika traumēts Mateo Kovačić, un sāpes jutis arī Matheus Nunes.",
             "Betsafe koeficienti (1,78 / 4,60 / 3,90) noteikti 27. novembrī, vēl pirms Pedri traumas. Tagad modelis City dod 28 % iespēju uzvarēt, un tas ir vairāk, nekā rāda koeficients 3,90. Tāpēc šeit iesakām “City vai neizšķirts” (2,02), nevis tīru Barcelona uzvaru. Abas komandas ielaiž vārtus regulāri, tāpēc “abas gūst vārtus” (1,26) ir ļoti ticams, taču ar zemu koeficientu."
           ],
-          "valueSide": "2"
+          "valueSide": "2",
+          "result": {
+            "h": 2,
+            "a": 1
+          },
+          "hit": false,
+          "resultNote": "Fermín López atklāja rezultātu, Erling Haaland 73. minūtē izlīdzināja, bet Raphinha 78. minūtē guva uzvaras vārtus."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -3046,7 +3099,8 @@
               "odds": 1.85,
               "pct": 54,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Luis Díaz",
@@ -3054,7 +3108,8 @@
               "odds": 2.1,
               "pct": 48,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Lennart Karl",
@@ -3062,7 +3117,8 @@
               "odds": 2.2,
               "pct": 45,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             }
           ],
           "sources": [
@@ -3087,7 +3143,13 @@
             "event": "401915284",
             "home": "132",
             "away": "494"
-          }
+          },
+          "result": {
+            "h": 3,
+            "a": 5
+          },
+          "hit": false,
+          "resultNote": "Vēsturisks pārsteigums: līdz šim neuzvarējusī Slavia Minhenē uzvarēja ar 5:3 – Oskar Kubiak un David Jurásek guva pa diviem vārtiem, vēl iesita Mubarak Suleiman; Bayern labā – Hiroki Ito, Lennart Karl un Michael Olise."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -3117,7 +3179,8 @@
               "odds": 2.5,
               "pct": 40,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Bruno Fernandes",
@@ -3125,7 +3188,8 @@
               "odds": 2.8,
               "pct": 36,
               "note": "Pret Sporting divi vārti.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Matheus Cunha",
@@ -3133,7 +3197,8 @@
               "odds": 2.88,
               "pct": 35,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3168,7 +3233,13 @@
             "Leipzig formā ir krietni stabilāka: uzvaras pār Lens (3:1) un Union (5:1), kā arī 5:4 kausa spēlē Leverkūzenē. Pēdējā spēlē komanda gan mājās zaudēja Mainz ar 1:3.",
             "Modelis Leipzig dod 29 % iespēju uzvarēt, bet koeficients 3,65 atbilst tikai 26 %. Pamata ieteikums ir “abas gūst vārtus” (1,33), jo abas komandas ielaiž gandrīz katrā spēlē. Vērtības likme ir “Leipzig vai neizšķirts” (2,14)."
           ],
-          "valueSide": "2"
+          "valueSide": "2",
+          "result": {
+            "h": 1,
+            "a": 1
+          },
+          "hit": true,
+          "resultNote": "Mason Mount 33. minūtē guva vārtus, Ridle Baku 63. minūtē izlīdzināja."
         },
         {
           "kickoff": "2026-12-08T21:00:00+01:00",
@@ -3198,7 +3269,8 @@
               "odds": 2.2,
               "pct": 45,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Scott McTominay",
@@ -3206,7 +3278,8 @@
               "odds": 2.8,
               "pct": 36,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3231,7 +3304,13 @@
             "event": "401915287",
             "home": "114",
             "away": "570"
-          }
+          },
+          "result": {
+            "h": 2,
+            "a": 1
+          },
+          "hit": true,
+          "resultNote": "Rasmus Højlund atklāja rezultātu, Nicolò Tresoldi izlīdzināja, bet Kevin De Bruyne 81. minūtē realizēja 11 m soda sitienu."
         },
         {
           "kickoff": "2026-12-09T18:45:00+01:00",
@@ -3824,7 +3903,8 @@
           "odds": 1.53,
           "pct": 65,
           "note": "Labākā cena 7 bukmeikeru vidū.",
-          "ours": ""
+          "ours": "",
+          "scored": true
         },
         {
           "name": "Donyell Malen",
@@ -3833,7 +3913,8 @@
           "odds": 1.58,
           "pct": 63,
           "note": "Iesita PSG Parīzē.",
-          "ours": ""
+          "ours": "",
+          "scored": false
         },
         {
           "name": "Michael Olise",
@@ -3842,7 +3923,8 @@
           "odds": 1.85,
           "pct": 54,
           "note": "Kane ir traumēts, tāpēc Olise kļūst par Bayern galveno uzbrucēju.",
-          "ours": ""
+          "ours": "",
+          "scored": true
         },
         {
           "name": "Raphinha",
@@ -3851,7 +3933,8 @@
           "odds": 1.95,
           "pct": 51,
           "note": "Bez Yamal un Pedri viņš būs galvenais Barcelona uzbrucējs.",
-          "ours": ""
+          "ours": "",
+          "scored": true
         },
         {
           "name": "Alexander Isak",
@@ -3878,7 +3961,8 @@
           "odds": 2.2,
           "pct": 45,
           "note": "",
-          "ours": ""
+          "ours": "",
+          "scored": false
         },
         {
           "name": "Serhou Guirassy",
@@ -3911,7 +3995,7 @@
       "cleanSheets": [],
       "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Koeficienti var būt mainījušies. Procenti no koeficientiem ietver bukmeikera uzcenojumu, ja nav norādīts citādi. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
       "oddsNote": "1/X/2, abu komandu vārtu, dubultās iespējas un 2,5 vārtu koeficienti ņemti no Betsafe.lv (27. novembris). Vārtu guvēju koeficienti ir labākā cena starp Lielbritānijas bukmeikeriem (SharpBetting), un Betsafe cena var būt nedaudz zemāka. Procenti pie vārtu guvējiem = 1 / koeficients.",
-      "updatedAt": "2026-12-06T22:49:50Z",
+      "updatedAt": "2026-12-09T00:50:00+02:00",
       "oddsUpdatedAt": "2026-11-27T10:44:57Z",
       "combo": {
         "title": "Draugu ekspresis (tikai prieka pēc)",
@@ -3968,6 +4052,15 @@
               "Pārbaudi sastāvus stundu pirms sākuma, īpaši Mbappé (Real), Cancelo (Barcelona), Kovačić un Nunes (City), Giménez (Porto) un Fabián Ruiz (PSG). 5. kārtā izdevās 10 no 18 ieteikumiem, un trīs lielie favorīti neuzvarēja. Tas atgādina, ka pat koeficients 1,40 nozīmē aptuveni vienu zaudējumu uz trim spēlēm."
             ]
           }
+        ]
+      },
+      "recap": {
+        "title": "Prognozes pret realitāti: 6. kārtas otrdiena",
+        "p": [
+          "Pēc otrdienas izdevās 5 no 9 galvenajiem ieteikumiem. Izdevās “abas gūst vārtus” spēlēs Viking – Feyenoord (3:2) un Man Utd – Leipzig (1:1), Villarreal (4:2 pret Sabah) un Napoli (2:1 pret Club Brugge) uzvaras, kā arī “Galatasaray vai neizšķirts” – Atēnās bija 3:3 ar diviem vārtiem pēdējās minūtēs. Neizdevās Roma (0:0 ar Sporting) un PSG, kas Birmingemā tikai 88. minūtē izglāba neizšķirtu 1:1.",
+          "No divām otrdienas vērtības izvēlēm izdevās viena: Man Utd – Leipzig abas komandas guva vārtus (1,33). Barcelona – Man City “Man City vai neizšķirts” (2,02) gandrīz izdevās – Haaland 73. minūtē izlīdzināja, bet Raphinha pēc piecām minūtēm atņēma City punktu.",
+          "Kārtas sensācija bija Minhenē: Bayern (1,14) mājās zaudēja Slavia ar 3:5, lai gan pirms spēles čehi piecās spēlēs bija ieguvuši tikai vienu punktu. Līdz ar to “Draugu ekspresis” jau ir zaudēts, lai gan Villarreal kāja izdevās.",
+          "Vārtu bija daudz: 35 vārti deviņās spēlēs, vidēji 3,9 spēlē, un tikai Roma – Sporting palika bez vārtiem. No vārtu guvēju saraksta iesita Georges Mikautadze (1,53), Michael Olise (1,85) un Raphinha (1,95), bet Donyell Malen un Ousmane Dembélé palika bez vārtiem. Spēļu sarakstos iesita arī Ayoze Pérez (divreiz), Peter Christiansen, Lennart Karl un Rasmus Højlund. Rezultāta prognozes precīzi neizdevās nevienā spēlē."
         ]
       }
     }

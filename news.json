@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-02T22:44:45Z",
+  "updatedAt": "2026-12-09T00:55:00+02:00",
   "items": [
+    {
+      "id": "fantasy-k6-otrdiena",
+      "date": "2026-12-08",
+      "tag": "Fantasy",
+      "title": "6. kārtas otrdiena: Raphinha un Pacho iesit, Batrakov ar divām piespēlēm, Bayern zaudē Slavia",
+      "teaser": "Raphinha guva uzvaras vārtus pret City, Pacho izglāba PSG neizšķirtu, Batrakov atdeva divas piespēles. Haaland iesita, bet City zaudēja; Bayern mājās zaudēja ar 3:5.",
+      "body": [
+        "Barselonā Barcelona uzvarēja Man City ar 2:1. Raphinha (Aleks, Maarels, renardsudris) 78. minūtē guva uzvaras vārtus. Erling Haaland (Arturs M, renardsudris) 73. minūtē izlīdzināja, bet City tik un tā zaudēja. Ayyoub Bouaddi (Arturs M) un Matheus Nunes (Maarels) sāka pamatsastāvā, Rayan Cherki (Maarels) iznāca no soliņa. Karim Adeyemi (Maarels) sāka Barcelona pamatsastāvā, bet vārtos neiesaistījās. Lamine Yamal (Aleks) nebija Barcelona sastāvā.",
+        "Birmingemā Aston Villa ar PSG nospēlēja 1:1. Willian Pacho (Maarels, renardsudris) 88. minūtē izglāba PSG neizšķirtu, un Vitinha (Maarels) atdeva rezultatīvo piespēli; abi saņēma dzelteno kartīti. Ousmane Dembélé un Nuno Mendes (abi Arturs M) sāka pamatsastāvā, bet vārtos neiesaistījās, un Marquinhos (Arturs M) visu spēli nosēdēja uz soliņa. Villa rindās Nicolas Jackson (Aleks) sāka pamatsastāvā, Ross Barkley (Arturs M) palika uz soliņa, bet Ezri Konsa (renardsudris) nebija sastāvā.",
+        "Minhenē Bayern sensacionāli zaudēja Slavia ar 3:5. Joshua Kimmich (Arturs M) atdeva rezultatīvu piespēli, bet sausās spēles nebija ne tuvu. Tom Bischof (renardsudris) sāka pamatsastāvā, Alphonso Davies (Arturs M) iznāca no soliņa. Harry Kane (Arturs M) nebija sastāvā.",
+        "Alexey Batrakov (renardsudris) Galatasaray neizšķirtā 3:3 ar AEK atdeva divas rezultatīvas piespēles. AEK pamatsastāvā spēlēja Răzvan Marin (Maarels). Zlatko Tripić (Arturs M) atdeva piespēli Viking uzvarā pār Feyenoord ar 3:2. Napoli uzvarēja Club Brugge ar 2:1: Kevin De Bruyne (Aleks) realizēja 11 m soda sitienu, Amir Rrahmani (Aleks) iznāca no soliņa.",
+        "Trešdien spēlē Real Madrid (Mbappé, Bellingham, Courtois) pret Arsenal (Gabriel, Raya, Calafiori), Liverpool (Isak, Szoboszlai, van Dijk) pret Porto, Inter (Bisseck, Carlos Augusto) pret Dortmund, Como (Nico Paz, Jacobo Ramón) pret Real Betis, Atleti (Julián Alvarez) pret PSV, Fenerbahçe (Ederson) pret LASK un Bodø/Glimt (Haikin) pret Lens. José Mourinho sacīja, ka par Mbappé gatavību spēlei ar Arsenal “sajūtas ir pozitīvas”.",
+        "Komandu sastāvi ņemti no mūsu līgas 5. kārtas datiem Fantasy lapā; 6. kārtas maiņas tur vēl nav redzamas."
+      ],
+      "sources": [
+        {
+          "label": "ESPN (spēļu dati)",
+          "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261208"
+        }
+      ]
+    },
     {
       "id": "zemgale-mogo-revanss",
       "date": "2026-12-02",
