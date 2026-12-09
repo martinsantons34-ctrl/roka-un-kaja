@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-09T00:55:00+02:00",
+  "updatedAt": "2026-12-10T01:00:00+02:00",
   "items": [
+    {
+      "id": "fantasy-k6-tresdiena",
+      "date": "2026-12-09",
+      "tag": "Fantasy",
+      "title": "6. kārtas trešdiena: Mbappé divreiz, Bellingham iesit, Como nosargā sauso spēli",
+      "teaser": "Mbappé ar diviem vārtiem Londonā, Bellingham iesit, Barcola atdod piespēli. Raya un Gabriel ielaiž četrus, Haikin – četrus Lansā. Nākamā kārta 19. janvārī.",
+      "body": [
+        "Londonā Real Madrid uzvarēja Arsenal ar 4:2. Kylian Mbappé (Aleks, Maarels, renardsudris) guva divus vārtus – pirmos jau 2. minūtē – un Čempionu līgā guvis vārtus jau astoņās spēlēs pēc kārtas. Jude Bellingham (Aleks) iesita puslaika izskaņā. Thibaut Courtois (Arturs M, renardsudris) un Marc Cucurella (Arturs M) nospēlēja visu spēli, bet sausās spēles nebija. Arsenal rindās David Raya (Maarels) un Gabriel (Aleks, renardsudris) ielaida četrus vārtus, Riccardo Calafiori (Maarels) iznāca no soliņa.",
+        "Liverpool mājās zaudēja Porto ar 1:2. Bradley Barcola (Maarels) atdeva rezultatīvo piespēli Florian Wirtz vārtiem. Alexander Isak un Dominik Szoboszlai (abi Aleks) iznāca no soliņa, bet neko neizdarīja. Virgil van Dijk (Aleks, Maarels) nebija Liverpool sastāvā.",
+        "Como Seviļā ar Real Betis nospēlēja 0:0. Jacobo Ramón (renardsudris) un Nico Paz (Maarels, renardsudris) nospēlēja visu spēli, un Como nosargāja sauso spēli; Paz saņēma dzelteno kartīti. Antony (renardsudris) sāka Betis pamatsastāvā, bet vārtos neiesaistījās.",
+        "Inter Dortmundē zaudēja ar 1:2; Yann Bisseck (Aleks) nospēlēja visu spēli, bet Carlos Augusto (renardsudris) nebija sastāvā. Julián Álvarez (renardsudris) nospēlēja visu spēli Atleti neizšķirtā ar PSV (1:1), bet vārtus neguva. Ederson (Aleks) Fenerbahçe vārtos atvairīja četrus sitienus, bet ielaida divus (2:2 ar LASK). Nikita Haikin (Maarels) ar Bodø/Glimt zaudēja Lens ar 0:4.",
+        "6. kārta ar to ir beigusies. Nākamā, 7. kārta būs pēc Ziemassvētku pārtraukuma – 19. un 20. janvārī; termiņš 19. janvārī 19:45 pēc Latvijas laika. Tajā Real Madrid uzņems LASK, Inter – Liverpool, Man Utd – Bayern, bet Barcelona viesosies pie Sporting.",
+        "Komandu sastāvi ņemti no mūsu līgas 5. kārtas datiem Fantasy lapā; 6. kārtas maiņas tur vēl nav redzamas."
+      ],
+      "sources": [
+        {
+          "label": "ESPN (spēļu dati)",
+          "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261209"
+        },
+        {
+          "label": "UEFA Fantasy (spēļu kalendārs)",
+          "url": "https://gaming.uefa.com/en/uclfantasy"
+        }
+      ]
+    },
     {
       "id": "fantasy-k6-otrdiena",
       "date": "2026-12-08",
@@ -19,6 +44,51 @@
         {
           "label": "ESPN (spēļu dati)",
           "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261208"
+        }
+      ]
+    },
+    {
+      "id": "zemgale-liepaja",
+      "date": "2026-12-05",
+      "tag": "Hokejs",
+      "title": "“Zemgale/LBTU” atkal zaudē pēcspēles metienos – šoreiz Liepājai",
+      "teaser": "Jelgavā pamatlaiks un papildlaiks beidzās 1:1, pēcspēles metienos vienīgo precīzo metienu izdarīja Šarūnas Baltrūnas. Nākamā spēle 16. decembrī Tallinā.",
+      "body": [
+        "Sestdien, 5. decembrī, “Optibet” Baltijas hokeja līgas spēlē “Zemgale/LBTU” savā laukumā ar 1:2 pēcspēles metienos zaudēja Liepājas hokeja komandai. Tas bija jelgavnieku otrais zaudējums pēcspēles metienos pēc kārtas – trešdien viņi tāpat zaudēja “Mogo/RSU”.",
+        "Viesi vadībā izvirzījās otrās trešdaļas vidū, kad vārtus guva Šarūnas Baltrūnas. Trešajā trešdaļā (41:36) “Zemgale/LBTU” izlīdzināja: vārtus guva 18 gadus vecais Henrijs Ģirts Upenieks, piespēles atdeva Rauls Kapura un Mārtiņš Vītols. Papildlaikā vārtu nebija. Pēcspēles metienos no deviņiem mēģinājumiem precīzs bija tikai Baltrūnas metiens; no jelgavniekiem netrāpīja Gustavs Millers, Patriks Zabusovs, Leevi Sorvali, Kristaps Roķis un Gatis Gricinskis.",
+        "Mārtiņš Antons bija “Zemgale/LBTU” sastāvā, bet rezultatīvajās darbībās netika minēts. Vārtos visu spēli nostāvēja Jānis Voris.",
+        "Nākamā spēle trešdien, 16. decembrī, izbraukumā Tallinā pret “Panter”, bet sestdien, 19. decembrī, Jelgavā jelgavnieki uzņems “Rīgas HS/Dinaburga”."
+      ],
+      "sources": [
+        {
+          "label": "LHF (spēles lapa)",
+          "url": "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/2026-2027/1245/speles/zmg-lhk/20261205/35895"
+        },
+        {
+          "label": "HK Zemgale",
+          "url": "https://hkzemgale.lv/match/hk-zemgale-lbtu-hk-liepaja-05-12-2026/"
+        }
+      ]
+    },
+    {
+      "id": "udris-slask",
+      "date": "2026-12-05",
+      "tag": "Futzāls",
+      "title": "Ūdris gūst vienīgos Lešno vārtus, taču Vroclavā zaudējums ar 1:3",
+      "teaser": "“GI Malepszy Leszno” zaudēja JAXAN Śląsk Wrocław, Renārs Ūdris samazināja starpību. Piektdien mājās pret līderi Przemyśl.",
+      "body": [
+        "Sestdien, 5. decembrī, FOGO Futsal Ekstraklasas 14. kārtā “GI Malepszy Leszno” izbraukumā ar 1:3 zaudēja JAXAN Śląsk Wrocław.",
+        "Mājinieki jau pirmajā puslaikā izvirzījās vadībā ar 3:0: vārtus guva Léo Santana (6. min.), Bruno Cintra (7. min.) un Nicolas Tumkiewicz (18. min.). Otrajā puslaikā Lešno meklēja iespējas atspēlēties, un 30. minūtē Renārs Ūdris guva komandas vienīgos vārtus. Tie bija viņa otrie vārti pēc kārtas – nedēļu iepriekš viņš iesita arī pret “Rekord”.",
+        "Pēc 14 spēlēm Lešno ar 19 punktiem ir 8. vietā. Piektdien, 11. decembrī, plkst. 20.00 (21.00 pēc Latvijas laika) Lešno savā laukumā uzņems līderi “Texom Eurobus Przemyśl”, kas vēl nav zaudējusi nevienu spēli."
+      ],
+      "sources": [
+        {
+          "label": "KS Futsal Leszno",
+          "url": "https://www.futsal.leszno.pl/2026/12/06/bez-punktow-we-wroclawiu-gi-malepszy-przegrywa-ze-slaskiem/"
+        },
+        {
+          "label": "KS Futsal Leszno (sezona 2026/2027)",
+          "url": "https://www.futsal.leszno.pl/sezon-2026-2027/"
         }
       ]
     },
@@ -197,99 +267,6 @@
         {
           "label": "KS Futsal Leszno",
           "url": "https://www.futsal.leszno.pl/2026/11/15/gi-malepszy-leszno-melduje-sie-w-1-16-finalu-pucharu-polski/"
-        }
-      ]
-    },
-    {
-      "id": "udris-azerbaidzana",
-      "date": "2026-11-08",
-      "tag": "Izlase",
-      "title": "Ūdris atkal divreiz: Latvija Baku sagrauj Azerbaidžānu ar 5:1",
-      "teaser": "Renārs Ūdris guva vārtus jau 2. un 9. minūtē, un Latvija pirmo reizi vēsturē pārspēja Azerbaidžānu.",
-      "body": [
-        "8. novembrī 2028. gada Pasaules kausa kvalifikācijas pamatturnīra otrajā spēlē Latvija izbraukumā ar 5:1 (4:0) uzvarēja Azerbaidžānu. Rezultātu jau 2. minūtē atklāja Renārs Ūdris, noslēdzot Artjoma Kozlovska sitienu, bet 9. minūtē viņš pēc Miķa Babra sitiena guva savus otros vārtus.",
-        "Vēl vārtus guva Edgars Tarakanovs, Andrejs Baklanovs un Miks Babris, tāpēc puslaikā bija jau 4:0. Azerbaidžāna atbildēja tikai 37. minūtē. Tā ir pirmā Latvijas uzvara pār Azerbaidžānu vēsturē.",
-        "Ūdrim tagad ir četri vārti divās kvalifikācijas spēlēs. Grupā Čehijai ir 5 punkti trīs spēlēs, Latvijai 4 punkti divās, Azerbaidžānai 1 punkts. Nākamās spēles būs mājās: 27. februārī pret Azerbaidžānu un 3. martā pret Čehiju."
-      ],
-      "sources": [
-        {
-          "label": "LSM",
-          "url": "https://www.lsm.lv/raksts/sports/futbols/08.11.2026-latvijas-telpu-futbola-izlase-pasaules-kausa-kvalifikacijas-spele-uzvar-azerbaidzanu.a671017/"
-        },
-        {
-          "label": "Sportacentrs.com",
-          "url": "https://sportacentrs.com/futbols/futzals/08112026-latvijas_futzalisti_pirmajas_11_minutes_d"
-        }
-      ]
-    },
-    {
-      "id": "udris-cehija",
-      "date": "2026-10-20",
-      "tag": "Izlase",
-      "title": "Ūdris ar diviem vārtiem Čehijā: Latvija Pasaules kausa atlasi sāk ar 3:3",
-      "teaser": "Renārs Ūdris guva otros Latvijas vārtus un vēlāk izlīdzināja uz 3:3 pret favorīti Čehiju.",
-      "body": [
-        "20. oktobrī 2028. gada Pasaules kausa kvalifikācijas pamatturnīra pirmajā spēlē Latvija izbraukumā nospēlēja 3:3 ar Čehiju. Andžejs Mickēvičs guva vārtus pirmā puslaika pēdējā sekundē, bet Renārs Ūdris otrā puslaika sākumā (22. minūtē) panāca 2:0.",
-        "Čehija atspēlējās, un Dušan Kuntsner ar diviem vārtiem panāca 3:2. Taču apmēram minūti vēlāk Ūdris ar saviem otrajiem vārtiem šajā mačā izlīdzināja uz 3:3. Treneris Massimiliano Bellarte uzsvēra, ka punkts izbraukumā pret pasaules ranga 19. vietas komandu ir svarīgs.",
-        "Četras dienas iepriekš pārbaudes spēlē Rīgā pret Ukrainu (2:2) Ūdris izsita bumbu no vārtu līnijas un palīdzēja noturēt neizšķirtu. Nākamā kvalifikācijas spēle: 8. novembrī izbraukumā pret Azerbaidžānu."
-      ],
-      "sources": [
-        {
-          "label": "LSM",
-          "url": "https://www.lsm.lv/raksts/sports/futbols/20.10.2026-latvijas-telpu-futbolisti-pret-cehiju-izcina-neizskirtu-pasaules-kausa-atlases-cikla-starta.a668377/"
-        },
-        {
-          "label": "Sportacentrs.com",
-          "url": "https://sportacentrs.com/futbols/futzals/20102026-varti_puslaika_pedeja_sekunde_latvija_pk_"
-        },
-        {
-          "label": "Sportacentrs.com (Ukraina)",
-          "url": "https://sportacentrs.com/futbols/futzals/16102026-telpu_futbola_izlase_spele_neizskirti_ar_"
-        },
-        {
-          "label": "Sportacentrs.com (sastāvs)",
-          "url": "https://sportacentrs.com/futbols/futzals/08102026-telpu_futbolisti_uznems_ukrainu_un_cehija"
-        }
-      ]
-    },
-    {
-      "id": "fantasy-k5-pirms",
-      "date": "2026-11-23",
-      "tag": "Fantasy",
-      "title": "Pirms 5. kārtas: Kane ārā uz mēnešiem, Yamal, Raya un Rodri šoreiz nespēlēs, Olise apšaubāms",
-      "teaser": "Kane plīsusi potītes saite, Yamal un Raya izlaidīs tikai šo kārtu, bet Guirassy pēc traumas ir Dortmundes sastāvā un brauc uz Londonu.",
-      "body": [
-        "Noteikti nespēlēs: Harry Kane (Arturs M, Maarels, renardsudris; 3. kārtā Artura M kapteinis) spēlē ar “Köln” plēsa potītes saiti, un Bild ziņo, ka viņš ir operēts un būs ārā apmēram trīs mēnešus. Trešdien Lillē viņš nespēlēs. Visiem trim ir vērts Kane pārdot. “Bayern” joprojām nav arī Alphonso Davies (Arturs M).",
-        "Šoreiz ārā: “Barcelona” uz Baku pie “Sabah” nav ņēmusi Lamine Yamal (Aleks, Maarels, renardsudris; Aleksam kapteinis visās trīs pēdējās kārtās), jo viņam ir neliela potītes problēma. Klubs gaida viņu atpakaļ jau svētdien. Sastāvā nav arī Rodri (Arturs M) ar paceles cīpslas traumu. Arsenāla vārtsargs David Raya (Maarels) savainoja plecu pret “Newcastle”, un Arteta apstiprināja, ka pret Dortmundi viņš nespēlēs. Trauma gan nav tik nopietna, kā baidījās, un vārtos stāsies Kepa. PSG trešdien nebūs Désiré Doué (Aleks), kuru priekšskati min kā ilgi traumētu.",
-        "Apšaubāmi: Michael Olise (renardsudris) pret “Köln” guva pēdas sasitumu. Kompany cer, ka viņš varēs spēlēt, taču Bild un kluba prezidents Hainer šaubās, vai viņš būs gatavs Lillei. Fantasy lapā viņš atzīmēts kā apšaubāms. Johnny Cardoso (Maarels) Fantasy lapā ir atzīmēts kā apšaubāms un, visticamāk, pret “Viking” nesāks pamatsastāvā. Svaigu ziņu par viņu neatradām.",
-        "Labās ziņas: Serhou Guirassy (renardsudris) aizvadīja pēdējo treniņu un ir Dortmundes 24 spēlētāju sastāvā, kas otrdien spēlēs Londonā. Fantasy lapā viņš vēl ir “apšaubāms”, tāpēc nav skaidrs, vai viņš sāks. Matheus Nunes (Maarels) ir atgriezies: Man City treneris Maresca apstiprināja, ka viņš var spēlēt pret Napoli, tātad gatavi ir arī Haaland un Bouaddi (Arturs M). Ousmane Dembélé (Arturs M) atgriezās jau spēlē ar “Nice”, un Fantasy lapā tagad kā spēlētgatavi atzīmēti arī Marquinhos un Nuno Mendes (abi Arturs M). Madrides “Real” sastāvā pret PSV ir Mbappé (Aleks, Maarels, renardsudris), Courtois (Arturs M, renardsudris), Huijsen (renardsudris) un Cucurella (Arturs M). Liverpūlē van Dijk (Aleks, Maarels) un Szoboszlai (Aleks) pēc izlases nelielajām kaitēm ir gatavi, un Isak (Aleks) Zviedrijas izlasē atpūtās.",
-        "Komandu sastāvi ņemti no mūsu līgas 4. kārtas datiem Fantasy lapā. Ja kopš tā laika esat veikuši transferus, ziņā tie nav ņemti vērā.",
-        "5. kārtas termiņš: rīt, otrdien, 24. novembrī plkst. 19:45 (Latvijas laiks). Līdz tam jāsakārto komanda un kapteinis. Atjaunots 2026. gada 23. novembrī plkst. 20:14."
-      ],
-      "sources": [
-        {
-          "label": "Sports Mole: Lille – Bayern (Kane)",
-          "url": "https://www.sportsmole.co.uk/football/lille/champions-league/preview/lille-vs-bayern-prediction-team-news-lineups_609676.html"
-        },
-        {
-          "label": "Bavarian Football Works: Kane un Olise",
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-injuries/284205/official-bayern-munich-gives-update-on-harry-kane-and-michael-olise-injuries"
-        },
-        {
-          "label": "ESPN: Yamal nespēlēs pret Sabah",
-          "url": "https://www.espn.com/soccer/story/_/id/50571569/lamine-yamal-barcelona-champions-league-sabah"
-        },
-        {
-          "label": "FC Barcelona: sastāvs braucienam uz Baku",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613109/squad-for-the-trip-to-baku"
-        },
-        {
-          "label": "Arseblog: Raya nespēlēs pret Dortmund",
-          "url": "https://arseblog.news/2026/11/arteta-raya-out-of-dortmund-game-but-injury-doesnt-look-too-serious/"
-        },
-        {
-          "label": "Man City: Nunes gatavs spēlei ar Napoli",
-          "url": "https://www.mancity.com/news/mens/enzo-maresca-napoli-presser-63931031"
         }
       ]
     }
