@@ -1,5 +1,5 @@
 {
-  "current": 6,
+  "current": 7,
   "rounds": [
     {
       "md": 4,
@@ -3340,7 +3340,8 @@
               "odds": 2.95,
               "pct": 34,
               "note": "Pret Slovan divi vārti.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3365,7 +3366,13 @@
             "event": "401915283",
             "home": "244",
             "away": "2572"
-          }
+          },
+          "result": {
+            "h": 0,
+            "a": 0
+          },
+          "hit": true,
+          "resultNote": "Bezvārtu neizšķirts Seviļā – ne Real Betis, ne Como vārtus neguva."
         },
         {
           "kickoff": "2026-12-09T18:45:00+01:00",
@@ -3416,7 +3423,13 @@
             "Shakhtar ir 1,68 favorīts pret vienīgo komandu bez punktiem, bet tai ir nopietnas problēmas uzbrukumā. Pēdējās sešās spēlēs Shakhtar guva vienus vārtus: trīs reizes 0:0, 1:1 un divi 0:1 zaudējumi Čempionu līgā (Fenerbahçe, Sporting).",
             "Slovan Čempionu līgā ielaida daudz (vārtu starpība −18), taču vietējās spēlēs pēdējās piecās spēlēs ielaida tikai četrus vārtus.",
             "Tāpēc vērtīgākā likme nav Shakhtar uzvara, bet “mazāk par 2,5 vārtiem” (2,35, aptuveni 43 %). Ja tomēr gribas likt uz rezultātu, Shakhtar uzvara (1,68) joprojām ir loģiska, taču uzvara ar 1:0 vai 2:0 ir krietni ticamāka nekā lieli skaitļi."
-          ]
+          ],
+          "result": {
+            "h": 0,
+            "a": 3
+          },
+          "hit": false,
+          "resultNote": "Shakhtar uzvarēja ar 3:0: vārtus guva Alisson Santana (4. minūtē), Marlon Gomes un Luca Meirelles."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3446,7 +3459,8 @@
               "odds": 2.1,
               "pct": 48,
               "note": "Apšaubāms (augšstilba problēmas).",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Viktor Gyökeres",
@@ -3454,7 +3468,8 @@
               "odds": 2.5,
               "pct": 40,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Kai Havertz",
@@ -3462,7 +3477,8 @@
               "odds": 2.9,
               "pct": 34,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Vinícius Júnior",
@@ -3470,7 +3486,8 @@
               "odds": 3.5,
               "pct": 29,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3508,7 +3525,13 @@
             "Real Madrid ir vienīgā komanda bez punktu zaudējumiem (5 uzvaras no 5, vārtu starpība +10). Arsenal vēl nav zaudējusi (3 uzvaras, 2 neizšķirti) un ielaidusi vismazāk vārtu turnīrā. Pēdējās divās savstarpējās spēlēs (2025. gada ceturtdaļfinālā) Arsenal uzvarēja ar 3:0 un 2:1.",
             "Svarīgākā tendence: Arsenal pēdējās sešās spēlēs piecas reizes nospēlēja neizšķirti (1:1 ar Tottenham, Brentford un Dortmund, 2:2 ar City un Newcastle). Real nedēļas nogalē Bilbao nospēlēja 1:1, un 28. novembrī mājās zaudēja Alavés (1:2).",
             "Real sastāvā trūks Ibrahima Konaté (ikru trauma), un Kylian Mbappé ir apšaubāms augšstilba problēmu dēļ. Ja Mbappé nespēlēs, Real uzbrukuma potenciāls būtiski samazināsies. Galvenais ieteikums ir drošais “Arsenal vai neizšķirts” (1,32). Kam patīk risks, tam ņemot vērā Arsenal neizšķirtu sēriju, tīrs neizšķirts ar 3,90 ir interesants."
-          ]
+          ],
+          "result": {
+            "h": 2,
+            "a": 4
+          },
+          "hit": false,
+          "resultNote": "Real Madrid jau pirmajā puslaikā guva četrus vārtus: Kylian Mbappé divreiz, Yan Diomande un Jude Bellingham; Arsenal labā – Martin Ødegaard un Viktor Gyökeres."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3538,7 +3561,8 @@
               "odds": 2.2,
               "pct": 45,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             },
             {
               "name": "Lautaro Martínez",
@@ -3546,7 +3570,8 @@
               "odds": 2.4,
               "pct": 42,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Marcus Thuram",
@@ -3554,7 +3579,8 @@
               "odds": 2.5,
               "pct": 40,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3588,7 +3614,13 @@
             "Inter ir sešās spēlēs pēc kārtas bez zaudējumiem (4 uzvaras, 2 neizšķirti), tostarp 2:0 pret Stuttgart Čempionu līgā un 2:0 pret Como. Interesanti, ka divās spēlēs tā nospēlēja 4:4 (Frosinone, Atalanta).",
             "Dortmund formā ir nestabila: zaudējumi Leverkusen (1:2) un kausā Frankfurtē (2:5), bet arī uzvaras Gelzenkirhenē un Mēnhengladbahā ar 1:0. Londonā pret Arsenal nospēlēja 1:1. Serhou Guirassy atgriezās pēc traumas, un viņa koeficients gūt vārtus ir 2,20.",
             "Koeficienti ir gandrīz vienādi (2,55 / 3,70 / 2,65). Inter formas un pēdējās savstarpējās spēles (2:0 Dortmundē 2026. gada janvārī) dēļ izvēlamies “Inter vai neizšķirts” (1,53)."
-          ]
+          ],
+          "result": {
+            "h": 2,
+            "a": 1
+          },
+          "hit": false,
+          "resultNote": "Federico Dimarco Inter izvirzīja vadībā, Serhou Guirassy izlīdzināja no 11 m, bet Maximilian Beier 90.+5. minūtē guva Dortmund uzvaras vārtus."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3618,7 +3650,8 @@
               "odds": 2.75,
               "pct": 36,
               "note": "Uzvaras vārti Doneckas komandai.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3643,7 +3676,13 @@
             "event": "401915281",
             "home": "4411",
             "away": "436"
-          }
+          },
+          "result": {
+            "h": 2,
+            "a": 2
+          },
+          "hit": true,
+          "resultNote": "Matteo Guendouzi un Mason Greenwood guva vārtus Fenerbahçe labā, LASK labā – Samuel Adeniran un Christoph Lang."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3673,7 +3712,8 @@
               "odds": 2.5,
               "pct": 40,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": true
             }
           ],
           "sources": [
@@ -3698,7 +3738,13 @@
             "event": "401915370",
             "home": "175",
             "away": "2980"
-          }
+          },
+          "result": {
+            "h": 4,
+            "a": 0
+          },
+          "hit": false,
+          "resultNote": "Lens sagrāva Bodø/Glimt ar 4:0: Florian Thauvin guva divus vārtus un atdeva divas piespēles, vēl iesita Franjo Ivanović un Andrija Bulatović."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3728,7 +3774,8 @@
               "odds": 2.05,
               "pct": 49,
               "note": "Brugē divi vārti.",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Dominik Szoboszlai",
@@ -3736,7 +3783,8 @@
               "odds": 3.5,
               "pct": 29,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3774,7 +3822,13 @@
             "Liverpool ar 12 punktiem ir labāko astotniekā (5. vieta). Sestdien gan komanda Londonā zaudēja Chelsea ar 0:3. Alexander Isak Brugē guva divus vārtus, un viņa koeficients gūt vārtus ir 2,05.",
             "Porto ir neērtāks pretinieks, nekā liek domāt 22. vieta: sešās pēdējās spēlēs tā nav zaudējusi (4 uzvaras, 2 neizšķirti), tostarp 2:0 pret Sporting un 4:1 pret Napoli. Porto gan ir traumu problēmas: Santiago Giménez un William Gomes spēlēja ar traumām.",
             "Vēsture ir Liverpool pusē: 10 savstarpējās spēlēs nav zaudējusi (7 uzvaras, 3 neizšķirti), un pēdējās četrās spēlēs vārti ir 13:2. Ieteikums ir Liverpool uzvara (1,48)."
-          ]
+          ],
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "hit": false,
+          "resultNote": "Florian Wirtz Liverpool izvirzīja vadībā, bet Pepê (80.) un Borja Sainz (89.) atnesa Porto pirmo uzvaru Čempionu līgā Anglijā."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3804,7 +3858,8 @@
               "odds": 2.45,
               "pct": 41,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3829,7 +3884,13 @@
             "event": "401915366",
             "home": "148",
             "away": "1068"
-          }
+          },
+          "result": {
+            "h": 1,
+            "a": 1
+          },
+          "hit": false,
+          "resultNote": "Alejandro Grimaldo Atleti labā guva vārtus no 11 m, Ricardo Pepi 85. minūtē izlīdzināja."
         },
         {
           "kickoff": "2026-12-09T21:00:00+01:00",
@@ -3859,7 +3920,8 @@
               "odds": 2.3,
               "pct": 43,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             },
             {
               "name": "Ermedin Demirović",
@@ -3867,7 +3929,8 @@
               "odds": 2.38,
               "pct": 42,
               "note": "",
-              "ours": ""
+              "ours": "",
+              "scored": false
             }
           ],
           "sources": [
@@ -3892,7 +3955,13 @@
             "event": "401915365",
             "home": "134",
             "away": "166"
-          }
+          },
+          "result": {
+            "h": 0,
+            "a": 1
+          },
+          "hit": false,
+          "resultNote": "Ayase Ueda jau 3. minūtē guva vienīgos vārtus Lille labā."
         }
       ],
       "scorers": [
@@ -3943,7 +4012,8 @@
           "odds": 2.05,
           "pct": 49,
           "note": "Brugē divi vārti.",
-          "ours": ""
+          "ours": "",
+          "scored": false
         },
         {
           "name": "Kylian Mbappé",
@@ -3952,7 +4022,8 @@
           "odds": 2.1,
           "pct": 48,
           "note": "Apšaubāms (augšstilbs). Ja nespēlēs, likme parasti tiek atgriezta.",
-          "ours": ""
+          "ours": "",
+          "scored": true
         },
         {
           "name": "Ousmane Dembélé",
@@ -3971,7 +4042,8 @@
           "odds": 2.2,
           "pct": 45,
           "note": "Atgriezies pēc traumas.",
-          "ours": ""
+          "ours": "",
+          "scored": true
         },
         {
           "name": "Lautaro Martínez",
@@ -3980,7 +4052,8 @@
           "odds": 2.4,
           "pct": 42,
           "note": "Iesita Stuttgart.",
-          "ours": ""
+          "ours": "",
+          "scored": false
         },
         {
           "name": "Viktor Gyökeres",
@@ -3989,13 +4062,14 @@
           "odds": 2.5,
           "pct": 40,
           "note": "",
-          "ours": ""
+          "ours": "",
+          "scored": true
         }
       ],
       "cleanSheets": [],
       "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Koeficienti var būt mainījušies. Procenti no koeficientiem ietver bukmeikera uzcenojumu, ja nav norādīts citādi. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
       "oddsNote": "1/X/2, abu komandu vārtu, dubultās iespējas un 2,5 vārtu koeficienti ņemti no Betsafe.lv (27. novembris). Vārtu guvēju koeficienti ir labākā cena starp Lielbritānijas bukmeikeriem (SharpBetting), un Betsafe cena var būt nedaudz zemāka. Procenti pie vārtu guvējiem = 1 / koeficients.",
-      "updatedAt": "2026-12-09T00:50:00+02:00",
+      "updatedAt": "2026-12-10T00:50:00+02:00",
       "oddsUpdatedAt": "2026-11-27T10:44:57Z",
       "combo": {
         "title": "Draugu ekspresis (tikai prieka pēc)",
@@ -4055,14 +4129,644 @@
         ]
       },
       "recap": {
-        "title": "Prognozes pret realitāti: 6. kārtas otrdiena",
+        "title": "Prognozes pret realitāti: visa 6. kārta",
         "p": [
-          "Pēc otrdienas izdevās 5 no 9 galvenajiem ieteikumiem. Izdevās “abas gūst vārtus” spēlēs Viking – Feyenoord (3:2) un Man Utd – Leipzig (1:1), Villarreal (4:2 pret Sabah) un Napoli (2:1 pret Club Brugge) uzvaras, kā arī “Galatasaray vai neizšķirts” – Atēnās bija 3:3 ar diviem vārtiem pēdējās minūtēs. Neizdevās Roma (0:0 ar Sporting) un PSG, kas Birmingemā tikai 88. minūtē izglāba neizšķirtu 1:1.",
-          "No divām otrdienas vērtības izvēlēm izdevās viena: Man Utd – Leipzig abas komandas guva vārtus (1,33). Barcelona – Man City “Man City vai neizšķirts” (2,02) gandrīz izdevās – Haaland 73. minūtē izlīdzināja, bet Raphinha pēc piecām minūtēm atņēma City punktu.",
-          "Kārtas sensācija bija Minhenē: Bayern (1,14) mājās zaudēja Slavia ar 3:5, lai gan pirms spēles čehi piecās spēlēs bija ieguvuši tikai vienu punktu. Līdz ar to “Draugu ekspresis” jau ir zaudēts, lai gan Villarreal kāja izdevās.",
-          "Vārtu bija daudz: 35 vārti deviņās spēlēs, vidēji 3,9 spēlē, un tikai Roma – Sporting palika bez vārtiem. No vārtu guvēju saraksta iesita Georges Mikautadze (1,53), Michael Olise (1,85) un Raphinha (1,95), bet Donyell Malen un Ousmane Dembélé palika bez vārtiem. Spēļu sarakstos iesita arī Ayoze Pérez (divreiz), Peter Christiansen, Lennart Karl un Rasmus Højlund. Rezultāta prognozes precīzi neizdevās nevienā spēlē."
+          "Šī bija vājākā kārta: izdevās tikai 7 no 18 galvenajiem ieteikumiem – otrdien 5 no 9, trešdien tikai 2 no 9 (“Como vai neizšķirts” pēc 0:0 Seviļā un “abas gūst vārtus” LASK – Fenerbahçe spēlē, 2:2). Kārta bija pilna pārsteigumu: Bayern mājās zaudēja Slavia ar 3:5, Liverpool (1,48) zaudēja Porto ar 1:2 pēc diviem vārtiem pēdējās desmit minūtēs, Lens sagrāva Bodø/Glimt ar 4:0, bet Lille uzvarēja Štutgartē ar 1:0.",
+          "No septiņām izceltajām spēlēm izdevās tikai viena – Man Utd – Leipzig, kur abas komandas guva vārtus. Arsenal – Real Madrid “Arsenal vai neizšķirts” (1,32) izgāzās jau pirmajā puslaikā – Real pēc 45 minūtēm vadīja ar 4:2. Dortmund – Inter (“Inter vai neizšķirts”) zaudēja tikai 90.+5. minūtē, kad Maximilian Beier guva uzvaras vārtus, bet “Mazāk par 2,5” spēlē S. Bratislava – Shakhtar neizdevās, jo Shakhtar uzvarēja ar 3:0.",
+          "Vārtu bija daudz: 61 vārti 18 spēlēs, vidēji 3,4 spēlē (5. kārtā – 2,6). Bezvārtu neizšķirti bija tikai divi – Roma – Sporting un Real Betis – Como. “Draugu ekspresis” izgāzās divreiz: zaudēja gan Bayern, gan Liverpool. Precīzi rezultāts neizdevās nevienā spēlē.",
+          "Vārtu guvēju sarakstā labāk: iesita 6 no 10 – Georges Mikautadze, Michael Olise, Raphinha, Kylian Mbappé (divreiz), Serhou Guirassy un Viktor Gyökeres. Bez vārtiem palika Donyell Malen, Ousmane Dembélé, Alexander Isak un Lautaro Martínez. Kārtas zvaigznes bija Mbappé, kurš Čempionu līgā guvis vārtus jau astoņās spēlēs pēc kārtas, un Florian Thauvin ar diviem vārtiem un divām piespēlēm pret Bodø/Glimt."
         ]
       }
+    },
+    {
+      "md": 7,
+      "provisional": true,
+      "intro": "Provizoriskā 7. kārtas prognoze (19. un 20. janvāris). Bukmeikeri koeficientus šīm spēlēm vēl nav publicējuši, tāpēc pagaidām ir redzamas tikai statistikas modeļa (Prediball) varbūtības, kas aprēķinātas no komandu reitingiem. Koeficienti, vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti tuvāk kārtai, pirmdienas naktī pirms tās. Tikai interesei.",
+      "insights": [
+        "Lielākie favorīti: Real Madrid pret LASK (modelis 82 %) un Lille pret S. Bratislava (76 %), kā arī Leipzig pret Shakhtar (66 %), Napoli pret Sabah (64 %), Man City pret Lens (63 %) un Arsenal pret Real Betis (62 %).",
+        "Kārtas lielās spēles: Inter – Liverpool (40 % / 23 % / 37 %), Man Utd – Bayern (29 % / 20 % / 51 %), Sporting – Barcelona (23 % / 22 % / 55 %), Como – PSG (35 % / 26 % / 39 %) un Aston Villa – Dortmund (50 % / 25 % / 25 %).",
+        "Līdzsvarotākās spēles: Bodø/Glimt – Atleti (37 % / 25 % / 38 %) un Viking – PSV (38 % / 22 % / 40 %).",
+        "Tabulā pēc 6. kārtas: Real Madrid uzvarējusi visās sešās spēlēs (18 p.), Barcelona ir 15 p., PSG – 14 p. Astotajā vietā, kas vēl dod tiešu ceļu uz astotdaļfinālu, ir Sporting ar 11 p., bet Bayern ar 8 p. ir tikai 18. vietā. Līdz pamatturnīra beigām atlikušas divas kārtas."
+      ],
+      "matches": [
+        {
+          "kickoff": "2027-01-19T18:45:00+01:00",
+          "home": "Galatasaray",
+          "away": "Feyenoord",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 48,
+            "X": 24,
+            "2": 28,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Galatasaray 48 %, neizšķirts 24 %, Feyenoord 28 %. Pēc 6. kārtas Galatasaray ir 12. vietā (10 p.), Feyenoord – 34. vietā (3 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915363",
+            "home": "432",
+            "away": "142"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T18:45:00+01:00",
+          "home": "Bodø/Glimt",
+          "away": "Atleti",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 37,
+            "X": 25,
+            "2": 38,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Bodø/Glimt 37 %, neizšķirts 25 %, Atleti 38 %. Pēc 6. kārtas Bodø/Glimt ir 28. vietā (7 p.), Atleti – 19. vietā (8 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915364",
+            "home": "2980",
+            "away": "1068"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "AEK Athens",
+          "away": "Roma",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 27,
+            "X": 23,
+            "2": 50,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Roma uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: AEK Athens 27 %, neizšķirts 23 %, Roma 50 %. Pēc 6. kārtas AEK Athens ir 33. vietā (4 p.), Roma – 29. vietā (6 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915362",
+            "home": "887",
+            "away": "104"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Real Madrid",
+          "away": "LASK",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 82,
+            "X": 11,
+            "2": 7,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Real Madrid uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Real Madrid 82 %, neizšķirts 11 %, LASK 7 %. Pēc 6. kārtas Real Madrid ir 1. vietā (18 p.), LASK – 22. vietā (7 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915280",
+            "home": "86",
+            "away": "4411"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Porto",
+          "away": "Slavia Praha",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 48,
+            "X": 27,
+            "2": 25,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Porto 48 %, neizšķirts 27 %, Slavia Praha 25 %. Pēc 6. kārtas Porto ir 14. vietā (9 p.), Slavia Praha – 32. vietā (4 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915278",
+            "home": "437",
+            "away": "494"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Lille",
+          "away": "S. Bratislava",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 76,
+            "X": 16,
+            "2": 8,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Lille uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Lille 76 %, neizšķirts 16 %, S. Bratislava 8 %. Pēc 6. kārtas Lille ir 27. vietā (7 p.), S. Bratislava – 36. vietā (0 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915361",
+            "home": "166",
+            "away": "521"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Stuttgart",
+          "away": "Club Brugge",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 46,
+            "X": 21,
+            "2": 33,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Stuttgart 46 %, neizšķirts 21 %, Club Brugge 33 %. Pēc 6. kārtas Stuttgart ir 23. vietā (7 p.), Club Brugge – 15. vietā (9 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915359",
+            "home": "134",
+            "away": "570"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Aston Villa",
+          "away": "B. Dortmund",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 50,
+            "X": 25,
+            "2": 25,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Aston Villa uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Aston Villa 50 %, neizšķirts 25 %, B. Dortmund 25 %. Pēc 6. kārtas Aston Villa ir 10. vietā (10 p.), B. Dortmund – 6. vietā (13 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915279",
+            "home": "362",
+            "away": "124"
+          }
+        },
+        {
+          "kickoff": "2027-01-19T21:00:00+01:00",
+          "home": "Inter",
+          "away": "Liverpool",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 40,
+            "X": 23,
+            "2": 37,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Inter 40 %, neizšķirts 23 %, Liverpool 37 %. Pēc 6. kārtas Inter ir 13. vietā (9 p.), Liverpool – 7. vietā (12 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915360",
+            "home": "110",
+            "away": "364"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T18:45:00+01:00",
+          "home": "Fenerbahçe",
+          "away": "Villarreal",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 42,
+            "X": 24,
+            "2": 34,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Fenerbahçe 42 %, neizšķirts 24 %, Villarreal 34 %. Pēc 6. kārtas Fenerbahçe ir 17. vietā (9 p.), Villarreal – 16. vietā (9 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915277",
+            "home": "436",
+            "away": "102"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T18:45:00+01:00",
+          "home": "Sabah",
+          "away": "Napoli",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 17,
+            "X": 19,
+            "2": 64,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Napoli uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Sabah 17 %, neizšķirts 19 %, Napoli 64 %. Pēc 6. kārtas Sabah ir 35. vietā (3 p.), Napoli – 25. vietā (7 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915358",
+            "home": "21922",
+            "away": "114"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Sporting CP",
+          "away": "Barcelona",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 23,
+            "X": 22,
+            "2": 55,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Barcelona uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Sporting CP 23 %, neizšķirts 22 %, Barcelona 55 %. Pēc 6. kārtas Sporting CP ir 8. vietā (11 p.), Barcelona – 2. vietā (15 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915356",
+            "home": "2250",
+            "away": "83"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Man Utd",
+          "away": "Bayern München",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 29,
+            "X": 20,
+            "2": 51,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Bayern München uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Man Utd 29 %, neizšķirts 20 %, Bayern München 51 %. Pēc 6. kārtas Man Utd ir 20. vietā (8 p.), Bayern München – 18. vietā (8 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915357",
+            "home": "360",
+            "away": "132"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Real Betis",
+          "away": "Arsenal",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 16,
+            "X": 22,
+            "2": 62,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Arsenal uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Real Betis 16 %, neizšķirts 22 %, Arsenal 62 %. Pēc 6. kārtas Real Betis ir 5. vietā (13 p.), Arsenal – 9. vietā (11 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915275",
+            "home": "244",
+            "away": "359"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Leipzig",
+          "away": "Shakhtar",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 66,
+            "X": 21,
+            "2": 13,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Leipzig uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Leipzig 66 %, neizšķirts 21 %, Shakhtar 13 %. Pēc 6. kārtas Leipzig ir 26. vietā (7 p.), Shakhtar – 21. vietā (7 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915276",
+            "home": "11420",
+            "away": "493"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Como",
+          "away": "Paris",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 35,
+            "X": 26,
+            "2": 39,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Como 35 %, neizšķirts 26 %, PSG 39 %. Pēc 6. kārtas Como ir 4. vietā (13 p.), PSG – 3. vietā (14 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915273",
+            "home": "2572",
+            "away": "160"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Lens",
+          "away": "Man City",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 18,
+            "X": 19,
+            "2": 63,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Man City uzvara",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Lens 18 %, neizšķirts 19 %, Man City 63 %. Pēc 6. kārtas Lens ir 30. vietā (6 p.), Man City – 11. vietā (10 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915274",
+            "home": "175",
+            "away": "382"
+          }
+        },
+        {
+          "kickoff": "2027-01-20T21:00:00+01:00",
+          "home": "Viking",
+          "away": "PSV",
+          "odds": {
+            "1": null,
+            "X": null,
+            "2": null,
+            "src": ""
+          },
+          "model": {
+            "1": 38,
+            "X": 22,
+            "2": 40,
+            "src": "Prediball"
+          },
+          "score": "",
+          "pick": "Atklāta spēle",
+          "pickOdds": null,
+          "alt": "",
+          "note": "Modeļa varbūtības: Viking 38 %, neizšķirts 22 %, PSV 40 %. Pēc 6. kārtas Viking ir 24. vietā (7 p.), PSV – 31. vietā (5 p.). Koeficienti un detalizēta prognoze tiks pievienoti pirms kārtas.",
+          "players": [],
+          "sources": [
+            {
+              "label": "Prediball (modeļa varbūtības)",
+              "url": "https://www.prediball.com/champions-league/matchday-7/"
+            }
+          ],
+          "espn": {
+            "event": "401915272",
+            "home": "510",
+            "away": "148"
+          }
+        }
+      ],
+      "scorers": [],
+      "cleanSheets": [],
+      "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Procenti ir statistikas modeļa (Prediball) varbūtības; koeficienti tiks pievienoti, kad bukmeikeri tos publicēs. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
+      "oddsNote": "Koeficientu šai kārtai vēl nav. Tiklīdz Betsafe tos publicēs, tie parādīsies šeit.",
+      "updatedAt": "2026-12-09T23:10:00Z"
     }
   ]
 }
