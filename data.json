@@ -3,59 +3,63 @@
     "leagueName": "roka un kaja",
     "leagueId": 44087407,
     "startMd": 2,
-    "currentMd": 5,
-    "updatedAt": "2026-11-26T08:41:27Z",
+    "currentMd": 6,
+    "updatedAt": "2026-12-10T13:14:34Z",
     "members": [
       {
         "name": "renardsudris",
         "team": "Spartaks",
-        "overall": 337,
+        "overall": 404,
         "officialRank": 1,
         "md": {
           "1": 88,
           "2": 46,
           "3": 62,
           "4": 65,
-          "5": 76
+          "5": 76,
+          "6": 67
         }
       },
       {
         "name": "Maarels",
         "team": "tk3101",
-        "overall": 308,
+        "overall": 366,
         "officialRank": 2,
         "md": {
           "1": 64,
           "2": 53,
           "3": 64,
           "4": 67,
-          "5": 64
+          "5": 64,
+          "6": 58
         }
       },
       {
         "name": "Aleks",
         "team": "zvēri",
-        "overall": 272,
+        "overall": 312,
         "officialRank": 3,
         "md": {
           "1": 11,
           "2": 58,
           "3": 56,
           "4": 73,
-          "5": 74
+          "5": 74,
+          "6": 40
         }
       },
       {
         "name": "Arturs M",
         "team": "team maurini",
-        "overall": 250,
-        "officialRank": 4,
+        "overall": 312,
+        "officialRank": 3,
         "md": {
           "1": 61,
           "2": 68,
           "3": 44,
           "4": 41,
-          "5": 36
+          "5": 36,
+          "6": 62
         }
       }
     ]
@@ -103,6 +107,17 @@
         "Maarels nopirka trīs jaunus spēlētājus un samaksāja 4 alus soda naudu. 64 ali izdzerti, kapteinis Mbapē nostrādāja, bet godīgajā tabulā Maarels tik un tā noslīdēja uz trešo vietu — no Tumes ķengura viņu šķir viens vienīgs alus.",
         "Mundrito beidzot veica maiņas un nopirka Bārkliju, kurš 3. kārtā Lauvam Aleksam atnesa 10 alus. Mundrito komandā Bārklijs atnesa nulli. Kopā tikai 36 ali izdzerti, un Mundrito rezultāti krītas tikpat pārliecinoši kā alus līmenis kausā: 68, 44, 41, 36.",
         "Hālands par 11,2 miljoniem šokārt atnesa 2 alus — tie ir 5,6 miljoni par kausu. Pat Vecrīgā tūristiem ielej lētāk."
+      ]
+    },
+    {
+      "md": 6,
+      "createdAt": "2026-12-10T13:14:34Z",
+      "items": [
+        "Tumes ķengurs 6. kārtā: 67 ali izdzerti, un godīgās tabulas virsotnē tagad sēž ķengurs. Pirms trim kārtām viņš bija pēdējais — izrādās, ķenguri lec ne tikai pa savannu, bet arī pa tabulu.",
+        "Maarels un Lauva Aleks vienā un tajā pašā kārtā abi pārdeva Mbapē. Mbapē atbildēja ar 13 aliem — Mundrito komandā, turklāt kā kapteinis. Labākais transfērs ir tas, ko izdara kāds cits.",
+        "Mundrito rezultāti pa kārtām: 68, 44, 41, 36 — un tad pēkšņi 62 ali izdzerti. Bārmenis to sauc par klasisku otro elpu, Mundrito — par plānu, kas strādāja jau no paša sākuma.",
+        "Lauva Aleks paļāvās uz Liverpūli: Isaks, Sobosloji un van Deiks kopā atnesa divus alus. Tikai 40 ali izdzerti, un Lauvam Aleksam no pirmās vietas līdz trešajai — savannā iestājies sausums.",
+        "Maarels ar 58 aliem pakāpās uz otro vietu, un līdz Tumes ķenguram vairs tikai 10 alu. Tagad Maarels pārliecināts, ka 7. kārtā viss mainīsies, — tieši tā pati frāze, ko katrs fantasy menedžeris saka katru nedēļu kopš 2003. gada."
       ]
     }
   ],
@@ -1326,6 +1341,327 @@
           ]
         }
       ]
+    },
+    {
+      "md": 6,
+      "players": [
+        {
+          "id": "250076574",
+          "name": "K. Mbappé",
+          "club": "Real Madrid",
+          "clubId": "50051",
+          "pts": 13,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            },
+            {
+              "name": "Arturs M",
+              "captain": true
+            }
+          ]
+        },
+        {
+          "id": "250051338",
+          "name": "Z. Tripić",
+          "club": "Viking",
+          "clubId": "52319",
+          "pts": 9,
+          "owners": [
+            {
+              "name": "Arturs M",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250171184",
+          "name": "M. Olise",
+          "club": "Bayern München",
+          "clubId": "50037",
+          "pts": 8,
+          "owners": [
+            {
+              "name": "Maarels",
+              "captain": false
+            },
+            {
+              "name": "Aleks",
+              "captain": true
+            }
+          ]
+        },
+        {
+          "id": "250174126",
+          "name": "W. Pacho",
+          "club": "Paris",
+          "clubId": "52747",
+          "pts": 8,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            },
+            {
+              "name": "Maarels",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250176488",
+          "name": "J. Ramón",
+          "club": "Como",
+          "clubId": "79946",
+          "pts": 8,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250224345",
+          "name": "A. Batrakov",
+          "club": "Galatasaray",
+          "clubId": "50067",
+          "pts": 8,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250112880",
+          "name": "Raphinha",
+          "club": "Barcelona",
+          "clubId": "50080",
+          "pts": 7,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": true
+            },
+            {
+              "name": "Maarels",
+              "captain": false
+            },
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250128377",
+          "name": "Jude Bellingham",
+          "club": "Real Madrid",
+          "clubId": "50051",
+          "pts": 7,
+          "owners": [
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250134138",
+          "name": "B. Barcola",
+          "club": "Liverpool",
+          "clubId": "7889",
+          "pts": 7,
+          "owners": [
+            {
+              "name": "Maarels",
+              "captain": false
+            }
+          ]
+        },
+        {
+          "id": "250103758",
+          "name": "E. Haaland",
+          "club": "Man City",
+          "clubId": "52919",
+          "pts": 6,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            },
+            {
+              "name": "Arturs M",
+              "captain": false
+            },
+            {
+              "name": "Maarels",
+              "captain": true
+            }
+          ]
+        }
+      ],
+      "flops": [
+        {
+          "id": "50327420",
+          "name": "V. van Dijk",
+          "club": "Liverpool",
+          "clubId": "7889",
+          "pts": 0,
+          "owners": [
+            {
+              "name": "Maarels",
+              "captain": false
+            },
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 6.0
+        },
+        {
+          "id": "250173424",
+          "name": "F. Sjøvold",
+          "club": "Bodø/Glimt",
+          "clubId": "59333",
+          "pts": 0,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            }
+          ],
+          "price": 4.8
+        },
+        {
+          "id": "250089868",
+          "name": "A. Isak",
+          "club": "Liverpool",
+          "clubId": "7889",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 7.4
+        },
+        {
+          "id": "250104066",
+          "name": "D. Szoboszlai",
+          "club": "Liverpool",
+          "clubId": "7889",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 7.0
+        },
+        {
+          "id": "250011668",
+          "name": "T. Courtois",
+          "club": "Real Madrid",
+          "clubId": "50051",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            },
+            {
+              "name": "Arturs M",
+              "captain": false
+            }
+          ],
+          "price": 6.0
+        },
+        {
+          "id": "250131901",
+          "name": "Gabriel",
+          "club": "Arsenal",
+          "clubId": "52280",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            },
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 6.0
+        },
+        {
+          "id": "250066886",
+          "name": "O. Dembélé",
+          "club": "Paris",
+          "clubId": "52747",
+          "pts": 2,
+          "owners": [
+            {
+              "name": "Arturs M",
+              "captain": false
+            },
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 10.1
+        },
+        {
+          "id": "250172668",
+          "name": "J. Alvarez",
+          "club": "Atleti",
+          "clubId": "50124",
+          "pts": 2,
+          "owners": [
+            {
+              "name": "renardsudris",
+              "captain": false
+            }
+          ],
+          "price": 10.0
+        },
+        {
+          "id": "250177928",
+          "name": "J. Jacquet",
+          "club": "Liverpool",
+          "clubId": "7889",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "Arturs M",
+              "captain": false
+            }
+          ],
+          "price": 5.0
+        },
+        {
+          "id": "250116951",
+          "name": "Y. Bisseck",
+          "club": "Inter",
+          "clubId": "50138",
+          "pts": 1,
+          "owners": [
+            {
+              "name": "Aleks",
+              "captain": false
+            }
+          ],
+          "price": 4.5
+        }
+      ]
     }
   ],
   "transfers": [
@@ -1802,6 +2138,137 @@
               "id": "250139255",
               "name": "Gavi",
               "pts": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "md": 6,
+      "members": [
+        {
+          "name": "renardsudris",
+          "count": 2,
+          "penalty": 0,
+          "in": [
+            {
+              "id": "250173424",
+              "name": "F. Sjøvold",
+              "pts": 0
+            },
+            {
+              "id": "250163400",
+              "name": "A. Nusa",
+              "pts": 3
+            }
+          ],
+          "out": [
+            {
+              "id": "250188223",
+              "name": "Carlos Augusto",
+              "pts": 0
+            },
+            {
+              "id": "250115436",
+              "name": "Fabián Ruiz",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Maarels",
+          "count": 2,
+          "penalty": 0,
+          "in": [
+            {
+              "id": "250171184",
+              "name": "M. Olise",
+              "pts": 8
+            },
+            {
+              "id": "250103758",
+              "name": "E. Haaland",
+              "pts": 6
+            }
+          ],
+          "out": [
+            {
+              "id": "250076574",
+              "name": "K. Mbappé",
+              "pts": 13
+            },
+            {
+              "id": "250055294",
+              "name": "R. Marin",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "name": "Aleks",
+          "count": 3,
+          "penalty": 0,
+          "in": [
+            {
+              "id": "250171184",
+              "name": "M. Olise",
+              "pts": 8
+            },
+            {
+              "id": "250066886",
+              "name": "O. Dembélé",
+              "pts": 2
+            },
+            {
+              "id": "250132811",
+              "name": "Luis Díaz",
+              "pts": 2
+            }
+          ],
+          "out": [
+            {
+              "id": "250076574",
+              "name": "K. Mbappé",
+              "pts": 13
+            },
+            {
+              "id": "250007655",
+              "name": "R. Barkley",
+              "pts": 0
+            },
+            {
+              "id": "250176450",
+              "name": "L. Yamal",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "name": "Arturs M",
+          "count": 2,
+          "penalty": 0,
+          "in": [
+            {
+              "id": "250076574",
+              "name": "K. Mbappé",
+              "pts": 13
+            },
+            {
+              "id": "250177928",
+              "name": "J. Jacquet",
+              "pts": 1
+            }
+          ],
+          "out": [
+            {
+              "id": "250064064",
+              "name": "Marquinhos",
+              "pts": 0
+            },
+            {
+              "id": "250016833",
+              "name": "H. Kane",
+              "pts": 0
             }
           ]
         }
