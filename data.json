@@ -1809,151 +1809,151 @@
     }
   ],
   "nextRound": {
-    "md": 6,
-    "deadline": "2026-12-08T18:45:00+01:00",
+    "md": 7,
+    "deadline": "2027-01-19T18:45:00+01:00",
     "matches": [
       {
-        "home": "Viking",
-        "homeId": "52319",
+        "home": "Galatasaray",
+        "homeId": "50067",
         "away": "Feyenoord",
         "awayId": "52749",
-        "kickoff": "2026-12-08T18:45:00+01:00",
+        "kickoff": "2027-01-19T18:45:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "Villarreal",
-        "homeId": "70691",
-        "away": "Sabah",
-        "awayId": "2609356",
-        "kickoff": "2026-12-08T18:45:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Roma",
-        "homeId": "50137",
-        "away": "Sporting CP",
-        "awayId": "50149",
-        "kickoff": "2026-12-08T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Barcelona",
-        "homeId": "50080",
-        "away": "Man City",
-        "awayId": "52919",
-        "kickoff": "2026-12-08T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Bayern München",
-        "homeId": "50037",
-        "away": "Slavia Praha",
-        "awayId": "52498",
-        "kickoff": "2026-12-08T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Man Utd",
-        "homeId": "52682",
-        "away": "Leipzig",
-        "awayId": "2603790",
-        "kickoff": "2026-12-08T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Aston Villa",
-        "homeId": "52683",
-        "away": "Paris",
-        "awayId": "52747",
-        "kickoff": "2026-12-08T21:00:00+01:00",
+        "home": "Bodø/Glimt",
+        "homeId": "59333",
+        "away": "Atleti",
+        "awayId": "50124",
+        "kickoff": "2027-01-19T18:45:00+01:00",
         "status": "upcoming"
       },
       {
         "home": "AEK Athens",
         "homeId": "50129",
-        "away": "Galatasaray",
-        "awayId": "50067",
-        "kickoff": "2026-12-08T21:00:00+01:00",
+        "away": "Roma",
+        "awayId": "50137",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "Napoli",
-        "homeId": "50136",
-        "away": "Club Brugge",
-        "awayId": "50043",
-        "kickoff": "2026-12-08T21:00:00+01:00",
+        "home": "Real Madrid",
+        "homeId": "50051",
+        "away": "LASK",
+        "awayId": "63405",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "Real Betis",
-        "homeId": "52265",
-        "away": "Como",
-        "awayId": "79946",
-        "kickoff": "2026-12-09T18:45:00+01:00",
+        "home": "Porto",
+        "homeId": "50064",
+        "away": "Slavia Praha",
+        "awayId": "52498",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "S. Bratislava",
-        "homeId": "52797",
-        "away": "Shakhtar",
-        "awayId": "52707",
-        "kickoff": "2026-12-09T18:45:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "PSV",
-        "homeId": "50062",
-        "away": "Atleti",
-        "awayId": "50124",
-        "kickoff": "2026-12-09T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Lens",
-        "homeId": "52277",
-        "away": "Bodø/Glimt",
-        "awayId": "59333",
-        "kickoff": "2026-12-09T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Arsenal",
-        "homeId": "52280",
-        "away": "Real Madrid",
-        "awayId": "50051",
-        "kickoff": "2026-12-09T21:00:00+01:00",
-        "status": "upcoming"
-      },
-      {
-        "home": "Liverpool",
-        "homeId": "7889",
-        "away": "Porto",
-        "awayId": "50064",
-        "kickoff": "2026-12-09T21:00:00+01:00",
+        "home": "Lille",
+        "homeId": "75797",
+        "away": "S. Bratislava",
+        "awayId": "52797",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
         "home": "Stuttgart",
         "homeId": "50107",
-        "away": "Lille",
-        "awayId": "75797",
-        "kickoff": "2026-12-09T21:00:00+01:00",
+        "away": "Club Brugge",
+        "awayId": "50043",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "LASK",
-        "homeId": "63405",
-        "away": "Fenerbahçe",
-        "awayId": "52692",
-        "kickoff": "2026-12-09T21:00:00+01:00",
+        "home": "Aston Villa",
+        "homeId": "52683",
+        "away": "B. Dortmund",
+        "awayId": "52758",
+        "kickoff": "2027-01-19T21:00:00+01:00",
         "status": "upcoming"
       },
       {
-        "home": "B. Dortmund",
-        "homeId": "52758",
-        "away": "Inter",
-        "awayId": "50138",
-        "kickoff": "2026-12-09T21:00:00+01:00",
+        "home": "Inter",
+        "homeId": "50138",
+        "away": "Liverpool",
+        "awayId": "7889",
+        "kickoff": "2027-01-19T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Fenerbahçe",
+        "homeId": "52692",
+        "away": "Villarreal",
+        "awayId": "70691",
+        "kickoff": "2027-01-20T18:45:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Sabah",
+        "homeId": "2609356",
+        "away": "Napoli",
+        "awayId": "50136",
+        "kickoff": "2027-01-20T18:45:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Sporting CP",
+        "homeId": "50149",
+        "away": "Barcelona",
+        "awayId": "50080",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Man Utd",
+        "homeId": "52682",
+        "away": "Bayern München",
+        "awayId": "50037",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Real Betis",
+        "homeId": "52265",
+        "away": "Arsenal",
+        "awayId": "52280",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Leipzig",
+        "homeId": "2603790",
+        "away": "Shakhtar",
+        "awayId": "52707",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Como",
+        "homeId": "79946",
+        "away": "Paris",
+        "awayId": "52747",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Lens",
+        "homeId": "52277",
+        "away": "Man City",
+        "awayId": "52919",
+        "kickoff": "2027-01-20T21:00:00+01:00",
+        "status": "upcoming"
+      },
+      {
+        "home": "Viking",
+        "homeId": "52319",
+        "away": "PSV",
+        "awayId": "50062",
+        "kickoff": "2027-01-20T21:00:00+01:00",
         "status": "upcoming"
       }
     ]
