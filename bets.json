@@ -4141,7 +4141,7 @@
     {
       "md": 7,
       "provisional": true,
-      "intro": "Provizoriskā 7. kārtas prognoze (19. un 20. janvāris). Bukmeikeri koeficientus šīm spēlēm vēl nav publicējuši, tāpēc pagaidām ir redzamas tikai statistikas modeļa (Prediball) varbūtības, kas aprēķinātas no komandu reitingiem. Koeficienti, vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti tuvāk kārtai, pirmdienas naktī pirms tās. Tikai interesei.",
+      "intro": "Provizoriskā 7. kārtas prognoze (19. un 20. janvāris). Koeficienti ir no Betsafe.lv un tiek atjaunoti kopā ar pārējo lapu; blakus redzamas arī statistikas modeļa (Prediball) varbūtības, kas aprēķinātas no komandu reitingiem. Koeficienti, vārtu guvēju iespējas, vērtības spēles un analīze tiks pievienoti tuvāk kārtai, pirmdienas naktī pirms tās. Tikai interesei.",
       "insights": [
         "Lielākie favorīti: Real Madrid pret LASK (modelis 82 %) un Lille pret S. Bratislava (76 %), kā arī Leipzig pret Shakhtar (66 %), Napoli pret Sabah (64 %), Man City pret Lens (63 %) un Arsenal pret Real Betis (62 %).",
         "Kārtas lielās spēles: Inter – Liverpool (40 % / 23 % / 37 %), Man Utd – Bayern (29 % / 20 % / 51 %), Sporting – Barcelona (23 % / 22 % / 55 %), Como – PSG (35 % / 26 % / 39 %) un Aston Villa – Dortmund (50 % / 25 % / 25 %).",
@@ -4154,10 +4154,10 @@
           "home": "Galatasaray",
           "away": "Feyenoord",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 1.62,
+            "X": 4.5,
+            "2": 5.0,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 48,
@@ -4188,10 +4188,10 @@
           "home": "Bodø/Glimt",
           "away": "Atleti",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 3.5,
+            "X": 3.9,
+            "2": 2.02,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 37,
@@ -4222,10 +4222,10 @@
           "home": "AEK Athens",
           "away": "Roma",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 4.3,
+            "X": 4.2,
+            "2": 1.78,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 27,
@@ -4256,10 +4256,10 @@
           "home": "Real Madrid",
           "away": "LASK",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 1.1,
+            "X": 11.5,
+            "2": 26.0,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 82,
@@ -4290,10 +4290,10 @@
           "home": "Porto",
           "away": "Slavia Praha",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 1.58,
+            "X": 4.45,
+            "2": 5.5,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 48,
@@ -4324,10 +4324,10 @@
           "home": "Lille",
           "away": "S. Bratislava",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 1.14,
+            "X": 8.9,
+            "2": 22.0,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 76,
@@ -4358,10 +4358,10 @@
           "home": "Stuttgart",
           "away": "Club Brugge",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 2.0,
+            "X": 4.05,
+            "2": 3.45,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 46,
@@ -4392,10 +4392,10 @@
           "home": "Aston Villa",
           "away": "B. Dortmund",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 2.02,
+            "X": 3.8,
+            "2": 3.55,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 50,
@@ -4426,10 +4426,10 @@
           "home": "Inter",
           "away": "Liverpool",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 2.32,
+            "X": 3.9,
+            "2": 2.85,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 40,
@@ -4460,10 +4460,10 @@
           "home": "Fenerbahçe",
           "away": "Villarreal",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 2.32,
+            "X": 3.7,
+            "2": 3.0,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 42,
@@ -4494,10 +4494,10 @@
           "home": "Sabah",
           "away": "Napoli",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 7.8,
+            "X": 5.65,
+            "2": 1.37,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 17,
@@ -4528,10 +4528,10 @@
           "home": "Sporting CP",
           "away": "Barcelona",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 5.3,
+            "X": 4.85,
+            "2": 1.55,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 23,
@@ -4562,10 +4562,10 @@
           "home": "Man Utd",
           "away": "Bayern München",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 3.3,
+            "X": 4.0,
+            "2": 2.08,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 29,
@@ -4596,10 +4596,10 @@
           "home": "Real Betis",
           "away": "Arsenal",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 4.5,
+            "X": 3.9,
+            "2": 1.78,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 16,
@@ -4630,10 +4630,10 @@
           "home": "Leipzig",
           "away": "Shakhtar",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 1.52,
+            "X": 4.95,
+            "2": 5.6,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 66,
@@ -4664,10 +4664,10 @@
           "home": "Como",
           "away": "Paris",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 3.2,
+            "X": 3.75,
+            "2": 2.18,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 35,
@@ -4698,10 +4698,10 @@
           "home": "Lens",
           "away": "Man City",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 7.0,
+            "X": 5.25,
+            "2": 1.42,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 18,
@@ -4732,10 +4732,10 @@
           "home": "Viking",
           "away": "PSV",
           "odds": {
-            "1": null,
-            "X": null,
-            "2": null,
-            "src": ""
+            "1": 2.75,
+            "X": 4.05,
+            "2": 2.35,
+            "src": "Betsafe.lv, 11. dec."
           },
           "model": {
             "1": 38,
@@ -4765,8 +4765,9 @@
       "scorers": [],
       "cleanSheets": [],
       "disclaimer": "Šī ir izklaide un apskats, nevis padoms likt naudu. Procenti ir statistikas modeļa (Prediball) varbūtības; koeficienti tiks pievienoti, kad bukmeikeri tos publicēs. Azartspēles tikai no 18 gadiem. Palīdzība: www.spelesatkariba.lv",
-      "oddsNote": "Koeficientu šai kārtai vēl nav. Tiklīdz Betsafe tos publicēs, tie parādīsies šeit.",
-      "updatedAt": "2026-12-09T23:10:00Z"
+      "oddsNote": "Koeficienti no Betsafe.lv; tie tiek atjaunoti kopā ar pārējo lapu.",
+      "updatedAt": "2026-12-09T23:10:00Z",
+      "oddsUpdatedAt": "2026-12-11T07:08:42Z"
     }
   ]
 }
