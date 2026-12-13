@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:00:00+02:00",
+  "updatedAt": "2026-12-14T00:55:00+02:00",
   "items": [
     {
       "id": "fantasy-k6-tresdiena",
@@ -44,6 +44,33 @@
         {
           "label": "ESPN (spēļu dati)",
           "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261208"
+        }
+      ]
+    },
+    {
+      "id": "leszno-przemysl",
+      "date": "2026-12-11",
+      "tag": "Futzāls",
+      "title": "Lešno pēdējā mājas spēlē šogad zaudē līderim Przemyśl",
+      "teaser": "“GI Malepszy Leszno” zaudēja nepārspētajam līderim ar 1:3, vienīgos vārtus guva Serhii Malyshko. Priekšā Polijas kauss Ščecinā.",
+      "body": [
+        "Piektdien, 11. decembrī, FOGO Futsal Ekstraklasas 15. kārtā “GI Malepszy Leszno” savā laukumā ar 1:3 zaudēja līderim “Texom Eurobus Przemyśl”. Tā bija Lešno pēdējā mājas spēle šajā kalendārajā gadā.",
+        "Viesi vadībā izvirzījās jau pirmajās septiņās minūtēs: 6. minūtē pēc kļūdas bumbas izspēlē iesita Ruben Santos, minūti vēlāk pēc stūra sitiena – Artem Fareniuk. 33. minūtē Rostislav Semenchenko pēc video pārbaudes realizēja soda sitienu, bet tūlīt pēc tam Serhii Malyshko ar tālu sitienu guva Lešno vārtus. Spēles beigās Lešno spēlēja ar “lidojošo” vārtsargu, taču rezultāts nemainījās.",
+        "Renārs Ūdris pēc diviem vārtiem divās iepriekšējās spēlēs šoreiz starp vārtu guvējiem nebija. Lešno ir zaudējusi trīs spēles pēc kārtas.",
+        "Polijas kausa 1/16 finālā (19.–20. decembrī) Lešno izbraukumā spēlēs pret “Szczecińska Akademia Futsalu”, bet līgā nākamā spēle būs 10. janvārī Bohņā pret “BSF ABJ Bochnia”."
+      ],
+      "sources": [
+        {
+          "label": "KS Futsal Leszno",
+          "url": "https://www.futsal.leszno.pl/2026/12/12/lider-wywozi-komplet-punktow-z-leszna/"
+        },
+        {
+          "label": "Kurier Szczeciński (kausa izloze)",
+          "url": "https://24kurier.pl/aktualnosci/sport/futsal-rewanz-z-lesznem"
+        },
+        {
+          "label": "KS Futsal Leszno (sezona 2026/2027)",
+          "url": "https://www.futsal.leszno.pl/sezon-2026-2027/"
         }
       ]
     },
@@ -250,23 +277,6 @@
         {
           "label": "Sportacentrs.com",
           "url": "https://sportacentrs.com/hokejs/latvijas_cempionats/21112026-zemgale_izmanto_vairakuma_potencialu_un_s"
-        }
-      ]
-    },
-    {
-      "id": "udris-kauss-swiecie",
-      "date": "2026-11-15",
-      "tag": "Futzāls",
-      "title": "Ūdris ar hat-triku ieved Lešno Polijas kausa 1/16 finālā",
-      "teaser": "Renārs Ūdris guva vārtus 3., 7. un 34. minūtē, un “GI Malepszy Leszno” izbraukumā uzvarēja Świecie ar 6:3.",
-      "body": [
-        "15. novembrī Polijas kausa spēlē “GI Malepszy Leszno” izbraukumā ar 6:3 (3:0) pārspēja “Futsal Świecie” un iekļuva kausa 1/16 finālā. Renārs Ūdris guva vārtus jau 3. un 7. minūtē, bet 34. minūtē izmantoja atlēkušo bumbu pēc Betowski sitiena un pabeidza hat-triku.",
-        "Vēl vārtus Lešno guva Albert Betowski, Adrian Skrzypek un Rajmund Siecla (no 11 m soda sitiena). Tas ir Ūdra trešais hat-triks Lešno rindās šosezon, pēc spēlēm pret Bochnia un Kazimierza Wielka. Kopā ar diviem vārtiem pret Azerbaidžānu izlasē tas ir veiksmīgs novembris."
-      ],
-      "sources": [
-        {
-          "label": "KS Futsal Leszno",
-          "url": "https://www.futsal.leszno.pl/2026/11/15/gi-malepszy-leszno-melduje-sie-w-1-16-finalu-pucharu-polski/"
         }
       ]
     }
