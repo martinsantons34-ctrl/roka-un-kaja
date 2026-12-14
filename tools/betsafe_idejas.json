@@ -1,66 +1,29 @@
 {
- "Viking": [
-  [
-   "1x2",
-   "home",
-   "Viking uzvara",
-   "Pēc modeļa Viking mājās uzvar ~41 % gadījumu, bet koeficients 2,68 nozīmē ~37 %. Līdzīgas komandas, tāpēc riskanti."
-  ]
+ "Galatasaray": [
+  ["1x2", "away", "Feyenoord uzvara", "Pēc modeļa Feyenoord izbraukumā uzvar ~28 % gadījumu, bet koeficients 4,95 nozīmē ~20 %. Stambulā Galatasaray ir skaidra favorīte — liels risks."]
  ],
- "Villarreal": [
-  [
-   "ah",
-   "home:-2",
-   "Villarreal −2 (aziātiskais)",
-   "Villarreal tīrā uzvara maksā tikai 1,19. Šeit vajag uzvaru ar 3+ vārtiem; ar tieši 2 vārtiem likmi atgriež."
-  ]
+ "Bodø/Glimt": [
+  ["1x2", "home", "Bodø/Glimt uzvara", "Pēc modeļa Bodø mājās uzvar ~37 % gadījumu, koeficients 3,55 nozīmē ~28 %. Ziemeļu mākslīgais zāliens janvārī ir nepatīkams pretiniekiem, bet Atlético ir favorīte."]
  ],
- "Roma": [
-  [
-   "1x2",
-   "away",
-   "Sporting uzvara",
-   "Pēc modeļa Sporting uzvar ~28 % gadījumu, koeficients 5,30 nozīmē tikai ~19 %. Roma mājās tomēr ir favorīte — liels risks."
-  ]
+ "AEK Athens": [
+  ["1x2", "home", "AEK uzvara", "Pēc modeļa AEK mājās uzvar ~27 % gadījumu, koeficients 4,30 nozīmē ~23 %. Roma ir favorīte, tāpēc tikai nelielai likmei."]
  ],
- "Aston Villa": [
-  [
-   "1x2",
-   "home",
-   "Aston Villa uzvara",
-   "Pēc modeļa Villa mājās uzvar ~34 % gadījumu, koeficients 3,95 nozīmē ~25 %. PSG ir favorīts, tāpēc tikai drosmīgajiem."
-  ]
+ "Real Madrid": [
+  ["h3", "home:-2", "Real −2 (3 virzienu)", "Real uzvara maksā tikai 1,09. Ar −2 handikapu vajag uzvaru ar 3+ vārtiem — pret LASK tas ir reāli, bet nav garantēts."]
  ],
- "Bayern München": [
-  [
-   "h3",
-   "home:-2",
-   "Bayern −2 (3 virzienu)",
-   "Bayern uzvara maksā 1,14. Ar −2 handikapu vajag uzvaru ar 3+ vārtiem — pret Slaviju tas ir reāli, bet nav garantēts."
-  ]
+ "Porto": [
+  ["1x2", "away", "Slavia uzvara", "Pēc modeļa Slavia uzvar ~25 % gadījumu, koeficients 5,90 nozīmē ~17 %. Porto mājās ir favorīte — drosmīga likme."]
  ],
- "Man Utd": [
-  [
-   "1x2",
-   "away",
-   "Leipzig uzvara",
-   "Pēc modeļa Leipzig uzvar ~33 % gadījumu, koeficients 4,30 nozīmē ~23 %. Izbraukumā Old Trafford — riskanti."
-  ]
+ "Sabah": [
+  ["h3", "away:-1", "Napoli −1 (3 virzienu)", "Napoli uzvara maksā 1,38. Ar −1 handikapu vajag uzvaru ar 2+ vārtiem; ar tieši 1 vārtu likme zaudē."]
  ],
- "Napoli": [
-  [
-   "1x2",
-   "away",
-   "Brugge uzvara",
-   "Pēc modeļa Brugge uzvar ~30 % gadījumu, koeficients 4,25 nozīmē ~24 %. Napoli mājās ir favorīte."
-  ]
+ "Sporting CP": [
+  ["1x2", "home", "Sporting uzvara", "Pēc modeļa Sporting mājās uzvar ~23 % gadījumu, koeficients 5,30 nozīmē ~19 %. Barcelona ir skaidra favorīte."]
  ],
- "LASK": [
-  [
-   "1x2",
-   "home",
-   "LASK uzvara",
-   "Pēc modeļa abām komandām ~38 % uzvaras iespēju, bet LASK koeficients 2,90 nozīmē tikai ~34 %."
-  ]
+ "Real Betis": [
+  ["1x2", "away", "Arsenal uzvara", "Pēc modeļa Arsenal Seviļā uzvar ~62 % gadījumu, koeficients 1,78 nozīmē ~56 %. Neliela, bet ne garantēta priekšrocība."]
+ ],
+ "Como": [
+  ["1x2", "home", "Como uzvara", "Pēc modeļa Como mājās uzvar ~35 % gadījumu, koeficients 3,40 nozīmē ~29 %. PSG tomēr ir favorīts."]
  ]
 }

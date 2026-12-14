@@ -1,260 +1,9 @@
 {
  "source": "Betsafe.lv",
- "updatedAt": "2026-11-26T10:49:41+02:00",
- "md": 6,
+ "updatedAt": "2026-12-14T20:33:26+02:00",
+ "md": 7,
  "matches": {
-  "Viking|Feyenoord|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.32
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 3.3
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.37
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 3.1
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.57
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.26
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 1.5
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:+1",
-       "label": "Viking +1",
-       "odds": 1.58
-      },
-      {
-       "id": "away:-1",
-       "label": "Feyenoord −1",
-       "odds": 4.4
-      },
-      {
-       "id": "away:+1",
-       "label": "Feyenoord +1",
-       "odds": 1.5
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-0.25",
-       "label": "Viking −0,25",
-       "odds": 2.26
-      },
-      {
-       "id": "away:+0.25",
-       "label": "Feyenoord +0,25",
-       "odds": 1.62
-      },
-      {
-       "id": "home:+0.25",
-       "label": "Viking +0,25",
-       "odds": 1.72
-      },
-      {
-       "id": "away:-0.25",
-       "label": "Feyenoord −0,25",
-       "odds": 2.09
-      },
-      {
-       "id": "home:+0.5",
-       "label": "Viking +0,5",
-       "odds": 1.57
-      },
-      {
-       "id": "away:-0.5",
-       "label": "Feyenoord −0,5",
-       "odds": 2.49
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "1",
-     "label": "Viking uzvara",
-     "odds": 2.68,
-     "why": "Pēc modeļa Viking mājās uzvar ~41 % gadījumu, bet koeficients 2,68 nozīmē ~37 %. Līdzīgas komandas, tāpēc riskanti.",
-     "market": "Mača uzvarētājs"
-    }
-   ]
-  },
-  "Villarreal|Sabah|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.62
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.25
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.23
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 4.2
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.02
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.07
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 4.95
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:-2",
-       "label": "Villarreal −2",
-       "odds": 2.28
-      },
-      {
-       "id": "home:-1",
-       "label": "Villarreal −1",
-       "odds": 1.52
-      },
-      {
-       "id": "away:+2",
-       "label": "Sabah +2",
-       "odds": 2.58
-      },
-      {
-       "id": "away:+3",
-       "label": "Sabah +3",
-       "odds": 1.65
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-2.5",
-       "label": "Villarreal −2,5",
-       "odds": 2.25
-      },
-      {
-       "id": "away:+2.5",
-       "label": "Sabah +2,5",
-       "odds": 1.63
-      },
-      {
-       "id": "home:-2.25",
-       "label": "Villarreal −2,25",
-       "odds": 2.02
-      },
-      {
-       "id": "away:+2.25",
-       "label": "Sabah +2,25",
-       "odds": 1.77
-      },
-      {
-       "id": "home:-2",
-       "label": "Villarreal −2",
-       "odds": 1.78
-      },
-      {
-       "id": "away:+2",
-       "label": "Sabah +2",
-       "odds": 2.01
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "ah:home:-2",
-     "label": "Villarreal −2 (aziātiskais)",
-     "odds": 1.78,
-     "why": "Villarreal tīrā uzvara maksā tikai 1,19. Šeit vajag uzvaru ar 3+ vārtiem; ar tieši 2 vārtiem likmi atgriež.",
-     "market": "Aziātiskais handikaps"
-    }
-   ]
-  },
-  "AEK Athens|Galatasaray|2026-12-08": {
+  "Galatasaray|Feyenoord|2027-01-19": {
    "markets": [
     {
      "id": "btts",
@@ -279,12 +28,12 @@
       {
        "id": "o",
        "label": "Vairāk par 2,5",
-       "odds": 1.55
+       "odds": 1.4
       },
       {
        "id": "u",
        "label": "Mazāk par 2,5",
-       "odds": 2.5
+       "odds": 2.95
       }
      ]
     },
@@ -295,127 +44,17 @@
       {
        "id": "1X",
        "label": "1X",
-       "odds": 1.49
+       "odds": 1.19
       },
       {
        "id": "12",
        "label": "12",
-       "odds": 1.28
+       "odds": 1.19
       },
       {
        "id": "X2",
        "label": "X2",
-       "odds": 1.53
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:+1",
-       "label": "AEK Athens +1",
-       "odds": 1.5
-      },
-      {
-       "id": "away:+1",
-       "label": "Galatasaray +1",
-       "odds": 1.55
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-0.5",
-       "label": "AEK Athens −0,5",
-       "odds": 2.58
-      },
-      {
-       "id": "away:+0.5",
-       "label": "Galatasaray +0,5",
-       "odds": 1.53
-      },
-      {
-       "id": "home:-0.25",
-       "label": "AEK Athens −0,25",
-       "odds": 2.15
-      },
-      {
-       "id": "away:+0.25",
-       "label": "Galatasaray +0,25",
-       "odds": 1.68
-      },
-      {
-       "id": "home:+0.25",
-       "label": "AEK Athens +0,25",
-       "odds": 1.63
-      },
-      {
-       "id": "away:-0.25",
-       "label": "Galatasaray −0,25",
-       "odds": 2.24
-      }
-     ]
-    }
-   ],
-   "tips": []
-  },
-  "Roma|Sporting CP|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.5
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.52
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.45
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 2.78
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.17
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.2
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 2.39
+       "odds": 2.38
       }
      ]
     },
@@ -425,18 +64,18 @@
      "sels": [
       {
        "id": "home:-1",
-       "label": "Roma −1",
-       "odds": 2.48
+       "label": "Galatasaray −1",
+       "odds": 2.52
       },
       {
        "id": "away:+1",
-       "label": "Sporting CP +1",
-       "odds": 2.42
+       "label": "Feyenoord +1",
+       "odds": 2.4
       },
       {
        "id": "away:+2",
-       "label": "Sporting CP +2",
-       "odds": 1.55
+       "label": "Feyenoord +2",
+       "odds": 1.52
       }
      ]
     },
@@ -446,890 +85,48 @@
      "sels": [
       {
        "id": "home:-1.25",
-       "label": "Roma −1,25",
-       "odds": 2.19
+       "label": "Galatasaray −1,25",
+       "odds": 2.21
       },
       {
        "id": "away:+1.25",
-       "label": "Sporting CP +1,25",
-       "odds": 1.66
+       "label": "Feyenoord +1,25",
+       "odds": 1.65
       },
       {
        "id": "home:-1",
-       "label": "Roma −1",
-       "odds": 1.91
+       "label": "Galatasaray −1",
+       "odds": 1.93
       },
       {
        "id": "away:+1",
-       "label": "Sporting CP +1",
-       "odds": 1.86
-      },
-      {
-       "id": "home:-0.75",
-       "label": "Roma −0,75",
-       "odds": 1.7
-      },
-      {
-       "id": "away:+0.75",
-       "label": "Sporting CP +0,75",
-       "odds": 2.12
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "2",
-     "label": "Sporting uzvara",
-     "odds": 5.3,
-     "why": "Pēc modeļa Sporting uzvar ~28 % gadījumu, koeficients 5,30 nozīmē tikai ~19 %. Roma mājās tomēr ir favorīte — liels risks.",
-     "market": "Mača uzvarētājs"
-    }
-   ]
-  },
-  "Aston Villa|Paris|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.43
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.78
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.44
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 2.78
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.99
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.24
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 1.27
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:+1",
-       "label": "Aston Villa +1",
-       "odds": 2.02
-      },
-      {
-       "id": "home:+2",
-       "label": "Aston Villa +2",
-       "odds": 1.38
-      },
-      {
-       "id": "away:-1",
-       "label": "Paris −1",
-       "odds": 3.05
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:+0.25",
-       "label": "Aston Villa +0,25",
-       "odds": 2.3
-      },
-      {
-       "id": "away:-0.25",
-       "label": "Paris −0,25",
-       "odds": 1.6
-      },
-      {
-       "id": "home:+0.5",
-       "label": "Aston Villa +0,5",
-       "odds": 1.99
-      },
-      {
-       "id": "away:-0.5",
-       "label": "Paris −0,5",
-       "odds": 1.87
-      },
-      {
-       "id": "home:+0.75",
-       "label": "Aston Villa +0,75",
-       "odds": 1.77
-      },
-      {
-       "id": "away:-0.75",
-       "label": "Paris −0,75",
-       "odds": 2.02
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "1",
-     "label": "Aston Villa uzvara",
-     "odds": 3.95,
-     "why": "Pēc modeļa Villa mājās uzvar ~34 % gadījumu, koeficients 3,95 nozīmē ~25 %. PSG ir favorīts, tāpēc tikai drosmīgajiem.",
-     "market": "Mača uzvarētājs"
-    }
-   ]
-  },
-  "Barcelona|Man City|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.26
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 3.75
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.23
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 4.2
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.3
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.2
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 2.02
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Barcelona −1",
-       "odds": 2.88
-      },
-      {
-       "id": "home:+1",
-       "label": "Barcelona +1",
-       "odds": 1.31
-      },
-      {
-       "id": "away:+1",
-       "label": "Man City +1",
-       "odds": 2.05
-      },
-      {
-       "id": "away:+2",
-       "label": "Man City +2",
-       "odds": 1.42
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Barcelona −1",
-       "odds": 2.28
-      },
-      {
-       "id": "away:+1",
-       "label": "Man City +1",
-       "odds": 1.61
-      },
-      {
-       "id": "home:-0.75",
-       "label": "Barcelona −0,75",
-       "odds": 1.96
-      },
-      {
-       "id": "away:+0.75",
-       "label": "Man City +0,75",
-       "odds": 1.82
-      },
-      {
-       "id": "home:-0.5",
-       "label": "Barcelona −0,5",
-       "odds": 1.84
-      },
-      {
-       "id": "away:+0.5",
-       "label": "Man City +0,5",
-       "odds": 2.02
-      }
-     ]
-    }
-   ],
-   "tips": []
-  },
-  "Bayern München|Slavia Praha|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.72
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.08
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.22
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 4.3
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.01
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.05
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 5.9
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:-2",
-       "label": "Bayern München −2",
-       "odds": 2.02
-      },
-      {
-       "id": "home:-1",
-       "label": "Bayern München −1",
-       "odds": 1.41
-      },
-      {
-       "id": "away:+3",
-       "label": "Slavia Praha +3",
-       "odds": 1.8
-      },
-      {
-       "id": "away:+4",
-       "label": "Slavia Praha +4",
-       "odds": 1.33
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-2.75",
-       "label": "Bayern München −2,75",
-       "odds": 2.27
-      },
-      {
-       "id": "away:+2.75",
-       "label": "Slavia Praha +2,75",
-       "odds": 1.61
-      },
-      {
-       "id": "home:-2.5",
-       "label": "Bayern München −2,5",
-       "odds": 2.01
-      },
-      {
-       "id": "away:+2.5",
-       "label": "Slavia Praha +2,5",
-       "odds": 1.78
-      },
-      {
-       "id": "home:-2.25",
-       "label": "Bayern München −2,25",
-       "odds": 1.8
-      },
-      {
-       "id": "away:+2.25",
-       "label": "Slavia Praha +2,25",
-       "odds": 1.98
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "h3:home:-2",
-     "label": "Bayern −2 (3 virzienu)",
-     "odds": 2.02,
-     "why": "Bayern uzvara maksā 1,14. Ar −2 handikapu vajag uzvaru ar 3+ vārtiem — pret Slaviju tas ir reāli, bet nav garantēts.",
-     "market": "Handikaps (3 virzienu)"
-    }
-   ]
-  },
-  "Man Utd|Leipzig|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.33
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 3.25
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.31
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 3.5
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.24
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.21
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 2.14
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Man Utd −1",
-       "odds": 2.7
-      },
-      {
-       "id": "away:+1",
-       "label": "Leipzig +1",
-       "odds": 2.15
-      },
-      {
-       "id": "away:+2",
-       "label": "Leipzig +2",
-       "odds": 1.47
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Man Utd −1",
-       "odds": 2.13
-      },
-      {
-       "id": "away:+1",
-       "label": "Leipzig +1",
-       "odds": 1.69
-      },
-      {
-       "id": "home:-0.75",
-       "label": "Man Utd −0,75",
+       "label": "Feyenoord +1",
        "odds": 1.85
       },
       {
-       "id": "away:+0.75",
-       "label": "Leipzig +0,75",
-       "odds": 1.92
-      },
-      {
-       "id": "home:-0.5",
-       "label": "Man Utd −0,5",
-       "odds": 1.75
-      },
-      {
-       "id": "away:+0.5",
-       "label": "Leipzig +0,5",
-       "odds": 2.14
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "2",
-     "label": "Leipzig uzvara",
-     "odds": 4.3,
-     "why": "Pēc modeļa Leipzig uzvar ~33 % gadījumu, koeficients 4,30 nozīmē ~23 %. Izbraukumā Old Trafford — riskanti.",
-     "market": "Mača uzvarētājs"
-    }
-   ]
-  },
-  "Napoli|Club Brugge|2026-12-08": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.42
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.82
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.41
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 2.9
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.24
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.22
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 2.09
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Napoli −1",
-       "odds": 2.85
-      },
-      {
-       "id": "away:+1",
-       "label": "Club Brugge +1",
-       "odds": 2.1
-      },
-      {
-       "id": "away:+2",
-       "label": "Club Brugge +2",
-       "odds": 1.42
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-1",
-       "label": "Napoli −1",
-       "odds": 2.23
-      },
-      {
-       "id": "away:+1",
-       "label": "Club Brugge +1",
-       "odds": 1.64
-      },
-      {
        "id": "home:-0.75",
-       "label": "Napoli −0,75",
-       "odds": 1.91
-      },
-      {
-       "id": "away:+0.75",
-       "label": "Club Brugge +0,75",
-       "odds": 1.86
-      },
-      {
-       "id": "home:-0.5",
-       "label": "Napoli −0,5",
-       "odds": 1.78
-      },
-      {
-       "id": "away:+0.5",
-       "label": "Club Brugge +0,5",
-       "odds": 2.09
-      }
-     ]
-    }
-   ],
-   "tips": [
-    {
-     "id": "2",
-     "label": "Brugge uzvara",
-     "odds": 4.25,
-     "why": "Pēc modeļa Brugge uzvar ~30 % gadījumu, koeficients 4,25 nozīmē ~24 %. Napoli mājās ir favorīte.",
-     "market": "Mača uzvarētājs"
-    }
-   ]
-  },
-  "Real Betis|Como|2026-12-09": {
-   "markets": [
-    {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.45
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.7
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.52
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 2.5
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 1.56
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.27
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 1.49
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:+1",
-       "label": "Real Betis +1",
-       "odds": 1.58
-      },
-      {
-       "id": "away:+1",
-       "label": "Como +1",
-       "odds": 1.5
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:-0.25",
-       "label": "Real Betis −0,25",
-       "odds": 2.28
-      },
-      {
-       "id": "away:+0.25",
-       "label": "Como +0,25",
-       "odds": 1.61
-      },
-      {
-       "id": "home:+0.25",
-       "label": "Real Betis +0,25",
+       "label": "Galatasaray −0,75",
        "odds": 1.71
       },
       {
-       "id": "away:-0.25",
-       "label": "Como −0,25",
-       "odds": 2.1
-      },
-      {
-       "id": "home:+0.5",
-       "label": "Real Betis +0,5",
-       "odds": 1.56
-      },
-      {
-       "id": "away:-0.5",
-       "label": "Como −0,5",
-       "odds": 2.5
+       "id": "away:+0.75",
+       "label": "Feyenoord +0,75",
+       "odds": 2.11
       }
      ]
     }
    ],
-   "tips": []
-  },
-  "S. Bratislava|Shakhtar|2026-12-09": {
-   "markets": [
+   "tips": [
     {
-     "id": "btts",
-     "name": "Abas komandas gūs vārtus",
-     "sels": [
-      {
-       "id": "y",
-       "label": "Jā",
-       "odds": 1.55
-      },
-      {
-       "id": "n",
-       "label": "Nē",
-       "odds": 2.38
-      }
-     ]
-    },
-    {
-     "id": "ou25",
-     "name": "Vārti kopā: 2,5",
-     "sels": [
-      {
-       "id": "o",
-       "label": "Vairāk par 2,5",
-       "odds": 1.6
-      },
-      {
-       "id": "u",
-       "label": "Mazāk par 2,5",
-       "odds": 2.35
-      }
-     ]
-    },
-    {
-     "id": "dc",
-     "name": "Dubultā iespēja",
-     "sels": [
-      {
-       "id": "1X",
-       "label": "1X",
-       "odds": 2.05
-      },
-      {
-       "id": "12",
-       "label": "12",
-       "odds": 1.24
-      },
-      {
-       "id": "X2",
-       "label": "X2",
-       "odds": 1.24
-      }
-     ]
-    },
-    {
-     "id": "h3",
-     "name": "Handikaps (3 virzienu)",
-     "sels": [
-      {
-       "id": "home:+1",
-       "label": "S. Bratislava +1",
-       "odds": 2.08
-      },
-      {
-       "id": "home:+2",
-       "label": "S. Bratislava +2",
-       "odds": 1.38
-      },
-      {
-       "id": "away:-1",
-       "label": "Shakhtar −1",
-       "odds": 3.1
-      }
-     ]
-    },
-    {
-     "id": "ah",
-     "name": "Aziātiskais handikaps",
-     "sels": [
-      {
-       "id": "home:+0.5",
-       "label": "S. Bratislava +0,5",
-       "odds": 2.05
-      },
-      {
-       "id": "away:-0.5",
-       "label": "Shakhtar −0,5",
-       "odds": 1.82
-      },
-      {
-       "id": "home:+0.75",
-       "label": "S. Bratislava +0,75",
-       "odds": 1.81
-      },
-      {
-       "id": "away:-0.75",
-       "label": "Shakhtar −0,75",
-       "odds": 1.97
-      },
-      {
-       "id": "home:+1",
-       "label": "S. Bratislava +1",
-       "odds": 1.57
-      },
-      {
-       "id": "away:-1",
-       "label": "Shakhtar −1",
-       "odds": 2.36
-      }
-     ]
+     "id": "2",
+     "label": "Feyenoord uzvara",
+     "odds": 4.95,
+     "why": "Pēc modeļa Feyenoord izbraukumā uzvar ~28 % gadījumu, bet koeficients 4,95 nozīmē ~20 %. Stambulā Galatasaray ir skaidra favorīte — liels risks.",
+     "market": "Mača uzvarētājs"
     }
-   ],
-   "tips": []
+   ]
   },
-  "Arsenal|Real Madrid|2026-12-09": {
+  "Bodø/Glimt|Atleti|2027-01-19": {
    "markets": [
     {
      "id": "btts",
@@ -1370,7 +167,488 @@
       {
        "id": "1X",
        "label": "1X",
+       "odds": 1.83
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.26
+      },
+      {
+       "id": "X2",
+       "label": "X2",
        "odds": 1.32
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "Bodø/Glimt +1",
+       "odds": 1.85
+      },
+      {
+       "id": "home:+2",
+       "label": "Bodø/Glimt +2",
+       "odds": 1.3
+      },
+      {
+       "id": "away:-1",
+       "label": "Atleti −1",
+       "odds": 3.5
+      },
+      {
+       "id": "away:+1",
+       "label": "Atleti +1",
+       "odds": 1.33
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:+0.25",
+       "label": "Bodø/Glimt +0,25",
+       "odds": 2.09
+      },
+      {
+       "id": "away:-0.25",
+       "label": "Atleti −0,25",
+       "odds": 1.72
+      },
+      {
+       "id": "home:+0.5",
+       "label": "Bodø/Glimt +0,5",
+       "odds": 1.83
+      },
+      {
+       "id": "away:-0.5",
+       "label": "Atleti −0,5",
+       "odds": 2.03
+      },
+      {
+       "id": "home:+0.75",
+       "label": "Bodø/Glimt +0,75",
+       "odds": 1.63
+      },
+      {
+       "id": "away:-0.75",
+       "label": "Atleti −0,75",
+       "odds": 2.24
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "1",
+     "label": "Bodø/Glimt uzvara",
+     "odds": 3.55,
+     "why": "Pēc modeļa Bodø mājās uzvar ~37 % gadījumu, koeficients 3,55 nozīmē ~28 %. Ziemeļu mākslīgais zāliens janvārī ir nepatīkams pretiniekiem, bet Atlético ir favorīte.",
+     "market": "Mača uzvarētājs"
+    }
+   ]
+  },
+  "AEK Athens|Roma|2027-01-19": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.48
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.6
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.47
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 2.68
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 2.12
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.22
+      },
+      {
+       "id": "X2",
+       "label": "X2",
+       "odds": 1.24
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "AEK Athens +1",
+       "odds": 2.15
+      },
+      {
+       "id": "home:+2",
+       "label": "AEK Athens +2",
+       "odds": 1.42
+      },
+      {
+       "id": "away:-1",
+       "label": "Roma −1",
+       "odds": 2.88
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:+0.5",
+       "label": "AEK Athens +0,5",
+       "odds": 2.12
+      },
+      {
+       "id": "away:-0.5",
+       "label": "Roma −0,5",
+       "odds": 1.76
+      },
+      {
+       "id": "home:+0.75",
+       "label": "AEK Athens +0,75",
+       "odds": 1.88
+      },
+      {
+       "id": "away:-0.75",
+       "label": "Roma −0,75",
+       "odds": 1.89
+      },
+      {
+       "id": "home:+1",
+       "label": "AEK Athens +1",
+       "odds": 1.64
+      },
+      {
+       "id": "away:-1",
+       "label": "Roma −1",
+       "odds": 2.22
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "1",
+     "label": "AEK uzvara",
+     "odds": 4.3,
+     "why": "Pēc modeļa AEK mājās uzvar ~27 % gadījumu, koeficients 4,30 nozīmē ~23 %. Roma ir favorīte, tāpēc tikai nelielai likmei.",
+     "market": "Mača uzvarētājs"
+    }
+   ]
+  },
+  "Real Madrid|LASK|2027-01-19": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.85
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 1.9
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.19
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 4.75
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:-3",
+       "label": "Real Madrid −3",
+       "odds": 2.8
+      },
+      {
+       "id": "home:-2",
+       "label": "Real Madrid −2",
+       "odds": 1.78
+      },
+      {
+       "id": "away:+3",
+       "label": "LASK +3",
+       "odds": 2.05
+      },
+      {
+       "id": "away:+4",
+       "label": "LASK +4",
+       "odds": 1.44
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:-3",
+       "label": "Real Madrid −3",
+       "odds": 2.24
+      },
+      {
+       "id": "away:+3",
+       "label": "LASK +3",
+       "odds": 1.63
+      },
+      {
+       "id": "home:-2.75",
+       "label": "Real Madrid −2,75",
+       "odds": 1.94
+      },
+      {
+       "id": "away:+2.75",
+       "label": "LASK +2,75",
+       "odds": 1.84
+      },
+      {
+       "id": "home:-2.5",
+       "label": "Real Madrid −2,5",
+       "odds": 1.76
+      },
+      {
+       "id": "away:+2.5",
+       "label": "LASK +2,5",
+       "odds": 2.03
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "h3:home:-2",
+     "label": "Real −2 (3 virzienu)",
+     "odds": 1.78,
+     "why": "Real uzvara maksā tikai 1,09. Ar −2 handikapu vajag uzvaru ar 3+ vārtiem — pret LASK tas ir reāli, bet nav garantēts.",
+     "market": "Handikaps (3 virzienu)"
+    }
+   ]
+  },
+  "Porto|Slavia Praha|2027-01-19": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.62
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.22
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.55
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 2.45
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 1.14
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.2
+      },
+      {
+       "id": "X2",
+       "label": "X2",
+       "odds": 2.54
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:-1",
+       "label": "Porto −1",
+       "odds": 2.42
+      },
+      {
+       "id": "away:+1",
+       "label": "Slavia Praha +1",
+       "odds": 2.55
+      },
+      {
+       "id": "away:+2",
+       "label": "Slavia Praha +2",
+       "odds": 1.58
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:-1.25",
+       "label": "Porto −1,25",
+       "odds": 2.1
+      },
+      {
+       "id": "away:+1.25",
+       "label": "Slavia Praha +1,25",
+       "odds": 1.71
+      },
+      {
+       "id": "home:-1",
+       "label": "Porto −1",
+       "odds": 1.83
+      },
+      {
+       "id": "away:+1",
+       "label": "Slavia Praha +1",
+       "odds": 1.95
+      },
+      {
+       "id": "home:-0.75",
+       "label": "Porto −0,75",
+       "odds": 1.62
+      },
+      {
+       "id": "away:+0.75",
+       "label": "Slavia Praha +0,75",
+       "odds": 2.25
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "2",
+     "label": "Slavia uzvara",
+     "odds": 5.9,
+     "why": "Pēc modeļa Slavia uzvar ~25 % gadījumu, koeficients 5,90 nozīmē ~17 %. Porto mājās ir favorīte — drosmīga likme.",
+     "market": "Mača uzvarētājs"
+    }
+   ]
+  },
+  "Aston Villa|B. Dortmund|2027-01-19": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.5
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.52
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.58
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 2.4
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 1.31
       },
       {
        "id": "12",
@@ -1390,22 +668,22 @@
      "sels": [
       {
        "id": "home:-1",
-       "label": "Arsenal −1",
-       "odds": 3.5
+       "label": "Aston Villa −1",
+       "odds": 3.55
       },
       {
        "id": "home:+1",
-       "label": "Arsenal +1",
-       "odds": 1.33
+       "label": "Aston Villa +1",
+       "odds": 1.32
       },
       {
        "id": "away:+1",
-       "label": "Real Madrid +1",
+       "label": "B. Dortmund +1",
        "odds": 1.85
       },
       {
        "id": "away:+2",
-       "label": "Real Madrid +2",
+       "label": "B. Dortmund +2",
        "odds": 1.3
       }
      ]
@@ -1416,40 +694,40 @@
      "sels": [
       {
        "id": "home:-0.75",
-       "label": "Arsenal −0,75",
+       "label": "Aston Villa −0,75",
        "odds": 2.24
       },
       {
        "id": "away:+0.75",
-       "label": "Real Madrid +0,75",
+       "label": "B. Dortmund +0,75",
        "odds": 1.63
       },
       {
        "id": "home:-0.5",
-       "label": "Arsenal −0,5",
-       "odds": 2.04
+       "label": "Aston Villa −0,5",
+       "odds": 2.03
       },
       {
        "id": "away:+0.5",
-       "label": "Real Madrid +0,5",
+       "label": "B. Dortmund +0,5",
        "odds": 1.83
       },
       {
        "id": "home:-0.25",
-       "label": "Arsenal −0,25",
-       "odds": 1.73
+       "label": "Aston Villa −0,25",
+       "odds": 1.72
       },
       {
        "id": "away:+0.25",
-       "label": "Real Madrid +0,25",
-       "odds": 2.08
+       "label": "B. Dortmund +0,25",
+       "odds": 2.09
       }
      ]
     }
    ],
    "tips": []
   },
-  "B. Dortmund|Inter|2026-12-09": {
+  "Inter|Liverpool|2027-01-19": {
    "markets": [
     {
      "id": "btts",
@@ -1490,17 +768,17 @@
       {
        "id": "1X",
        "label": "1X",
-       "odds": 1.53
+       "odds": 1.46
       },
       {
        "id": "12",
        "label": "12",
-       "odds": 1.26
+       "odds": 1.25
       },
       {
        "id": "X2",
        "label": "X2",
-       "odds": 1.53
+       "odds": 1.62
       }
      ]
     },
@@ -1509,14 +787,19 @@
      "name": "Handikaps (3 virzienu)",
      "sels": [
       {
+       "id": "home:-1",
+       "label": "Inter −1",
+       "odds": 4.25
+      },
+      {
        "id": "home:+1",
-       "label": "B. Dortmund +1",
-       "odds": 1.55
+       "label": "Inter +1",
+       "odds": 1.48
       },
       {
        "id": "away:+1",
-       "label": "Inter +1",
-       "odds": 1.55
+       "label": "Liverpool +1",
+       "odds": 1.62
       }
      ]
     },
@@ -1526,40 +809,40 @@
      "sels": [
       {
        "id": "home:-0.5",
-       "label": "B. Dortmund −0,5",
-       "odds": 2.6
+       "label": "Inter −0,5",
+       "odds": 2.37
       },
       {
        "id": "away:+0.5",
-       "label": "Inter +0,5",
-       "odds": 1.53
+       "label": "Liverpool +0,5",
+       "odds": 1.62
       },
       {
        "id": "home:-0.25",
-       "label": "B. Dortmund −0,25",
-       "odds": 2.18
+       "label": "Inter −0,25",
+       "odds": 2.01
       },
       {
        "id": "away:+0.25",
-       "label": "Inter +0,25",
-       "odds": 1.66
+       "label": "Liverpool +0,25",
+       "odds": 1.78
       },
       {
        "id": "home:+0.25",
-       "label": "B. Dortmund +0,25",
-       "odds": 1.66
+       "label": "Inter +0,25",
+       "odds": 1.58
       },
       {
        "id": "away:-0.25",
-       "label": "Inter −0,25",
-       "odds": 2.18
+       "label": "Liverpool −0,25",
+       "odds": 2.35
       }
      ]
     }
    ],
    "tips": []
   },
-  "LASK|Fenerbahçe|2026-12-09": {
+  "Sabah|Napoli|2027-01-20": {
    "markets": [
     {
      "id": "btts",
@@ -1568,12 +851,12 @@
       {
        "id": "y",
        "label": "Jā",
-       "odds": 1.43
+       "odds": 1.58
       },
       {
        "id": "n",
        "label": "Nē",
-       "odds": 2.78
+       "odds": 2.32
       }
      ]
     },
@@ -1584,12 +867,12 @@
       {
        "id": "o",
        "label": "Vairāk par 2,5",
-       "odds": 1.49
+       "odds": 1.39
       },
       {
        "id": "u",
        "label": "Mazāk par 2,5",
-       "odds": 2.6
+       "odds": 3
       }
      ]
     },
@@ -1600,17 +883,17 @@
       {
        "id": "1X",
        "label": "1X",
-       "odds": 1.62
+       "odds": 3.2
       },
       {
        "id": "12",
        "label": "12",
-       "odds": 1.27
+       "odds": 1.14
       },
       {
        "id": "X2",
        "label": "X2",
-       "odds": 1.43
+       "odds": 1.08
       }
      ]
     },
@@ -1620,18 +903,23 @@
      "sels": [
       {
        "id": "home:+1",
-       "label": "LASK +1",
-       "odds": 1.62
+       "label": "Sabah +1",
+       "odds": 3.25
+      },
+      {
+       "id": "home:+2",
+       "label": "Sabah +2",
+       "odds": 1.85
+      },
+      {
+       "id": "home:+3",
+       "label": "Sabah +3",
+       "odds": 1.33
       },
       {
        "id": "away:-1",
-       "label": "Fenerbahçe −1",
-       "odds": 4.25
-      },
-      {
-       "id": "away:+1",
-       "label": "Fenerbahçe +1",
-       "odds": 1.44
+       "label": "Napoli −1",
+       "odds": 1.95
       }
      ]
     },
@@ -1640,49 +928,49 @@
      "name": "Aziātiskais handikaps",
      "sels": [
       {
-       "id": "home:-0.25",
-       "label": "LASK −0,25",
-       "odds": 2.44
+       "id": "home:+1.25",
+       "label": "Sabah +1,25",
+       "odds": 2.07
       },
       {
-       "id": "away:+0.25",
-       "label": "Fenerbahçe +0,25",
-       "odds": 1.54
+       "id": "away:-1.25",
+       "label": "Napoli −1,25",
+       "odds": 1.73
       },
       {
-       "id": "home:+0.25",
-       "label": "LASK +0,25",
-       "odds": 1.8
+       "id": "home:+1.5",
+       "label": "Sabah +1,5",
+       "odds": 1.84
       },
       {
-       "id": "away:-0.25",
-       "label": "Fenerbahçe −0,25",
-       "odds": 1.98
+       "id": "away:-1.5",
+       "label": "Napoli −1,5",
+       "odds": 1.94
       },
       {
-       "id": "home:+0.5",
-       "label": "LASK +0,5",
-       "odds": 1.62
+       "id": "home:+1.75",
+       "label": "Sabah +1,75",
+       "odds": 1.65
       },
       {
-       "id": "away:-0.5",
-       "label": "Fenerbahçe −0,5",
-       "odds": 2.36
+       "id": "away:-1.75",
+       "label": "Napoli −1,75",
+       "odds": 2.2
       }
      ]
     }
    ],
    "tips": [
     {
-     "id": "1",
-     "label": "LASK uzvara",
-     "odds": 2.9,
-     "why": "Pēc modeļa abām komandām ~38 % uzvaras iespēju, bet LASK koeficients 2,90 nozīmē tikai ~34 %.",
-     "market": "Mača uzvarētājs"
+     "id": "h3:away:-1",
+     "label": "Napoli −1 (3 virzienu)",
+     "odds": 1.95,
+     "why": "Napoli uzvara maksā 1,38. Ar −1 handikapu vajag uzvaru ar 2+ vārtiem; ar tieši 1 vārtu likme zaudē.",
+     "market": "Handikaps (3 virzienu)"
     }
    ]
   },
-  "Liverpool|Porto|2026-12-09": {
+  "Sporting CP|Barcelona|2027-01-20": {
    "markets": [
     {
      "id": "btts",
@@ -1691,12 +979,12 @@
       {
        "id": "y",
        "label": "Jā",
-       "odds": 1.6
+       "odds": 1.39
       },
       {
        "id": "n",
        "label": "Nē",
-       "odds": 2.3
+       "odds": 2.95
       }
      ]
     },
@@ -1707,12 +995,12 @@
       {
        "id": "o",
        "label": "Vairāk par 2,5",
-       "odds": 1.47
+       "odds": 1.31
       },
       {
        "id": "u",
        "label": "Mazāk par 2,5",
-       "odds": 2.68
+       "odds": 3.45
       }
      ]
     },
@@ -1723,17 +1011,145 @@
       {
        "id": "1X",
        "label": "1X",
-       "odds": 1.13
+       "odds": 2.51
       },
       {
        "id": "12",
        "label": "12",
-       "odds": 1.17
+       "odds": 1.18
       },
       {
        "id": "X2",
        "label": "X2",
-       "odds": 2.71
+       "odds": 1.17
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "Sporting CP +1",
+       "odds": 2.52
+      },
+      {
+       "id": "home:+2",
+       "label": "Sporting CP +2",
+       "odds": 1.62
+      },
+      {
+       "id": "away:-2",
+       "label": "Barcelona −2",
+       "odds": 4.15
+      },
+      {
+       "id": "away:-1",
+       "label": "Barcelona −1",
+       "odds": 2.32
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:+0.75",
+       "label": "Sporting CP +0,75",
+       "odds": 2.25
+      },
+      {
+       "id": "away:-0.75",
+       "label": "Barcelona −0,75",
+       "odds": 1.62
+      },
+      {
+       "id": "home:+1",
+       "label": "Sporting CP +1",
+       "odds": 1.98
+      },
+      {
+       "id": "away:-1",
+       "label": "Barcelona −1",
+       "odds": 1.8
+      },
+      {
+       "id": "home:+1.25",
+       "label": "Sporting CP +1,25",
+       "odds": 1.75
+      },
+      {
+       "id": "away:-1.25",
+       "label": "Barcelona −1,25",
+       "odds": 2.05
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "1",
+     "label": "Sporting uzvara",
+     "odds": 5.3,
+     "why": "Pēc modeļa Sporting mājās uzvar ~23 % gadījumu, koeficients 5,30 nozīmē ~19 %. Barcelona ir skaidra favorīte.",
+     "market": "Mača uzvarētājs"
+    }
+   ]
+  },
+  "Leipzig|Shakhtar|2027-01-20": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.47
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.65
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.39
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 3
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 1.16
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.18
+      },
+      {
+       "id": "X2",
+       "label": "X2",
+       "odds": 2.54
       }
      ]
     },
@@ -1743,23 +1159,23 @@
      "sels": [
       {
        "id": "home:-2",
-       "label": "Liverpool −2",
-       "odds": 4.2
+       "label": "Leipzig −2",
+       "odds": 4.25
       },
       {
        "id": "home:-1",
-       "label": "Liverpool −1",
-       "odds": 2.25
+       "label": "Leipzig −1",
+       "odds": 2.32
       },
       {
        "id": "away:+1",
-       "label": "Porto +1",
-       "odds": 2.75
+       "label": "Shakhtar +1",
+       "odds": 2.55
       },
       {
        "id": "away:+2",
-       "label": "Porto +2",
-       "odds": 1.65
+       "label": "Shakhtar +2",
+       "odds": 1.6
       }
      ]
     },
@@ -1768,34 +1184,241 @@
      "name": "Aziātiskais handikaps",
      "sels": [
       {
-       "id": "home:-1.5",
-       "label": "Liverpool −1,5",
-       "odds": 2.24
-      },
-      {
-       "id": "away:+1.5",
-       "label": "Porto +1,5",
-       "odds": 1.63
-      },
-      {
        "id": "home:-1.25",
-       "label": "Liverpool −1,25",
-       "odds": 1.98
+       "label": "Leipzig −1,25",
+       "odds": 2.06
       },
       {
        "id": "away:+1.25",
-       "label": "Porto +1,25",
-       "odds": 1.8
+       "label": "Shakhtar +1,25",
+       "odds": 1.74
       },
       {
        "id": "home:-1",
-       "label": "Liverpool −1",
-       "odds": 1.72
+       "label": "Leipzig −1",
+       "odds": 1.8
       },
       {
        "id": "away:+1",
-       "label": "Porto +1",
-       "odds": 2.09
+       "label": "Shakhtar +1",
+       "odds": 1.98
+      },
+      {
+       "id": "home:-0.75",
+       "label": "Leipzig −0,75",
+       "odds": 1.62
+      },
+      {
+       "id": "away:+0.75",
+       "label": "Shakhtar +0,75",
+       "odds": 2.26
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  "Como|Paris|2027-01-20": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.44
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.75
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.5
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 2.58
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 1.76
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.27
+      },
+      {
+       "id": "X2",
+       "label": "X2",
+       "odds": 1.34
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "Como +1",
+       "odds": 1.78
+      },
+      {
+       "id": "away:-1",
+       "label": "Paris −1",
+       "odds": 3.65
+      },
+      {
+       "id": "away:+1",
+       "label": "Paris +1",
+       "odds": 1.35
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "id": "1",
+     "label": "Como uzvara",
+     "odds": 3.4,
+     "why": "Pēc modeļa Como mājās uzvar ~35 % gadījumu, koeficients 3,40 nozīmē ~29 %. PSG tomēr ir favorīts.",
+     "market": "Mača uzvarētājs"
+    }
+   ]
+  },
+  "Lens|Man City|2027-01-20": {
+   "markets": [
+    {
+     "id": "btts",
+     "name": "Abas komandas gūs vārtus",
+     "sels": [
+      {
+       "id": "y",
+       "label": "Jā",
+       "odds": 1.52
+      },
+      {
+       "id": "n",
+       "label": "Nē",
+       "odds": 2.48
+      }
+     ]
+    },
+    {
+     "id": "ou25",
+     "name": "Vārti kopā: 2,5",
+     "sels": [
+      {
+       "id": "o",
+       "label": "Vairāk par 2,5",
+       "odds": 1.37
+      },
+      {
+       "id": "u",
+       "label": "Mazāk par 2,5",
+       "odds": 3.1
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Dubultā iespēja",
+     "sels": [
+      {
+       "id": "1X",
+       "label": "1X",
+       "odds": 2.91
+      },
+      {
+       "id": "12",
+       "label": "12",
+       "odds": 1.16
+      },
+      {
+       "id": "X2",
+       "label": "X2",
+       "odds": 1.11
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "name": "Handikaps (3 virzienu)",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "Lens +1",
+       "odds": 2.95
+      },
+      {
+       "id": "home:+2",
+       "label": "Lens +2",
+       "odds": 1.75
+      },
+      {
+       "id": "away:-2",
+       "label": "Man City −2",
+       "odds": 3.7
+      },
+      {
+       "id": "away:-1",
+       "label": "Man City −1",
+       "odds": 2.08
+      }
+     ]
+    },
+    {
+     "id": "ah",
+     "name": "Aziātiskais handikaps",
+     "sels": [
+      {
+       "id": "home:+1",
+       "label": "Lens +1",
+       "odds": 2.28
+      },
+      {
+       "id": "away:-1",
+       "label": "Man City −1",
+       "odds": 1.61
+      },
+      {
+       "id": "home:+1.25",
+       "label": "Lens +1,25",
+       "odds": 1.94
+      },
+      {
+       "id": "away:-1.25",
+       "label": "Man City −1,25",
+       "odds": 1.84
+      },
+      {
+       "id": "home:+1.5",
+       "label": "Lens +1,5",
+       "odds": 1.73
+      },
+      {
+       "id": "away:-1.5",
+       "label": "Man City −1,5",
+       "odds": 2.07
       }
      ]
     }
