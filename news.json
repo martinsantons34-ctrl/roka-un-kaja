@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:55:00+02:00",
+  "updatedAt": "2026-12-17T00:55:00+02:00",
   "items": [
     {
       "id": "fantasy-k6-tresdiena",
@@ -44,6 +44,29 @@
         {
           "label": "ESPN (spēļu dati)",
           "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261208"
+        }
+      ]
+    },
+    {
+      "id": "zemgale-panter",
+      "date": "2026-12-16",
+      "tag": "Hokejs",
+      "title": "“Zemgale/LBTU” Tallinā sagrauj “Panter” ar 9:0, Antonam rezultatīva piespēle",
+      "teaser": "Jelgavnieki trešajā trešdaļā iemeta piecus vārtus, Jānis Voris nosargāja vārtus neskartus. Mārtiņš Antons piespēlēja Markusa Streikiša vārtiem.",
+      "body": [
+        "Trešdien, 16. decembrī, “Optibet” Baltijas hokeja līgas spēlē “Zemgale/LBTU” izbraukumā Tallinā ar 9:0 (1:0, 3:0, 5:0) sagrāva “Panter”. Pēc divām pēcspēles metienu neveiksmēm tā bija pārliecinoša uzvara.",
+        "Pa diviem vārtiem guva Patriks Zabusovs un somu aizsargs Atte Rajala, pa vieniem – Klāvs Kovaļevskis, Artūrs Karaša, Markuss Streikišs, Kārlis Gustavs Mendziņš un Rauls Kapura. Jānis Voris atvairīja visus pretinieku metienus.",
+        "Mārtiņš Antons trešajā trešdaļā (53:56) kopā ar Gustavu Milleru atdeva rezultatīvo piespēli Streikiša vārtiem un spēli beidza ar +2 lietderības rādītāju.",
+        "Nākamā spēle sestdien, 19. decembrī, plkst. 17:00 Jelgavā pret “Rīgas HS/Dinaburga”."
+      ],
+      "sources": [
+        {
+          "label": "LHF (spēles lapa)",
+          "url": "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/2026-2027/1245/speles/hcp-zmg/20261216/35898"
+        },
+        {
+          "label": "ZZ.lv",
+          "url": "https://zz.lv/sports/zemgale-lbtu-tallina-sagrauj-panter-ar-90-voris-nosarga-vartus-neskartus/"
         }
       ]
     },
@@ -260,23 +283,6 @@
         {
           "label": "ESPN (spēļu dati)",
           "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261124"
-        }
-      ]
-    },
-    {
-      "id": "zemgale-energija",
-      "date": "2026-11-21",
-      "tag": "Hokejs",
-      "title": "Antons ar piespēli, “Zemgale/LBTU” uzvar Elektrēnos ar 3:1",
-      "teaser": "Pēc diviem zaudējumiem pēcspēles metienos jelgavnieki atkal uzvar. Mārtiņš Antons piespēlēja pirmajiem vārtiem.",
-      "body": [
-        "21. novembrī “Zemgale/LBTU” izbraukumā ar 3:1 (1:0, 1:1, 1:0) pārspēja “Energija”. Pirmos vārtus 8. minūtē guva Gustavs Millers pēc Kristapa Roķa un Mārtiņa Antona piespēlēm. Vēl vārtus vairākumā guva Lauris Bajaruns un Millers, kurš iesita otrreiz.",
-        "Vārtsargs Aksels Ozols atvairīja 16 no 17 metieniem. Pēc 12 spēlēm “Zemgale/LBTU” ir piektajā vietā ar 19 punktiem, bet līderei Kijivas “Capitals” ir 24 punkti."
-      ],
-      "sources": [
-        {
-          "label": "Sportacentrs.com",
-          "url": "https://sportacentrs.com/hokejs/latvijas_cempionats/21112026-zemgale_izmanto_vairakuma_potencialu_un_s"
         }
       ]
     }
