@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:55:00+02:00",
+  "updatedAt": "2026-12-21T00:55:00+02:00",
   "items": [
     {
       "id": "fantasy-k6-tresdiena",
@@ -44,6 +44,43 @@
         {
           "label": "ESPN (spēļu dati)",
           "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261208"
+        }
+      ]
+    },
+    {
+      "id": "udris-kauss-szczecin",
+      "date": "2026-12-20",
+      "tag": "Futzāls",
+      "title": "Ūdris divreiz iesit, Lešno kausā sagrauj Ščecinu ar 10:0",
+      "teaser": "“GI Malepszy Leszno” Polijas kausa 1/16 finālā izbraukumā uzvarēja ar 10:0, Renārs Ūdris guva pirmos un trešos vārtus.",
+      "body": [
+        "Svētdien, 20. decembrī, Polijas kausa 1/16 finālā “GI Malepszy Leszno” izbraukumā ar 10:0 (3:0) sagrāva “Szczecińska Akademia Futsalu” un iekļuva astotdaļfinālā.",
+        "Renārs Ūdris atklāja rezultātu 8. minūtē pēc Daniel Gallego piespēles un 16. minūtē pēc Serhii Malyshko piespēles guva arī trešos vārtus. Pa diviem vārtiem guva arī Daniel Gallego un Rajmund Siecla, pa vieniem – Andrii Yelishev, Benjamin Dorogi, Deiby Arango un Serhii Malyshko.",
+        "Pēc trim zaudējumiem līgā Lešno gadu noslēdza ar uzvaru. Ūdrim tie bija jau ceturtie vārti pēdējās četrās spēlēs. Līgā nākamā spēle 10. janvārī Bohņā pret “BSF ABJ Bochnia”."
+      ],
+      "sources": [
+        {
+          "label": "KS Futsal Leszno",
+          "url": "https://www.futsal.leszno.pl/2026/12/20/efektowne-zakonczenie-roku-gi-malepszy-leszno-rozbija-saf-szczecin-100-i-melduje-sie-w-1-8-finalu-pucharu-polski/"
+        }
+      ]
+    },
+    {
+      "id": "zemgale-rhs",
+      "date": "2026-12-19",
+      "tag": "Hokejs",
+      "title": "Roķis ar “hat-trick”, “Zemgale/LBTU” mājās uzvar Rīgas HS/Dinaburga ar 5:1",
+      "teaser": "Kristaps Roķis guva trīs vārtus, pirmos jau 28. sekundē. Jelgavnieki uzvarēja otro spēli pēc kārtas; nākamā spēle 6. janvārī.",
+      "body": [
+        "Sestdien, 19. decembrī, “Optibet” Baltijas hokeja līgas spēlē “Zemgale/LBTU” Jelgavā ar 5:1 (1:1, 1:0, 3:0) pārspēja “Rīgas HS/Dinaburga”. Tā bija jelgavnieku otrā uzvara pēc kārtas pēc 9:0 Tallinā.",
+        "Kristaps Roķis atklāja rezultātu jau 28. sekundē, otrajā trešdaļā guva vārtus vairākumā, bet 51. minūtē pabeidza “hat-trick”. Vēl iesita Patriks Seilis un Lauris Bajaruns, kurš atdeva arī piespēli. Viesu vienīgos vārtus 7. minūtē guva Marks Olivers Mežiņš; pirmajā trešdaļā viesi nerealizēja arī soda metienu. Vārtos jelgavniekiem spēlēja Aksels Ozols.",
+        "Mārtiņš Antons bija sastāvā un izdarīja vienu metienu, bet rezultatīvajās darbībās netika minēts.",
+        "Šī bija “Zemgale/LBTU” pēdējā spēle šogad. Nākamā spēle 6. janvārī izbraukumā pret “Energija”."
+      ],
+      "sources": [
+        {
+          "label": "LHF (spēles lapa)",
+          "url": "https://www.lhf.lv/lv/turniri/optibet-hokeja-liga/2026-2027/1245/speles/zmg-rhs/20261219/35902"
         }
       ]
     },
@@ -215,32 +252,6 @@
       ]
     },
     {
-      "id": "leszno-pniewy",
-      "date": "2026-11-21",
-      "tag": "Futzāls",
-      "title": "Lešno atspēlējas un ar 4:2 uzvar Lielpolijas derbijā",
-      "teaser": "“GI Malepszy Leszno” mājās pārspēja “Red Dragons Pniewy” un saglabāja 8. vietu Ekstraklasā.",
-      "body": [
-        "Sestdien, 21. novembrī, FOGO Futsal Ekstraklasas 12. kārtā “GI Malepszy Leszno” savā laukumā ar 4:2 pārspēja Lielpolijas kaimiņus “ENEA Red Dragons Pniewy”.",
-        "Lešno vadībā izvirzījās 11. minūtē, taču viesi izlīdzināja un 25. minūtē pat izvirzījās vadībā ar 2:1. Mājinieki atbildēja jau pēc minūtes, un beigās Daniel Gallego Garcia ar saviem otrajiem vārtiem 36. minūtē nodrošināja uzvaru ar 4:2. Renārs Ūdris šoreiz vārtu guvēju vidū nebija.",
-        "Lešno joprojām ir 8. vietā. Polijas kausa astotdaļfināls paredzēts 19.–20. decembrī."
-      ],
-      "sources": [
-        {
-          "label": "KS Futsal Leszno",
-          "url": "https://www.futsal.leszno.pl/2026/11/21/derby-wielkopolski-dla-gi-malepszy-leszno/"
-        },
-        {
-          "label": "Leszno Radio ESKA",
-          "url": "https://leszno.eska.pl/futsalisci-z-leszna-po-derbowym-starciu-w-pniewach-aa-j4yA-1mFW-3br9.html"
-        },
-        {
-          "label": "24Kurier.pl",
-          "url": "https://24kurier.pl/aktualnosci/sport/futsal-rewanz-z-lesznem"
-        }
-      ]
-    },
-    {
       "id": "fantasy-k5-tresdiena",
       "date": "2026-11-25",
       "tag": "Fantasy",
@@ -262,27 +273,6 @@
         {
           "label": "UEFA Champions League Fantasy (6. kārtas kalendārs)",
           "url": "https://gaming.uefa.com/en/uclfantasy/services/feeds/fixtures/fixtures_90_en.json"
-        }
-      ]
-    },
-    {
-      "id": "fantasy-k5-otrdiena",
-      "date": "2026-11-24",
-      "tag": "Fantasy",
-      "title": "5. kārtas otrdiena: Mbappé divreiz, Bouaddi un Cherki iesit, Haikin ar sauso spēli",
-      "teaser": "Mbappé ar diviem vārtiem un piespēli, Bouaddi un Cherki glābj City neizšķirtu, Haikin nosargā sauso spēli. Haaland un Guirassy bez vārtiem.",
-      "body": [
-        "Madridē Real uzvarēja PSV ar 5:1. Kylian Mbappé (Aleks, Maarels, renardsudris) guva divus vārtus un atdeva rezultatīvu piespēli. Marc Cucurella (Arturs M) un Thibaut Courtois (Arturs M, renardsudris) nospēlēja visu spēli, bet sauso spēli sabojāja Ivan Perišić soda sitiens 32. minūtē. Dean Huijsen (renardsudris) iznāca no rezervistu soliņa.",
-        "Mančestrā City ar Napoli nospēlēja 2:2. Ayyoub Bouaddi (Arturs M) izlīdzināja 67. minūtē, Rayan Cherki (Maarels) 86. minūtē. Erling Haaland (Arturs M) nospēlēja visu spēli, bet vārtus neguva. Matheus Nunes (Maarels) arī bija laukumā visu spēli. Napoli rindās pamatsastāvā sāka Kevin De Bruyne un Amir Rrahmani (abi Aleks), taču sausās spēles nebija.",
-        "Londonā Arsenal ar Dortmund nospēlēja 1:1. Gabriel (Aleks, renardsudris) nospēlēja visu spēli, bet sausā spēle izgāzās 55. minūtē. Riccardo Calafiori (Maarels) visu spēli nosēdēja uz soliņa. Serhou Guirassy (renardsudris) pēc traumas iznāca no soliņa, bet vārtus neguva.",
-        "Nikita Haikin (Maarels) Bodø/Glimt vārtos nosargāja sauso spēli, un viņa komanda uzvarēja LASK ar 1:0. AEK zaudēja Como ar 0:1; Răzvan Marin (Maarels) nospēlēja visu spēli un saņēma dzelteno kartīti. Stambulā Alexey Batrakov (renardsudris) sāka pamatsastāvā un saņēma dzelteno kartīti, bet Ross Barkley (Aleks) iznāca no soliņa, arī ar dzelteno, un Villa zaudēja 0:1. Real Betis uzvarēja Slovan ar 2:0; Antony (renardsudris) sāka pamatsastāvā, bet vārtos neiesaistījās, un Giovani Lo Celso (Arturs M) nebija sastāvā. Castello Lukeba (renardsudris) nebija Leipzig sastāvā spēlē ar Lens (3:1).",
-        "Trešdien spēlē Liverpool (van Dijk, Szoboszlai), PSG (Dembélé, Kvaratskhelia, Pacho), Bayern (Olise), Inter (Bisseck) un Barcelona (Raphinha). Kane, Yamal un Rodri šoreiz nespēlēs.",
-        "Komandu sastāvi ņemti no mūsu līgas iepriekšējo kārtu datiem Fantasy lapā."
-      ],
-      "sources": [
-        {
-          "label": "ESPN (spēļu dati)",
-          "url": "https://www.espn.com/soccer/scoreboard/_/league/uefa.champions/date/20261124"
         }
       ]
     }
